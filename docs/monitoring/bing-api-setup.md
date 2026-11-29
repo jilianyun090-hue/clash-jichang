@@ -46,7 +46,6 @@
 获取到API密钥后，使用以下脚本来获取数据：
 1. `scripts/bing-traffic-monitor.mjs` - 获取Bing流量数据
 2. `docs/.vuepress/data/bing-traffic.mjs` - 存储流量数据
-3. `docs/monitoring/bing-traffic-dashboard.md` - 显示仪表板
 
 ---
 
