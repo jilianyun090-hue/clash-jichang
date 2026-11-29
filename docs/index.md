@@ -18,23 +18,29 @@ actions:
     link: /ai/
 features:
   - title: 机场推荐排行榜
-    details: 按价格、线路、稳定性整理的机场排行榜，含优惠码。
+    details: 38 家机场完整对比，按价格、线路、稳定性整理。
     link: /airport/
-  - title: 专线机场推荐
-    details: IPLC、IEPL物理专线机场推荐，晚高峰稳定。
-    link: /airport/best-airport-2026
   - title: 便宜机场推荐
-    details: 学生党高性价比机场推荐，月付8元起。
+    details: 学生党首选，月付 ¥8-20 的高性价比机场推荐。
     link: /airport/cheap-airport
+  - title: 性价比机场排行
+    details: 按起步月价对比 33 家机场，含线路与评测入口。
+    link: /airport/best-value
+  - title: 稳定机场推荐
+    details: IEPL/IPLC 专线与 BGP 中转对比，晚高峰稳定优先。
+    link: /airport/best-airport-2026
+  - title: 机场对比表
+    details: 一张表对比 36 家机场的价格、线路、优惠码。
+    link: /airport/compare
+  - title: 跑路预警
+    details: 已跑路与高风险机场名单，购买前必查。
+    link: /airport/paolu
   - title: Clash机场推荐
-    details: 适合Clash Verge使用的稳定机场订阅推荐。
+    details: 适合 Clash Verge 使用的稳定机场订阅导入教程。
     link: /airport/clash-jichang-tuijian-2026
   - title: 机场优惠码
-    details: 最新机场优惠码与折扣码汇总。
+    details: 最新优惠码与折扣汇总。
     link: /airport/coupons
-  - title: 跑路预警
-    details: 已跑路与高风险机场名单，购买前先查。
-    link: /airport/paolu
   - title: AI 使用指南
     details: ChatGPT、Claude、Gemini 等工具使用教程。
     link: /ai/
@@ -43,6 +49,52 @@ features:
     link: /proxy/
 copyright: Copyright © 2026 clash-jichang.com
 footer: '<a href="/airport/">机场推荐</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比机场</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>本站部分链接为推广链接，详见推广披露'
+---
+
+## 机场推荐 2026：我该选稳定、便宜还是专线？
+
+> **此页已更新至 2026 年 11 月 29 日**。如果你只有 5 分钟，用下面的快速对比表快速判断；如果需要详细对比，再点链接深入查看。
+
+### ⚡ 5 分钟快速筛选：你的情况对标谁
+
+| 你的情况 | 推荐机场 | 月均费用 | 核心优势 | 详细对比 |
+|---------|--------|--------|--------|--------|
+| **预算紧张的学生** | 边缘节点 + 迅达VPN | ¥18-25 | 便宜、稳定 | [详看](/airport/best-value) |
+| **需要流媒体（Netflix）** | 寰宇云（原生IP）| ¥50-80 | 解锁率高、原生IP | [详看](/airport/scenario-airport-ranking-2026) |
+| **游戏、直播用户** | IEPL 专线（大哥云）| ¥80+ | 低延迟、高峰稳定 | [详看](/airport/best-airport-2026) |
+| **ChatGPT、Claude 用户** | 灵猫网络 | ¥60+ | 节点稳定、IP质量高 | [详看](/airport/compare) |
+| **临时备用（应急用）** | 1 元机场试用 | ¥1-5 | 应急、低成本测试 | [详看](/airport/one-yuan-airport-cost-2026) |
+
+### 🎯 决策树：这 3 步帮你快速选择
+
+**第 1 步：你的月预算是多少？**
+- ✅ 学生/临时用户（¥8-20/月）→ [便宜机场排行](/airport/best-value)
+- ✅ 长期用户（¥30-80/月）→ [稳定机场对比](/airport/best-airport-2026)  
+- ✅ 追求极致稳定（¥100+/月）→ [IEPL/IPLC 专线](/airport/iepl-iplc)
+
+**第 2 步：你的主要用途是什么？**
+- 看剧、追番（Netflix/Disney+） → 需要原生 IP 和地区节点
+- 玩游戏、直播 → 需要低延迟和高峰稳定性
+- 用 ChatGPT/Claude → 需要稳定连接和 IP 质量
+- 只是翻墙看网页 → 直连和 BGP 就够用
+
+**第 3 步：我重视什么？** 
+- 重视便宜 → [性价比排行](/airport/best-value)
+- 重视稳定 → [专线机场推荐](/airport/best-airport-2026)
+- 重视解锁能力 → [流媒体机场](/airport/scenario-airport-ranking-2026)
+- 不确定 → 先用月付试用 ¥20 以内的，再决定
+
+### 📊 2026 年机场推荐对标分析
+
+选择机场时有四个常见坑：
+
+| 坑点 | 错误做法 | 正确做法 |
+|-----|--------|--------|
+| **只看数量** | "这个机场有 100 个节点" | 测试常用地区是否可用、晚高峰是否稳定 |
+| **只看宣传** | "支持 Netflix、ChatGPT" | 查看节点地区、IP 质量、实际测试结果 |
+| **年付一步到位** | 便宜机场直接买年套 | 先用月付或试用（¥10 以内），确认可用后再年付 |
+| **单一机场依赖** | "这个机场足够稳定了" | 准备第二个备用机场，故障时不会全部断线 |
+
 ---
 
 ## 机场推荐 2026：稳定机场、便宜机场与梯子推荐怎么选？

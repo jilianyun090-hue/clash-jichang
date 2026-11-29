@@ -47,3 +47,19 @@
 1. `scripts/bing-traffic-monitor.mjs` - 获取Bing流量数据
 2. `docs/.vuepress/data/bing-traffic.mjs` - 存储流量数据
 3. `docs/monitoring/bing-traffic-dashboard.md` - 显示仪表板
+
+---
+
+## 相关资源
+
+这个 API 配置文档是本站 Bing SEO 监控体系的技术支撑。如果你对本站的 SEO 实践感兴趣：
+
+- **SEO 监控仪表板**：[Bing 实时流量仪表板](/monitoring/bing-traffic-dashboard) - 查看最新 7 天流量趋势
+- **内容优化指南**：[SEO 优化完成报告](/Bing_SEO优化报告_2026-08-29.md) - 2026 年 8 月的全站优化总结
+- **机场推荐主页**：[机场推荐 2026](/airport/) - 本站主要内容与流量来源
+- **关于本站**：[内容整理方法与评测标准](/about) - 了解本站如何做 SEO 和内容质量控制
+
+**其他技术文档：**
+- [Clash 客户端配置教程](/airport/client-windows)
+- [Shadowrocket 小火箭教程](/airport/client-ios)
+- [常见问题解答](/faq/)
