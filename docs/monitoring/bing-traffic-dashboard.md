@@ -19,7 +19,7 @@ category: 工具
 ## 📊 实时流量数据
 
 <script setup>
-import { bingTrafficData, bingTrafficChartData } from '../../.vuepress/data/bing-traffic.mjs'
+import { bingTrafficData, bingTrafficChartData } from '../.vuepress/data/bing-traffic.mjs'
 </script>
 
 ### 核心指标
