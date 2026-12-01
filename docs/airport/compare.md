@@ -51,7 +51,7 @@ date: 2026-10-20
 | [大哥云](/airport/dageyun) | ¥19.9/月起 | IPLC / IEPL / 专线 | — | 2026-05-14 | [直达官网](https://clash-jichang.com/go/dageyun) |
 | [全球云](/airport/quanqiuyun) | ¥20/月起 | IEPL / BGP / 中转 / 专线 | — | 2026-05-17 | [直达官网](https://clash-jichang.com/go/quanqiuyun) |
 | [云图](/airport/yuntu) | ¥20/月起 | 中转 / 专线 | `yt88` | 2026-08-06 | [直达官网](https://clash-jichang.com/go/yuntu) |
-| [灵猫网络](/airport/lingmao) | 见评测页 | IPLC / 专线 | — | 2026-08-03 | [直达官网](https://clash-jichang.com/go/lingmao) |
+| [灵猫网络](/airport/lingmao) | 见评测页 | IPLC / 专线 | — | 2026-08-03 | — |
 | [秒秒云](/airport/miaomiaoyun) | 见评测页 | BGP / 中转 / 专线 | — | 2026-05-25 | [直达官网](https://clash-jichang.com/go/miaomiaoyun) |
 | [Nice加速](/airport/nice) | 见评测页 | IPLC / IEPL / 专线 | — | 2026-08-01 | [直达官网](https://clash-jichang.com/go/nice) |
 
