@@ -153,7 +153,7 @@ const availableAirports = [
   { id: 'guangsuyun', name: '光速云', price: '8.25元/月起', line: 'IPLC专线', traffic: '59GB', devices: '不限', netflix: true, chatgpt: true, years: '2年+', trial: '无', link: 'https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL' },
   { id: 'yingzi', name: '影子', price: '18.8元/月起', line: 'IEPL专线', traffic: '150GB', devices: '5台', netflix: true, chatgpt: true, years: '2年+', trial: '无', link: 'https://www.yingzi03.com/register?code=X7XPN1cS' },
   { id: 'bianjie', name: '边界云机场', price: '12.33元/月起', line: 'IEPL专线', traffic: '50GB', devices: '3台', netflix: true, chatgpt: true, years: '2年+', trial: '3天退款', link: 'https://www.lvpn.cc/r/6UQDZT' },
-  { id: 'nice', name: 'Nice加速', price: '10元/月起', line: '家宽专线', traffic: '40GB', devices: '不限', netflix: true, chatgpt: true, years: '1年+', trial: '无', link: 'https://web.nicecc.cc/#/register?code=7nNS5xdG' },
+  { id: 'nice', name: 'Nice加速', price: '10元/月起', line: '家宽专线', traffic: '40GB', devices: '不限', netflix: true, chatgpt: true, years: '1年+', trial: '无', link: 'https://yao.nicecc.cc/#/register?code=7nNS5xdG' },
   { id: 'lingmao', name: '灵猫网络', price: '7.08元/月起', line: 'IPLC专线', traffic: '45GB', devices: '不限', netflix: true, chatgpt: true, years: '2年+', trial: '无', link: 'https://haozevpn.civetaff.com/#/?code=1pboeliL' },
   { id: 'xingdaomeng', name: '星岛梦', price: '16元/月起', line: 'IPLC专线', traffic: '100GB', devices: '不限', netflix: true, chatgpt: true, years: '3年+', trial: '无', link: 'https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj' },
   { id: 'quanqiuyun', name: '全球云', price: '20元/月起', line: 'IPLC专线', traffic: '120GB', devices: '不限', netflix: true, chatgpt: true, years: '2年+', trial: '无', link: 'https://haozevpn.gcvipaff.cc/#/?code=WRQJc2v4' },

@@ -186,16 +186,19 @@ ${warning.map((a) => `- [${a.name}](${a.path})：详见[跑路预警名单](/air
 );
 
 // /go 跳转表与链接改写
-// 已下线栏目的旧地址 301 到最相关的现有页面
-const redirects = ["/streaming/* /proxy/streaming-unlock-guide 301"];
+// 静态规则必须放在通配符（动态规则）之前：Cloudflare Pages 会将动态规则之后的所有规则计入动态配额（上限 100 条），
+// 若通配符放在开头，超过第 100 行的 /go/* 规则会被静默丢弃导致 404。
+const redirects = [];
 for (const a of airports.filter((x) => x.affiliateUrl && x.status === "active")) {
   redirects.push(`/go/${a.slug} ${a.affiliateUrl} 302`);
   redirects.push(`/go/${a.slug}/ ${a.affiliateUrl} 302`);
   // 兼容旧页面或客户端导航产生的 .html 地址。
   redirects.push(`/go/${a.slug}.html ${a.affiliateUrl} 302`);
 }
+// 已下线栏目的旧地址 301 到最相关的现有页面（通配符规则必须置于静态规则之后）
+redirects.push("/streaming/* /proxy/streaming-unlock-guide 301");
 fs.writeFileSync("docs/.vuepress/public/_redirects", redirects.join("\n") + "\n");
-console.log(`_redirects: ${(redirects.length - 1) / 3} brands (3 routes each) + 1 static rule`);
+console.log(`_redirects: ${(redirects.length - 1) / 3} brands (3 static routes each) + 1 dynamic rule`);
 
 const walk = (d) =>
   fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => {
