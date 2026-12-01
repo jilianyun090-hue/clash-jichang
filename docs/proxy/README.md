@@ -1,6 +1,6 @@
 ---
 title: "科学上网知识库2026：翻墙梯子工具、机场推荐与Shadowrocket小火箭配置教程"
-description: "科学上网知识库2026：翻墙梯子工具、机场推荐与Shadowrocket小火箭配置完整指南：从入门到进阶的详细教程，涵盖配置步骤、常见问题排查、优化技巧和最佳实践。适合新手快速上手，也包含进阶用户需要的深度内容。"
+description: "2026科学上网知识库总览：系统整理翻墙入门、梯子与VPN选购对比、IEPL/IPLC专线与Hysteria2/AnyTLS协议原理、Shadowrocket小火箭与Clash全平台配置教程及海外网站导航。"
 head:
   - - meta
     - name: keywords

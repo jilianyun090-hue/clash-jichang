@@ -1,6 +1,6 @@
 ---
 title: "2026 Google Gemini 最强多模态 AI 模型国内直连使用全攻略：注册与使用教程"
-description: "2026年 Google Gemini 使用完整指南：Gemini 各模型系列的差异、国内访问方法、账号注册教程，以及 Gemini Advanced 订阅与 Google One 会员的性价比分析。覆盖 Gemini 在多模态理解、代码生成、Google 全家桶集成方面的核心优势，帮你判断是否值得从 ChatGPT 切换到 Gemini。"
+description: "2026年Google Gemini国内注册与使用完整指南：详解Gemini多模态模型差异、国内访问节点要求、账号注册与Google One会员订阅性价比对比，涵盖代码生成与全家桶协作实战技巧。"
 head:
   - - meta
     - name: keywords

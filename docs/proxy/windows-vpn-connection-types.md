@@ -1,6 +1,6 @@
 ---
 title: "Windows设置安全VPN连接：Radmin VPN、FortiClient与机场客户端有什么区别"
-description: "Windows设置安全VPN连接：Radmin VPN、FortiClient与机场客户端有什么区别：提供详细的信息整理、使用指南和选购建议。涵盖核心功能介绍、配置方法、常见问题解答和实用技巧，帮助你全面了解并高效使用相关服务。"
+description: "Windows VPN连接类型全解析2026：清晰区分系统内置L2TP/IKEv2 VPN、Radmin VPN虚拟局域网、FortiClient企业内网接入与Clash Verge等代理订阅客户端的适用场景与设置步骤。"
 date: 2026-10-06
 category:
   - 科学上网知识库

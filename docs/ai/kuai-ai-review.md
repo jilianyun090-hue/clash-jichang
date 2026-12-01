@@ -1,6 +1,6 @@
 ---
 title: "快AI模型评测 2026：多供应商 AI 中转、Claude、GPT 与 DeepSeek 使用指南"
-description: "快AI模型评测 2026：多供应商 AI 中转、Claude、GPT 与 DeepSeek 使用完整指南：从入门到进阶的详细教程，涵盖配置步骤、常见问题排查、优化技巧和最佳实践。适合新手快速上手，也包含进阶用户需要的深度内容。"
+description: "2026快AI多供应商模型平台评测：聚合Anthropic Claude、OpenAI GPT、DeepSeek与Google Gemini等主流接口，整理分组策略、Token定价、稳定性表现与多模型横向切换指南。"
 head:
   - - meta
     - name: keywords

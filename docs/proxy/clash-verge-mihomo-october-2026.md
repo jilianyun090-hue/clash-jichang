@@ -1,6 +1,6 @@
 ---
 title: "2026年10月Clash Verge Rev 2.5.8与mihomo更新：机场订阅用户要注意什么"
-description: "2026年10月Clash Verge Rev 2.5.8与mihomo更新：机场订阅用户要注意什么：提供详细的信息整理、使用指南和选购建议。涵盖核心功能介绍、配置方法、常见问题解答和实用技巧，帮助你全面了解并高效使用相关服务。"
+description: "2026年10月Clash Verge Rev 2.5.8与mihomo内核更新解读：详解同名节点自动去重、Windows服务模式权限变更、macOS DNS接管修复及机场订阅用户升级前后必须检查的配置项。"
 date: 2026-10-11
 category:
   - 科学上网知识库

@@ -1,6 +1,6 @@
 ---
 title: "2026 AI使用指南：ChatGPT、Claude、国内模型与AI中转站评测"
-description: "2026 AI使用：ChatGPT、Claude、国内模型与AI中转站评测完整指南：从入门到进阶的详细教程，涵盖配置步骤、常见问题排查、优化技巧和最佳实践。适合新手快速上手，也包含进阶用户需要的深度内容。"
+description: "2026年AI使用指南总览：涵盖ChatGPT、Claude、Gemini、Grok、Cursor与Midjourney国内访问注册教程，以及黑喵、快AI、科技狐、犀速AI中转站评测与防封号纯净IP节点选择建议。"
 head:
   - - meta
     - name: keywords

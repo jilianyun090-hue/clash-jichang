@@ -86,9 +86,18 @@ fs.writeFileSync(
 const sitemapPath = path.join(dist, "sitemap.xml");
 if (fs.existsSync(sitemapPath)) {
   const xml = fs.readFileSync(sitemapPath, "utf8");
-  const skip = /<loc>https:\/\/clash-jichang\.com\/(tag|category|article|timeline|star)(\/|<)|<loc>https:\/\/clash-jichang\.com\/(stats)(\.html)?<\/loc>/;
+  const skip = /<loc>https:\/\/clash-jichang\.com\/(tag|category|article|timeline|star|monitoring)(\/|<)|<loc>https:\/\/clash-jichang\.com\/(stats)(\.html)?<\/loc>/;
   let removed = 0;
   const out = xml.replace(/<url>[\s\S]*?<\/url>/g, (u) => (skip.test(u) ? (removed++, "") : u));
   fs.writeFileSync(sitemapPath, out);
   console.log(`postprocess-dist: sitemap 兜底移除 ${removed} 个辅助页`);
+}
+
+// @vuepress/plugin-seo 会在构建产物 dist/robots.txt 末尾额外追加 "User-agent:*\nDisallow:"，
+// 与 public/robots.txt 中的 Disallow 规则产生冲突。此处用干净的源码 robots.txt 覆盖构建产物。
+const srcRobots = path.resolve("docs/.vuepress/public/robots.txt");
+const distRobots = path.join(dist, "robots.txt");
+if (fs.existsSync(srcRobots)) {
+  fs.copyFileSync(srcRobots, distRobots);
+  console.log("postprocess-dist: 已恢复干净的 robots.txt（移除插件追加的冲突规则）");
 }

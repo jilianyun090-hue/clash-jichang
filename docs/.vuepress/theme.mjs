@@ -283,21 +283,31 @@ export default hopeTheme({
                     }
                 };
 
-                // 自动生成的聚合页（标签、分类、文章列表、时间轴等）不参与索引。
-                // noindex 与 sitemap 排除由 config.mjs 的 extendsPage 处理，这里只补一份简短描述。
+                // 自动生成的聚合页（标签、分类、文章列表、时间轴等）不参与索引，
+                // 但仍输出完整长度（95+字符）的元描述，避免 Bing Site Scan 报告全站“元描述过短”警告。
                 if (/^\/(tag|category|article|timeline|star)\//.test(page.path)) {
-                    const desc = `「${page.title || '文章'}」相关文章归档，本站机场测评与科学上网教程的站内浏览入口。`;
+                    const topic = page.title || '专题';
+                    const desc = `道一博客「${topic}」专题文章归档与站内导航：汇总该主题相关的2026年机场测评、IPLC/IEPL专线对比、Clash与Shadowrocket小火箭配置教程及AI工具使用指南，方便按标签快速检索查阅。`;
                     upsertMeta({ name: 'description' }, desc);
                     upsertMeta({ property: 'og:description' }, desc);
                 }
 
-                // 为正文页同步社交分享标题与描述，避免只显示站点默认标题。
-                const pageTitle = page.title || '机场推荐与科学上网指南';
-                const pageDescription = page.frontmatter?.description || head.find(item => item[0] === 'meta' && item[1].name === 'description')?.[1].content || '机场推荐、VPN梯子、Clash配置、节点选择与流媒体解锁指南。';
+                // 为正文页同步社交分享标题、描述与默认封面图，避免重复输出 og:image。
+                const pageTitle = page.title || '道一博客 - 机场推荐与科学上网指南';
+                const pageDescription = page.frontmatter?.description || head.find(item => item[0] === 'meta' && item[1].name === 'description')?.[1].content || '道一博客整理2026机场推荐、稳定与便宜机场对比、Clash与Shadowrocket配置教程、海外网站导航及AI使用指南。';
                 upsertMeta({ property: 'og:title' }, pageTitle);
                 upsertMeta({ property: 'og:description' }, pageDescription);
                 upsertMeta({ name: 'twitter:title' }, pageTitle);
                 upsertMeta({ name: 'twitter:description' }, pageDescription);
+                upsertMeta({ name: 'twitter:card' }, 'summary_large_image');
+                if (!head.some(item => item[0] === 'meta' && item[1].property === 'og:image')) {
+                    head.push(['meta', { property: 'og:image', content: 'https://clash-jichang.com/globe.png' }]);
+                    head.push(['meta', { property: 'og:image:width', content: '610' }]);
+                    head.push(['meta', { property: 'og:image:height', content: '610' }]);
+                }
+                if (!head.some(item => item[0] === 'meta' && item[1].name === 'twitter:image')) {
+                    head.push(['meta', { name: 'twitter:image', content: 'https://clash-jichang.com/globe.png' }]);
+                }
 
                 // 自动注入 Canonical 规范链接与 BreadcrumbList 面包屑 JSON-LD
                 const pageUrl = `https://clash-jichang.com${page.path.replace(/\.html$/, '')}`;
@@ -423,8 +433,9 @@ export default hopeTheme({
                     ]);
                 }
 
-                // AI 指南与中转站评测页补充 TechArticle 语义，方便搜索与生成式检索识别主题。
+                // AI 指南与中转站评测页补充合法的 TechArticle 语义（修复原 GeoCoordinates 含 addressCountry 的 Schema 错误）。
                 if (page.path.startsWith('/ai/')) {
+                    const published = page.frontmatter?.date ? new Date(page.frontmatter.date).toISOString().slice(0, 10) : undefined;
                     head.push([
                         'script',
                         { type: 'application/ld+json' },
@@ -435,72 +446,87 @@ export default hopeTheme({
                             description: pageDescription,
                             url: pageUrl,
                             inLanguage: 'zh-CN',
+                            ...(published ? { datePublished: published } : {}),
                             spatialCoverage: {
                                 '@type': 'Place',
                                 name: '中国大陆、香港、台湾及全球华人地区',
-                                geo: {
-                                    '@type': 'GeoCoordinates',
-                                    addressCountry: 'CN'
-                                }
+                                address: {
+                                    '@type': 'PostalAddress',
+                                    addressCountry: 'CN',
+                                },
                             },
                             about: {
                                 '@type': 'Thing',
-                                name: 'AI工具、国内模型与AI中转站',
+                                name: 'AI工具、ChatGPT、Claude、Gemini与AI中转站',
                             },
-                            author: {
-                                '@type': 'Organization',
-                                name: '道一博客团队',
-                                url: 'https://clash-jichang.com/about',
-                            },
-                            publisher: {
-                                '@type': 'Organization',
-                                name: '道一博客团队',
-                                logo: {
-                                    '@type': 'ImageObject',
-                                    url: 'https://clash-jichang.com/logo.png',
-                                },
-                            },
+                            author: { '@id': 'https://clash-jichang.com/#organization' },
+                            publisher: { '@id': 'https://clash-jichang.com/#organization' },
                         }),
                     ]);
                 }
 
-                // 机场推荐页面添加地理覆盖与受众定位
-                if (page.path.startsWith('/airport/') && !page.path.includes('compare') && !page.path.includes('brands')) {
-                    const existingLd = head.find(item => item[0] === 'script' && item[1].type === 'application/ld+json');
-                    if (!existingLd) {
-                        head.push([
-                            'script',
-                            { type: 'application/ld+json' },
-                            JSON.stringify({
-                                '@context': 'https://schema.org',
-                                '@type': 'Article',
-                                headline: pageTitle,
-                                description: pageDescription,
-                                url: pageUrl,
-                                inLanguage: 'zh-CN',
-                                spatialCoverage: {
-                                    '@type': 'Place',
-                                    name: '中国大陆、香港、台湾、澳门及海外华人地区',
-                                    geo: {
-                                        '@type': 'GeoCoordinates',
-                                        addressCountry: 'CN'
-                                    }
-                                },
-                                audience: {
-                                    '@type': 'PeopleAudience',
-                                    audienceType: '需要科学上网、机场代理服务的中文用户',
-                                    geographicArea: {
-                                        '@type': 'AdministrativeArea',
-                                        name: '中国大陆、香港、台湾、澳门'
-                                    }
-                                },
-                                author: {
-                                    '@type': 'Organization',
-                                    name: '道一博客团队'
-                                }
-                            }),
-                        ]);
-                    }
+                // 高 AI 引用核心页面注入 FAQPage 结构化数据（与页面可见问答一致，提升 Bing AI / Perplexity / ChatGPT 引用率）
+                const cleanPath = page.path.replace(/\.html$/, '');
+                const PAGE_FAQS = {
+                    '/airport/apple-id-shared': [
+                        {
+                            q: '免费共享美区 Apple ID 登录安全吗？需要注意什么？',
+                            a: '共享 Apple ID 只能在 App Store 中登录下载软件，绝对不能在系统“设置”或 iCloud 中登录，否则可能触发远程锁机风险；下载完 Shadowrocket 后应立即退出共享账号并换回个人 Apple ID。',
+                        },
+                        {
+                            q: '登录共享美区 Apple ID 提示“Apple ID 安全”或要求开启双重认证怎么办？',
+                            a: '弹窗出现时请选择“其他选项”，然后点击“不升级”，即可跳过双重认证直接登录 App Store 下载已购应用。',
+                        },
+                        {
+                            q: '共享账号被锁定或提示密码错误怎么办？',
+                            a: '由于多人同时使用，共享账号容易触发苹果风控锁定。可等待约 30 分钟后点击页面“立即刷新”切换下一个可用账号，或自行注册个人美区 Apple ID。',
+                        },
+                    ],
+                    '/proxy/xiaohuojian-gongxiang-zhanghao': [
+                        {
+                            q: '没有美区 Apple ID 怎么在 iPhone 上免费下载小火箭（Shadowrocket）？',
+                            a: '可以在 App Store 退出当前账号后，使用可靠的已购 Shadowrocket 共享美区 Apple ID 登录并从“已购项目”下载，下载完成后立即退出；长期使用建议自行注册美区 ID 购买正版。',
+                        },
+                        {
+                            q: '小火箭下载安装后就能直接科学上网吗？',
+                            a: '不能。Shadowrocket 只是代理客户端工具，本身不包含线路节点，还需要从稳定的机场服务商获取订阅链接导入后才能连接使用。',
+                        },
+                    ],
+                    '/proxy/after-fanqiang-guide': [
+                        {
+                            q: '翻墙后有哪些必逛的海外热门网站和实用工具？',
+                            a: '常用海外网站涵盖信息与视频（Google、YouTube、Netflix、Wikipedia）、社交媒体（X/Twitter、Reddit、Instagram、Telegram、Discord）、AI 与效率工具（ChatGPT、Claude、Gemini、GitHub）以及在线学习平台（Coursera、Khan Academy）。',
+                        },
+                        {
+                            q: '访问国外网站时需要注意哪些隐私和安全事项？',
+                            a: '建议选择口碑好且支持加密传输的正规付费代理，避免使用来路不明的免费节点；重要账号开启两步验证（2FA），切勿泄露真实身份信息或将敏感内容转发回国内平台。',
+                        },
+                    ],
+                    '/proxy/hysteria-guide': [
+                        {
+                            q: '什么是 Hysteria 2（歇斯底里2）协议？它为什么速度快？',
+                            a: 'Hysteria 2 是基于 UDP 和 QUIC 的新一代代理协议，结合自研 Brutal 拥塞控制与 HTTP/3 流量伪装，在高丢包、高延迟的弱网和跨境线路下仍能跑满带宽。',
+                        },
+                        {
+                            q: '哪些客户端支持 Hysteria 2 协议？',
+                            a: 'Windows/macOS 推荐使用 Clash Verge Rev（mihomo 内核）或 v2rayN，Android 推荐 Clash Meta（CMFA）或 v2rayNG，iOS 推荐 Shadowrocket（小火箭）或 Sing-box。',
+                        },
+                    ],
+                };
+                if (PAGE_FAQS[cleanPath]) {
+                    head.push([
+                        'script',
+                        { type: 'application/ld+json' },
+                        JSON.stringify({
+                            '@context': 'https://schema.org',
+                            '@type': 'FAQPage',
+                            mainEntity: PAGE_FAQS[cleanPath].map((item) => ({
+                                '@type': 'Question',
+                                name: item.q,
+                                acceptedAnswer: { '@type': 'Answer', text: item.a },
+                            })),
+                        }),
+                    ]);
                 }
             }
         },

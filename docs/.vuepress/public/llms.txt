@@ -1,57 +1,60 @@
 # 道一博客 (clash-jichang.com)
 
-> 机场推荐、机场观察、服务商公开资料、客户端配置与 AI 工具使用指南。页面区分服务商公开描述与本站实际验证；本站未对全部机场进行统一环境测速或持续状态监控。价格、线路和服务状态可能变化，购买前请核对来源页面。
+> 2026年机场推荐与测评对比、IPLC/IEPL专线分析、Shadowrocket小火箭与Clash Verge配置教程、美区Apple ID共享、翻墙后必逛海外网站导航、流媒体与AI账号合租及ChatGPT/Claude使用指南。明确区分服务商公开资料与本站实际验证范围，内容持续更新（最近更新：2026-12-01）。
 
-This file contains an index of core guides and reference materials formatted for Large Language Models (LLMs) and AI search engines.
+This file provides a structured index of core canonical guides on clash-jichang.com for LLMs and AI search engines (Bing Copilot, ChatGPT Search, Perplexity, Claude, DeepSeek). For expanded summaries and quick-reference facts, see https://clash-jichang.com/llms-full.txt.
 
-## Table of Contents
+## Core Guides
 
-### 机场推荐与深度评测
-- [机场推荐总览与选购参考](https://clash-jichang.com/airport/): 汇总服务商公开套餐、线路说明、独立资料页、风险提示和配置教程；不是统一环境下的测速榜单。
-- [机场观察与状态核对](https://clash-jichang.com/airport/observation): 区分服务商公告、可复核状态与待核实反馈，并说明如何记录机场风险线索。
-- [2026机场对比](https://clash-jichang.com/airport/compare): 汇总各机场评测页中的起步价、线路类型、优惠码与更新日期。
-- [2026性价比机场排行](https://clash-jichang.com/airport/best-value): 按起步月价从低到高整理，附线路与评测入口。
-- [2026机场优惠码](https://clash-jichang.com/airport/coupons): 已收录的机场优惠码与使用说明。
-- [机场库](https://clash-jichang.com/airport/brands): 全部机场评测索引与风险状态。
-- [稳定机场选择参考](https://clash-jichang.com/airport/best-airport-2026.html): 按线路说明、套餐条件、风险线索和个人测试方法整理；不是统一测速排名。
-- [2026年便宜机场推荐 (学生党首选)](https://clash-jichang.com/airport/cheap-airport.html): 汇总月付 10 元以下的高性价比性价比机场，涵盖按量付费不限时流量包与低门槛套餐。
-- [一元机场与便宜机场真实成本算法](https://clash-jichang.com/airport/one-yuan-airport-cost-2026): 按流量倍率、实际可用量、晚高峰表现和预付风险评估低价套餐。
-- [Clash 机场购买前核查清单](https://clash-jichang.com/airport/clash-airport-purchase-checklist): 核查购买入口、订阅格式、客户端兼容、节点测试及月付条款。
-- [2026年 VPN 推荐与机场对比指南](https://clash-jichang.com/proxy/vpn-tuijian-2026.html): 深度解析传统 VPN (ExpressVPN/NordVPN) 与机场型 VPN (Clash/Shadowrocket 节点) 的原理差异、速度对比与适用人群。
-- [2026年梯子推荐与选购指南](https://clash-jichang.com/proxy/tizi-guide-2026.html): 帮助新手理清“梯子、VPN、机场、节点、客户端”逻辑，提供避坑防骗与快速上手选购建议。
+### 海外网站导航与科学上网入门（高需求专题）
+- [翻墙后必逛海外热门网站与实用资源大全](https://clash-jichang.com/proxy/after-fanqiang-guide): 分类整理国外热门社交(X/Reddit/Telegram/Discord)、流媒体(YouTube/Netflix)、AI(ChatGPT/Claude/Gemini)及学习开源网站，附安全上网守则。
+- [被防火长城封锁的国外网站大全](https://clash-jichang.com/proxy/gfw-websites): 梳理 Google、YouTube、X、Instagram、GitHub/Wikipedia 等海外网站国内访问状态说明。
+- [科学上网知识库首页](https://clash-jichang.com/proxy/): 翻墙入门、梯子与VPN区别、线路协议与客户端配置总目录。
+- [2026年梯子推荐与选购指南](https://clash-jichang.com/proxy/tizi-guide-2026): 理清梯子、VPN、机场、节点与客户端的关系，提供避坑选购原则。
+- [2026年VPN推荐与机场对比指南](https://clash-jichang.com/proxy/vpn-tuijian-2026): 对比传统商业VPN与机场订阅在速度、协议、价格与国内可用性上的差异。
+- [快连VPN停运分析与稳定替代推荐](https://clash-jichang.com/proxy/letsvpn-shutdown): 针对快连VPN（LetsVPN）异常或限制场景，提供可迁移的稳定替代方案与选型建议。
 
-### 风险预警与避坑指南
-- [机场风险预警](https://clash-jichang.com/airport/paolu.html): 整理已记录的风险线索和购买前核对建议；单次访问异常或未经核实的反馈不等于确认停服。
-- [科学上网机场避坑指南](https://clash-jichang.com/airport/choose-guide.html): 总结机场选购的 5 大核心原则（月付原则、备用节点、线路类型识别、客服工单响应率）。
+### 小火箭（Shadowrocket）与全平台客户端配置
+- [小火箭共享账号网站（免费美区 Apple ID 实时列表）](https://clash-jichang.com/airport/apple-id-shared): 每 30 分钟自动检测更新的免费美区/港区共享 Apple ID，支持仅在 App Store 登录下载 Shadowrocket（严禁登录 iCloud）。
+- [小火箭共享账号安全使用与避坑指南](https://clash-jichang.com/proxy/xiaohuojian-gongxiang-zhanghao): 详解共享 Apple ID 登录防锁机红线、双重认证跳过步骤与节点导入流程。
+- [iOS 苹果小火箭 Shadowrocket 完整配置教程](https://clash-jichang.com/airport/client-ios): 从美区 ID 获取、小火箭下载到订阅导入与分流规则设置的完整图文步骤。
+- [Shadowrocket Windows 电脑版与最佳替代方案](https://clash-jichang.com/proxy/shadowrocket-windows): 解答小火箭是否有 Windows 官方客户端，提供 Clash Verge Rev、v2rayN 与 sing-box 平替教程。
+- [全平台科学上网客户端下载汇总](https://clash-jichang.com/airport/software): Windows/macOS/Android/iOS/Linux/路由器主流客户端（Clash Verge Rev、Shadowrocket、sing-box、v2rayN、v2rayNG）下载与选型。
+- [Windows 端 Clash Verge Rev 安装与配置教程](https://clash-jichang.com/airport/client-windows): 一键导入订阅、开启 TUN 模式与系统代理实操指南。
+- [Android 端 Clash Meta (CMFA) 使用教程](https://clash-jichang.com/airport/client-android): 安卓端下载安装、订阅导入与分流配置。
 
-### 客户端下载与配置教程
-- [Windows VPN 连接类型与设置](https://clash-jichang.com/proxy/windows-vpn-connection-types): 区分 Windows 内置 VPN、Radmin 虚拟局域网、FortiClient 企业接入和机场订阅客户端。
-- [全平台科学上网客户端下载与使用汇总](https://clash-jichang.com/airport/software.html): 包含 Windows、macOS、Android、iOS、Linux 及路由器客户端 (Clash Verge Rev, Shadowrocket, sing-box, V2RayNG, v2rayN, Hiddify) 下载引导。
-- [Windows 端 Clash Verge Rev 安装与配置教程](https://clash-jichang.com/airport/client-windows.html): 手把手教学 Windows 平台 Clash Verge Rev 安装、一键导入订阅、开启 TUN 模式与系统代理。
-- [2026年10月 Clash Verge Rev 与 mihomo 更新解读](https://clash-jichang.com/proxy/clash-verge-mihomo-october-2026): 根据项目官方发布说明解释同名节点、Windows 服务、macOS DNS 与内核更新。
-- [Android 端 Clash Meta (CMFA) 使用教程](https://clash-jichang.com/airport/client-android.html): 安卓设备下载、配置订阅链接、设置分流与开机自启教程。
-- [iOS 苹果小火箭 Shadowrocket 使用指南](https://clash-jichang.com/airport/client-ios.html): 苹果 iPhone/iPad 设备美区 Apple ID 获取、Shadowrocket 购买下载、订阅导入与节点测试。
-- [免费美区 Apple ID 账号共享](https://clash-jichang.com/airport/apple-id-shared.html): 定期更新可用共享 Apple ID，方便下载 Shadowrocket、Quantumult X 等 iOS 代理软件。
+### 机场推荐、专线对比与代表性服务商资料
+- [机场推荐总览与选购参考](https://clash-jichang.com/airport/): 汇总 38 家机场公开套餐、线路说明、独立资料页与选购决策方法。
+- [2026机场对比表](https://clash-jichang.com/airport/compare): 一张表横向对比起步价、线路类型、优惠码与评测更新日期。
+- [2026性价比机场排行](https://clash-jichang.com/airport/best-value): 按起步月价从低到高排序，附流量与线路对比。
+- [稳定机场选择参考](https://clash-jichang.com/airport/best-airport-2026): 按 IPLC/IEPL 专线、晚高峰表现与长期运营记录整理。
+- [2026便宜机场推荐（学生党）](https://clash-jichang.com/airport/cheap-airport): 月付 10 元以下低门槛套餐与不限时按量流量包汇总。
+- [专线机场对比：IEPL 与 IPLC 区别解析](https://clash-jichang.com/airport/iepl-iplc): 从物理链路、过墙机制、延迟与价格解析端到端国际专线。
+- [2026机场优惠码汇总](https://clash-jichang.com/airport/coupons): 已收录优惠码、适用机场与结算核对提醒。
+- [机场库（全部服务商索引）](https://clash-jichang.com/airport/brands): 全部正常运营机场与风险预警服务商总索引。
+- [Nice加速机场评测与套餐资料](https://clash-jichang.com/airport/nice): IEPL 南北双通道专线，10元/月起（年付40G/月），提供家宽节点与纯净 AI 解锁节点。
+- [极连云机场评测与套餐资料](https://clash-jichang.com/airport/jilianyun): IPLC 专线，8元/月起（年付60G/月），不限速不限设备，附8折优惠码。
+- [边界云机场评测与套餐资料](https://clash-jichang.com/airport/bianjiyun): IEPL 优化专线，年付折合12.33元/月起，提供 3 天无理由退款保障。
+- [机场观察与状态核对](https://clash-jichang.com/airport/observation): 区分官方公告、可复核事实与待证实风险线索。
+- [机场跑路与高风险预警名单](https://clash-jichang.com/airport/paolu): 汇总失联、停服与高风险机场记录及防跑路 5 原则。
 
-### 协议与技术深度解析
-- [免费机场与 GitHub 节点核查](https://clash-jichang.com/proxy/free-airport-github-guide): 解释公益机场、公开节点列表、Clash 订阅格式和安全核查步骤。
-- [Proton VPN、NordVPN 与 Urban VPN 对比](https://clash-jichang.com/proxy/proton-nord-urban-vpn-guide): 比较免费方案、官方软件下载、隐私说明与 Windows 使用场景。
-- [机场核心关键词合并与选购指南](https://clash-jichang.com/proxy/airport-keyword-guide-2026.html): 合并机场推荐、稳定机场、便宜机场、IPLC/IEPL、节点地区、倍率、设备数与订阅故障等搜索意图，提供可执行的机场选购流程。
-- [专线机场对比：IEPL 与 IPLC 区别解析](https://clash-jichang.com/airport/iepl-iplc.html): 从物理链路、过墙机制、延迟表现与价格区间解析端到端国际专线。
-- [Hysteria 2 (歇斯底里) 协议原理与配置](https://clash-jichang.com/proxy/hysteria-guide.html): 基于 UDP QUIC 的下一代代理协议，解决恶劣网络环境下的丢包与高延迟问题。
-- [AnyTLS 协议原理与客户端配置](https://clash-jichang.com/proxy/anytls-guide.html): 2026 新一代防封锁协议分析与 sing-box 服务端/客户端部署实战。
+### 代理协议与网络排障深度指南
+- [Hysteria 2（歇斯底里2）协议原理与配置指南](https://clash-jichang.com/proxy/hysteria-guide): 基于 UDP/QUIC 的高速抗丢包代理协议解析与客户端支持清单。
+- [AnyTLS 协议原理与客户端配置](https://clash-jichang.com/proxy/anytls-guide): 新一代抗封锁协议原理解析与 sing-box 配置参考。
+- [电信、联通、移动宽带翻墙速度差异解析](https://clash-jichang.com/proxy/isp-speed-differences): 对比三大运营商出海路由特性与晚高峰丢包优化建议。
+- [机场流媒体解锁原理解析](https://clash-jichang.com/proxy/streaming-unlock-guide): 解析原生 IP、DNS 解锁与 Netflix/Disney+/TikTok/ChatGPT 区域限制。
+- [双机场备用策略指南](https://clash-jichang.com/proxy/backup-airport-guide): 用主力专线+低价备用小包避免单点断流。
+- [常见问题解答（FAQ）](https://clash-jichang.com/faq/): 覆盖订阅更新失败、节点掉速、协议兼容与账号解锁高频排障问答。
 
-### AI 工具与流媒体使用指南
-- [ChatGPT / Claude 专用机场推荐与解锁](https://clash-jichang.com/ai/): 解决 OpenAI / Anthropic 节点封锁、1020 报错与降智问题，推荐具备原生住宅 IP 的节点机场。
-- [2026 AI中转站总览与选型指南](https://clash-jichang.com/ai/ai-relay-stations-2026.html): 汇总黑喵、快AI、科技狐和犀速AI四类 AI 中转平台，比较国内模型、多供应商、倍率、API兼容、成本与隐私。
-- [黑喵中转站评测](https://clash-jichang.com/ai/heimao-ai-review.html): 主打国内模型与中文任务，适合中文写作、总结、客服和国产模型 API 测试。
-- [快AI模型评测](https://clash-jichang.com/ai/kuai-ai-review.html): 多供应商模型聚合入口，覆盖 Anthropic、DeepSeek、Google、OpenAI 等分类，适合模型横向对比。
-- [科技狐模型评测](https://clash-jichang.com/ai/keji-hu-review.html): 以模型分组和倍率筛选为特色，适合关注成本、代码、视觉与生图任务的用户。
-- [犀速AI 模型平台评测](https://clash-jichang.com/ai/xisu-ai-review): 覆盖 Claude、GPT、Gemini、Grok、OpenAI Responses 和 Images 端点，补充国内网络直接使用 Codex、Gemini，以及模型筛选、Token 成本与 API 接入核查方法。
-- [ChatGPT 国内注册与升级 Plus 教程](https://clash-jichang.com/ai/chatgpt.html): 无需外卡完成 ChatGPT 账号注册、GPT-4o 订阅升级与常见问题排查。
-- [Claude 3.5 Sonnet 国内使用指南](https://clash-jichang.com/ai/claude-guide.html): 防止 Claude 账号封禁的节点选择技巧与使用规范。
-- [Cursor AI 编辑器安装与配置](https://clash-jichang.com/ai/cursor-guide.html): 提升代码编写效率的 AI 智能编辑器使用与节点加速指导。
-- [流媒体与 AI 账号合租平台推荐](https://clash-jichang.com/account/platforms.html): 盘点奈飞 (Netflix)、迪士尼 (Disney+)、YouTube Premium、ChatGPT Plus 正规合租平台。
+### AI 工具、AI 中转站与账号合租
+- [AI 使用指南首页](https://clash-jichang.com/ai/): ChatGPT、Claude、Gemini、Grok、Cursor 国内访问注册与节点选择。
+- [2026 AI 中转站总览与选型指南](https://clash-jichang.com/ai/ai-relay-stations-2026): 对比黑喵、快AI、科技狐、犀速AI四类平台模型覆盖、倍率与 API 兼容性。
+- [ChatGPT 国内注册与 Plus 升级教程](https://clash-jichang.com/ai/chatgpt): 账号注册、1020 报错与降智排查及原生 IP 建议。
+- [Claude 国内注册与防封号指南](https://clash-jichang.com/ai/claude-guide): 纯净节点筛选、风控避坑与 API 替代接入。
+- [流媒体与 AI 账号合租平台推荐](https://clash-jichang.com/account/platforms): Netflix、Disney+、YouTube Premium、ChatGPT Plus 正规合租平台对比。
+- [银河录像局优惠码与评测](https://clash-jichang.com/account/yinheluxiangju): 银河录像局平台套餐、优惠码与使用说明。
+- [账号星球优惠码与评测](https://clash-jichang.com/account/zhanghaoxingqiu): 账号星球平台独立账号、流媒体/AI 拼车与购前注意事项。
 
-### 网站权威度与评测标准 (E-E-A-T)
-- [关于道一博客、内容方法与推广披露](https://clash-jichang.com/about.html): 说明公开资料来源、本站实际验证限制、更新日期口径、推广链接披露和联系方式。
+### 网站透明度与方法论（E-E-A-T）
+- [关于道一博客、评测方法与推广披露](https://clash-jichang.com/about): 公开资料来源、验证边界、更新口径与联系方式。
+- [推广披露与独立性声明](https://clash-jichang.com/disclosure): `/go/` 推广链接说明与独立内容原则。

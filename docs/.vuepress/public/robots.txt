@@ -1,9 +1,13 @@
+# 道一博客 (clash-jichang.com) robots.txt
+# AI / LLM 内容索引: https://clash-jichang.com/llms.txt 与 https://clash-jichang.com/llms-full.txt
+
 User-agent: *
 Allow: /
 Disallow: /api/
 Allow: /api/appleid
 Disallow: /umami/
 Disallow: /go/
+Disallow: /monitoring/
 
 # Google & Google AI 爬虫
 User-agent: Googlebot
@@ -13,8 +17,9 @@ Disallow: /api/
 Allow: /api/appleid
 Disallow: /umami/
 Disallow: /go/
+Disallow: /monitoring/
 
-# Bing 必应 & Bing AI 爬虫
+# Bing 必应 & Bing AI / Copilot 爬虫
 User-agent: Bingbot
 User-agent: AdIdxBot
 Allow: /
@@ -22,8 +27,10 @@ Disallow: /api/
 Allow: /api/appleid
 Disallow: /umami/
 Disallow: /go/
+Disallow: /monitoring/
 
-# OpenAI / ChatGPT 爬虫
+# OpenAI / ChatGPT Search 爬虫
+User-agent: OAI-SearchBot
 User-agent: GPTBot
 User-agent: ChatGPT-User
 Allow: /
@@ -31,54 +38,52 @@ Disallow: /api/
 Allow: /api/appleid
 Disallow: /umami/
 Disallow: /go/
+Disallow: /monitoring/
 
-# DeepSeek 智能爬虫
-User-agent: DeepSeek-Bot
+# Anthropic / Claude 爬虫
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 Allow: /
 Disallow: /api/
 Allow: /api/appleid
 Disallow: /umami/
 Disallow: /go/
+Disallow: /monitoring/
 
-# 字节跳动 / 豆包 AI 爬虫
+# Perplexity AI 爬虫
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Allow: /api/appleid
+Disallow: /umami/
+Disallow: /go/
+Disallow: /monitoring/
+
+# Apple AI 爬虫
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Allow: /api/appleid
+Disallow: /umami/
+Disallow: /go/
+Disallow: /monitoring/
+
+# DeepSeek / 豆包 / 百度 / 夸克 / 搜狗 / 360
+User-agent: DeepSeek-Bot
 User-agent: Bytespider
 User-agent: Bytespider-AI
-Allow: /
-Disallow: /api/
-Allow: /api/appleid
-Disallow: /umami/
-Disallow: /go/
-
-# 百度 / 文心一言 & 搜索引擎
 User-agent: Baiduspider
-Allow: /
-Disallow: /api/
-Allow: /api/appleid
-Disallow: /umami/
-Disallow: /go/
-
-# 阿里 / 通义千问 & 夸克搜索
 User-agent: YisouSpider
-Allow: /
-Disallow: /api/
-Allow: /api/appleid
-Disallow: /umami/
-Disallow: /go/
-
-# 搜狗搜索
 User-agent: Sogou web spider
-Allow: /
-Disallow: /api/
-Allow: /api/appleid
-Disallow: /umami/
-Disallow: /go/
-
-# 360 智脑 / 奇虎搜索
 User-agent: 360Spider
 Allow: /
 Disallow: /api/
 Allow: /api/appleid
 Disallow: /umami/
 Disallow: /go/
+Disallow: /monitoring/
 
 Sitemap: https://clash-jichang.com/sitemap.xml

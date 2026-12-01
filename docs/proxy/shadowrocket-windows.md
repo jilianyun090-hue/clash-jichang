@@ -1,6 +1,6 @@
 ---
 title: "Shadowrocket Windows 下载与安装配置指南"
-description: "2026年最新 Shadowrocket Windows (小火箭 PC 电脑版) 下载与替代解决方案全攻略！解答 Shadowrocket 是否有 Windows 官方客户端，手把手教你利用 WSA 安卓子系统或使用 Shadowsocks Windows / Clash Verge Rev / Sing-box 实现 PC 端高效科学上网与节点导入。"
+description: "2026年Shadowrocket Windows电脑版下载与替代配置指南：解答小火箭是否有官方PC客户端，提供Clash Verge Rev、v2rayN与sing-box等Windows最佳平替方案及节点订阅导入教程。"
 head:
   - - meta
     - name: keywords
