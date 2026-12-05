@@ -10,10 +10,7 @@ head:
       content: zh-CN
 tag:
   - 科学上网
-  - 运营商
-  - 机场选购
-  - 网络加速
-  - BGP
+  - 协议与线路
 category: 科学上网知识库
 date: 2026-04-23
 ---

@@ -6,13 +6,8 @@ head:
     - name: keywords
       content: 暗影火箭, 影子火箭, Shadowrocket 官网, 小火箭下载, 暗影火箭IOS, iOS翻墙, iPhone科学上网, 小火箭共享账号网站, 美区Apple ID, 梯子工具, Shadowrocket教程
 tag:
-  - 暗影火箭
-  - 影子火箭
+  - 客户端配置
   - Shadowrocket
-  - 小火箭
-  - iOS
-  - Apple ID
-  - 翻墙教程
 date: 2026-03-07
 ---
 

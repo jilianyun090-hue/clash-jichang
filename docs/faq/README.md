@@ -5,9 +5,6 @@ keywords: 机场常见问题, 机场FAQ, 科学上网常见问题, Clash导入�
 tag:
   - 常见问题
   - 科学上网
-  - 机场推荐
-  - 客户端配置
-  - 故障排查
 category:
   - 常见问题
 sidebar: false

@@ -36,6 +36,10 @@ head:
     <div class="card-title">Cursor AI 编程</div>
     <div class="card-desc">AI辅助编程神器，让代码效率提升10倍的使用方法。</div>
   </a>
+  <a class="card-item" href="./chatgpt-claude-ip-risk-guide">
+    <div class="card-title">ChatGPT/Claude 封号降智排查</div>
+    <div class="card-desc">IP 纯净度检测、机房 IP 与住宅家宽区别、DNS/WebRTC 防泄漏与安全使用规范。</div>
+  </a>
   <a class="card-item" href="./openclaw-guide">
     <div class="card-title">OpenClaw (小龙虾) 教程</div>
     <div class="card-desc">史上最全手把手安装配置教程，支持接入飞书、Telegram 机器人。</div>

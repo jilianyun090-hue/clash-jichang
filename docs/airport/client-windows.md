@@ -6,10 +6,8 @@ head:
     - name: keywords
       content: Clash Verge,Clash下载,Windows翻墙,Mac翻墙,科学上网客户代理工具,TUN模式
 tag:
-  - Clash Verge
-  - Windows
-  - Mac
-  - 翻墙教程
+  - 客户端配置
+  - Clash配置
 date: 2026-03-07
 ---
 

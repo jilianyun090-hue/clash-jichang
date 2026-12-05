@@ -6,11 +6,8 @@ head:
     - name: keywords
       content: 小火箭共享账号网站, 小火箭免费账号, Shadowrocket共享账号, 免费美区Apple ID, 小火箭下载, 小火箭安装教程, 苹果免费小火箭, 科学上网
 tag:
-  - 小火箭
+  - 科学上网
   - Shadowrocket
-  - Apple ID
-  - 免费共享账号
-  - iOS翻墙
 category:
   - 科学上网知识库
 date: 2026-09-19

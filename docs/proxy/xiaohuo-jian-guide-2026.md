@@ -3,12 +3,8 @@ title: 2026年小火箭(暗影火箭/Shadowrocket)完整使用教程 - iOS梯子
 description: 2026年最详细的暗影火箭(影子火箭/Shadowrocket小火箭)使用教程，涵盖小火箭官网正版下载安装、小火箭共享账号网站获取、订阅导入、节点配置、分流规则设置、暗影火箭IOS配置、高性价比小火箭机场推荐等全方位指南。适合iPhone/iPad用户的科学上网必备工具。
 keywords: 暗影火箭, 影子火箭, 小火箭, Shadowrocket, Shadowrocket 官网, 小火箭共享账号网站, 小火箭教程, Shadowrocket下载, 暗影火箭IOS, 小火箭订阅, iOS梯子, iPhone翻墙, 性价比机场, 梯子工具
 tag:
-  - 暗影火箭
-  - 影子火箭
-  - 小火箭
-  - iOS翻墙
+  - 科学上网
   - Shadowrocket
-  - 客户端教程
 category:
   - 科学上网知识库
 ---

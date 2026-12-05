@@ -6,10 +6,8 @@ head:
     - name: keywords
       content: 黑喵中转站,黑喵AI评测,国内模型中转,AI中转站,国产大模型,中文AI,AI API,DeepSeek中转,智谱中转,腾讯混元,讯飞星火
 tag:
-  - 黑喵中转站
+  - AI工具
   - AI中转站
-  - 国内模型
-  - AI评测
 category:
   - AI工具
 ---

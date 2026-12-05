@@ -3,14 +3,8 @@ title: "2026暗影火箭(影子火箭/Shadowrocket)官网正版下载与小火�
 description: "2026年最新暗影火箭（影子火箭/Shadowrocket/小火箭）官网正版下载与客户端配置全攻略！深度揭秘Shadowrocket官网真伪、认准海外正版App、免费小火箭共享账号网站获取渠道与Shadowrocket Windows电脑版替代方案。手把手教你暗影火箭iOS下载安装、节点订阅导入与分流规则设置。"
 keywords: 暗影火箭, 影子火箭, Shadowrocket 官网, Shadowrocket官网, 小火箭, Shadowrocket下载, Shadowrocket下载, shadowrockets windows, 小火箭共享账号网站, Shadowrocket VPN, shadowrocket download, 梯子工具, 机场节点, 科学上网
 tag:
-  - 暗影火箭
-  - 影子火箭
+  - 科学上网
   - Shadowrocket
-  - 小火箭
-  - 小火箭共享账号网站
-  - Shadowrocket Windows
-  - iOS翻墙
-  - 梯子工具
 category:
   - 科学上网知识库
 head:

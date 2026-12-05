@@ -16,21 +16,8 @@ head:
     - name: content-language
       content: zh-CN
 tag:
-  - 国内中转
-  - 至暗时刻
-  - IP连坐
-  - IDC清退
-  - IEPL专线
-  - IPLC专线
-  - VPS自建
-  - Reality协议
-  - Hysteria2
-  - 境外SIM卡
-  - GFW封锁
   - 科学上网
-  - 机场推荐
-  - 翻墙
-  - 跨境网络
+  - 协议与线路
 ---
 
 ## 国内中转机场的"至暗时刻"：系统性打击下，我们该如何突围？

@@ -7,15 +7,7 @@ head:
       content: Hysteria协议,Hysteria2,翻墙协议,科学上网,QUIC协议,UDP代理,抗封锁,高速翻墙,代理协议,网络加速
 tag:
   - 科学上网
-  - Hysteria
-  - Hysteria2
-  - 翻墙协议
-  - QUIC
-  - UDP
-  - 代理工具
-  - 网络加速
-  - 2026翻墙
-  - 抗封锁
+  - 协议与线路
 ---
 
 ## Hysteria 协议详解：2026年最快的翻墙协议是什么？

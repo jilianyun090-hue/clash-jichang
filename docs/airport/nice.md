@@ -6,12 +6,8 @@ head:
     - name: keywords
       content: Nice加速,Nice加速机场,Nice加速评测,Nicecc,IEPL机场,家宽机场,AI解锁机场,机场推荐,科学上网
 tag:
-  - 机场推荐
-  - Nice加速
+  - 机场测评
   - IEPL专线
-  - 家宽节点
-  - AI解锁
-  - 科学上网
 category: 机场测评
 date: 2026-08-01
 ---

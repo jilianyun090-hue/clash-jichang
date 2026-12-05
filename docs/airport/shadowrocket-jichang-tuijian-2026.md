@@ -1,16 +1,13 @@
 ---
-title: "Shadowrocket机场推荐2026：小火箭节点订阅推荐与配置教程"
-description: "2026最新Shadowrocket机场推荐：精选15家适合小火箭使用的稳定机场订阅，包含iOS专用机场推荐、IPLC/IEPL专线机场，对比套餐价格与节点质量，附Shadowrocket订阅导入教程、小火箭配置方法和机场优惠码。"
+title: "Shadowrocket 小火箭节点订阅指南 2026：iOS 客户端选型与导入教程"
+description: "针对iOS小火箭（Shadowrocket）用户整理支持一键订阅导入的主流服务商，对比专线与中转线路的公开价格和协议支持，附美区Apple ID准备、二维码导入与分流规则配置步骤。"
 head:
   - - meta
     - name: keywords
-      content: Shadowrocket机场推荐,小火箭机场推荐,Shadowrocket节点推荐,小火箭订阅推荐,iOS机场推荐,Shadowrocket订阅
+      content: Shadowrocket,小火箭订阅,iOS科学上网,Shadowrocket配置,机场选型
 tag:
+  - 机场测评
   - Shadowrocket
-  - 小火箭
-  - 机场推荐
-  - iOS科学上网
-  - 节点推荐
 category: 机场测评
 date: 2026-11-22
 ---

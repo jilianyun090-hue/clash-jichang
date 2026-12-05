@@ -7,9 +7,6 @@ head:
       content: Grok,Grok AI,xAI,Grok使用教程,Grok国内使用,Grok Ani,Grok订阅,AI工具
 tag:
   - AI工具
-  - Grok
-  - xAI
-  - 注册教程
 ---
 
 Grok 是由 Elon Musk 主导的 xAI 公司发布的 AI 模型。与主打"信息整合"的传统助手不同，Grok 在推理、编程、实时搜索和互动体验上各有特色，还引入了 AI 陪伴系统 Grok Ani。

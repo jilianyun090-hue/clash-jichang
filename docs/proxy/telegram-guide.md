@@ -6,11 +6,8 @@ head:
     - name: keywords
       content: Telegram注册,电报教程,飞机注册,Telegram使用,Telegram隐私,Telegram群组,Telegram频道,Telegram机器科学上网,电报汉化
 tag:
-  - Telegram
   - 科学上网
-  - 注册教程
-  - 隐私安全
-  - 即时通讯
+  - 海外资源
 ---
 
 ![Telegram](/telegram-icon.png)

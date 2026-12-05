@@ -10,10 +10,7 @@ head:
       content: zh-CN
 tag:
   - 科学上网
-  - 机场客户端
-  - 新手入门
-  - Clash
-  - 一键连
+  - 客户端配置
 category: 科学上网知识库
 date: 2026-04-23
 ---

@@ -7,11 +7,7 @@ head:
       content: 翻墙后做什么, 科学上网网站, 国外网站推荐, YouTube, Google, Netflix, ChatGPT, GitHub, Telegram, 翻墙必备
 tag:
   - 科学上网
-  - 国外网站
-  - AI 工具
-  - 流媒体
-  - 社交平台
-  - 开发工具
+  - 海外资源
 ---
 
 翻墙后能访问的网站完整指南：按类别深度介绍 GitHub、YouTube、Google、Netflix 等国外主流网站。包含官网链接、核心功能、使用场景与独家实用技巧。

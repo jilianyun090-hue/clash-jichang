@@ -7,13 +7,8 @@ head:
     - name: keywords
       content: MetaCubeX, Clash核心, 代理客户端, 科学上网工具, Clash Verge, Clash Verge Rev, v2rayN, OpenClash, FlClash, ShellCrash, 客户端维护状态, 翻墙软件, 代理工具下载, Windows翻墙, macOS翻墙, Android翻墙, iOS翻墙, 路由器翻墙, 2026最新
 tag:
-  - MetaCubeX
-  - Clash客户端
-  - 代理软件
-  - 科学上网工具
-  - 翻墙软件下载
-  - 客户端维护状态
-  - 2026最新
+  - 科学上网
+  - 客户端配置
 ---
 
 MetaCubeX 核心及兼容客户端列表与维护状态，涵盖 Windows、macOS、Linux、Android、iOS、路由器、鸿蒙等全平台。

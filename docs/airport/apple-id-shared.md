@@ -5,17 +5,8 @@ category:
   - 客户端下载
   - 机场工具
 tag:
-  - 小火箭共享账号网站
-  - 暗影火箭
-  - 影子火箭
-  - 小火箭共享账号
-  - 美区ID共享
-  - 苹果ID共享
+  - 客户端配置
   - Shadowrocket
-  - 免费Apple ID
-  - 小火箭下载
-  - 科学上网
-  - 2026苹果ID
 head:
   - - meta
     - name: keywords

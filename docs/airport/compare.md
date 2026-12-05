@@ -19,37 +19,37 @@ date: 2026-10-20
 | 机场 | 起步价 | 线路 | 优惠码 | 评测更新 | 直达官网 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [锦云](/airport/jinyun) | ¥6/月起 | 中转 / 专线 | — | 2026-06-20 | [直达官网](https://clash-jichang.com/go/jinyun) |
-| [山海](/airport/shanhai) | ¥6/月起 | 专线 | — | 2026-05-20 | [直达官网](https://clash-jichang.com/go/shanhai) |
-| [寰宇云](/airport/huanyuyun) | ¥7.4/月起 | IEPL / 专线 | — | 2026-06-01 | [直达官网](https://clash-jichang.com/go/huanyuyun) |
+| [山海](/airport/shanhai) | ¥6/月起 | IEPL / 中转 / 专线 | — | 2026-05-20 | [直达官网](https://clash-jichang.com/go/shanhai) |
+| [寰宇云](/airport/huanyuyun) | ¥7.4/月起 | IPLC / IEPL / 中转 / 专线 | — | 2026-06-01 | [直达官网](https://clash-jichang.com/go/huanyuyun) |
 | [99吧](/airport/99bar) | ¥7.5/月起 | 见评测页 | `2026-99` | 2026-06-28 | [直达官网](https://clash-jichang.com/go/99bar) |
-| [光年梯](/airport/guangnianti) | ¥7.5/月起 | IPLC / 专线 | `GNT80` | 2026-05-28 | [直达官网](https://clash-jichang.com/go/guangnianti) |
+| [光年梯](/airport/guangnianti) | ¥7.5/月起 | IPLC / IEPL / 专线 | `GNT80` | 2026-05-28 | [直达官网](https://clash-jichang.com/go/guangnianti) |
 | [速界](/airport/sujie) | ¥7.5/月起 | 见评测页 | `sujie888` | 2026-06-28 | [直达官网](https://clash-jichang.com/go/sujie) |
 | [极连云](/airport/jilianyun) | ¥8/月起 | IPLC / 专线 | `JLY888` | 2026-06-03 | [直达官网](https://clash-jichang.com/go/jilianyun) |
 | [可信云](/airport/kexinyun) | ¥8/月起 | IEPL / 专线 | `kxy80` | 2026-06-28 | [直达官网](https://clash-jichang.com/go/kexinyun) |
-| [青云梯](/airport/qingyunti) | ¥8/月起 | IPLC / 专线 | — | 2026-05-11 | [直达官网](https://clash-jichang.com/go/qingyunti) |
-| [光速云](/airport/guangshuyun) | ¥8.25/月起 | BGP / 专线 | — | 2026-05-18 | [直达官网](https://clash-jichang.com/go/guangshuyun) |
-| [极速云](/airport/jisuyun) | ¥8.25/月起 | IEPL / BGP / 中转 / 专线 | — | 2026-05-27 | [直达官网](https://clash-jichang.com/go/jisuyun) |
+| [青云梯](/airport/qingyunti) | ¥8/月起 | IPLC / IEPL / BGP / 专线 | — | 2026-05-11 | [直达官网](https://clash-jichang.com/go/qingyunti) |
+| [光速云](/airport/guangshuyun) | ¥8.25/月起 | IPLC / IEPL / BGP / 中转 / 专线 | — | 2026-05-18 | [直达官网](https://clash-jichang.com/go/guangshuyun) |
+| [极速云](/airport/jisuyun) | ¥8.25/月起 | IPLC / IEPL / BGP / Anycast / 中转 / 专线 | — | 2026-05-27 | [直达官网](https://clash-jichang.com/go/jisuyun) |
 | [瞬云](/airport/shunyun) | ¥8.25/月起 | Anycast / 专线 | — | 2026-06-02 | [直达官网](https://clash-jichang.com/go/shunyun) |
 | [边缘节点](/airport/bianyuanjiedian) | ¥9/月起 | 中转 | — | 2026-06-28 | [直达官网](https://clash-jichang.com/go/bianyuanjiedian) |
 | [拼好连](/airport/pinhaolian) | ¥9.9/月起 | IEPL / BGP / 专线 | — | 2026-06-28 | [直达官网](https://clash-jichang.com/go/pinhaolian) |
-| [哆啦A梦](/airport/duolaameng) | ¥10/月起 | IEPL / 专线 | — | 2026-05-15 | [直达官网](https://clash-jichang.com/go/duolaameng) |
-| [可达加速器](/airport/keda) | ¥10/月起 | 中转 / 专线 | — | 2026-05-23 | [直达官网](https://clash-jichang.com/go/keda) |
+| [哆啦A梦](/airport/duolaameng) | ¥10/月起 | IEPL / BGP / 中转 / 专线 | — | 2026-05-15 | [直达官网](https://clash-jichang.com/go/duolaameng) |
+| [可达加速器](/airport/keda) | ¥10/月起 | IPLC / IEPL / BGP / 中转 / 专线 | — | 2026-05-23 | [直达官网](https://clash-jichang.com/go/keda) |
 | [快狸](/airport/kuaili) | ¥10/月起 | 专线 | `kl888` | 2026-06-28 | [直达官网](https://clash-jichang.com/go/kuaili) |
 | [LiZione](/airport/lizione) | ¥10/月起 | BGP / 中转 / 专线 | — | 2026-05-19 | [直达官网](https://clash-jichang.com/go/lizione) |
 | [Lumina](/airport/lumina) | ¥10/月起 | 中转 | — | 2026-06-28 | [直达官网](https://clash-jichang.com/go/lumina) |
-| [花云](/airport/huayunjichang) | ¥10.6/月起 | IEPL / BGP / 专线 | — | 2026-05-10 | [直达官网](https://clash-jichang.com/go/huayunjichang) |
+| [花云](/airport/huayunjichang) | ¥10.6/月起 | IEPL / BGP / 中转 / 专线 | — | 2026-05-10 | [直达官网](https://clash-jichang.com/go/huayunjichang) |
 | [鲲鹏加速](/airport/kunpeng) | ¥12/月起 | 专线 | — | 2026-09-26 | [直达官网](https://clash-jichang.com/go/kunpeng) |
 | [边界云](/airport/bianjiyun) | ¥12.33/月起 | IPLC / IEPL / 中转 / 专线 | — | 2026-05-29 | [直达官网](https://clash-jichang.com/go/bianjiyun) |
-| [山水云](/airport/shanshuiyun) | ¥14.99/月起 | IEPL / 专线 | — | 2026-05-26 | [直达官网](https://clash-jichang.com/go/shanshuiyun) |
-| [飞鸟](/airport/feiniaojichang) | ¥15/月起 | IEPL / 专线 | — | 2026-05-12 | [直达官网](https://clash-jichang.com/go/feiniaojichang) |
-| [龙猫云](/airport/longmaoyun) | ¥15/月起 | IEPL / 专线 | — | 2026-05-13 | [直达官网](https://clash-jichang.com/go/longmaoyun) |
-| [迅达VPN](/airport/xundavpn) | ¥15/月起 | BGP / 中转 / 专线 | — | 2026-05-24 | [直达官网](https://clash-jichang.com/go/xundavpn) |
-| [星岛梦](/airport/xingdaomeng) | ¥16/月起 | BGP / 中转 / 专线 | — | 2026-05-16 | [直达官网](https://clash-jichang.com/go/xingdaomeng) |
+| [山水云](/airport/shanshuiyun) | ¥14.99/月起 | IPLC / IEPL / 中转 / 专线 | — | 2026-05-26 | [直达官网](https://clash-jichang.com/go/shanshuiyun) |
+| [飞鸟](/airport/feiniaojichang) | ¥15/月起 | IPLC / IEPL / 中转 / 专线 | — | 2026-05-12 | [直达官网](https://clash-jichang.com/go/feiniaojichang) |
+| [龙猫云](/airport/longmaoyun) | ¥15/月起 | IEPL / BGP / 中转 / 专线 | — | 2026-05-13 | [直达官网](https://clash-jichang.com/go/longmaoyun) |
+| [迅达VPN](/airport/xundavpn) | ¥15/月起 | IEPL / BGP / 中转 / 专线 | — | 2026-05-24 | [直达官网](https://clash-jichang.com/go/xundavpn) |
+| [星岛梦](/airport/xingdaomeng) | ¥16/月起 | IPLC / IEPL / BGP / 中转 / 专线 | — | 2026-05-16 | [直达官网](https://clash-jichang.com/go/xingdaomeng) |
 | [灯塔](/airport/dengta) | ¥16.6/月起 | 见评测页 | — | 2026-09-15 | [直达官网](https://clash-jichang.com/go/dengta) |
 | [Edge-X](/airport/edge-x) | ¥16.8/月起 | IPLC / IEPL / 专线 | `xk808` | 2026-05-30 | [直达官网](https://clash-jichang.com/go/edge-x) |
 | [影子](/airport/yingzi) | ¥18.8/月起 | IEPL / 专线 | — | 2026-06-28 | [直达官网](https://clash-jichang.com/go/yingzi) |
-| [大哥云](/airport/dageyun) | ¥19.9/月起 | IPLC / IEPL / 专线 | — | 2026-05-14 | [直达官网](https://clash-jichang.com/go/dageyun) |
-| [全球云](/airport/quanqiuyun) | ¥20/月起 | IEPL / BGP / 中转 / 专线 | — | 2026-05-17 | [直达官网](https://clash-jichang.com/go/quanqiuyun) |
+| [大哥云](/airport/dageyun) | ¥19.9/月起 | IPLC / IEPL / BGP / 中转 / 专线 | — | 2026-05-14 | [直达官网](https://clash-jichang.com/go/dageyun) |
+| [全球云](/airport/quanqiuyun) | ¥20/月起 | IPLC / IEPL / BGP / 中转 / 专线 | — | 2026-05-17 | [直达官网](https://clash-jichang.com/go/quanqiuyun) |
 | [云图](/airport/yuntu) | ¥20/月起 | 中转 / 专线 | `yt88` | 2026-08-06 | [直达官网](https://clash-jichang.com/go/yuntu) |
 | [灵猫网络](/airport/lingmao) | 见评测页 | IPLC / 专线 | — | 2026-08-03 | [直达官网](https://clash-jichang.com/go/lingmao) |
 | [秒秒云](/airport/miaomiaoyun) | 见评测页 | BGP / 中转 / 专线 | — | 2026-05-25 | [直达官网](https://clash-jichang.com/go/miaomiaoyun) |
@@ -63,23 +63,28 @@ date: 2026-10-20
 
 对稳定性要求高、看重晚高峰表现的用户优先看专线。原理见[IEPL/IPLC 专线对比](/airport/iepl-iplc)。
 
-- [寰宇云](/airport/huanyuyun)（¥7.4/月起，IEPL / 专线）
-- [光年梯](/airport/guangnianti)（¥7.5/月起，IPLC / 专线）
+- [山海](/airport/shanhai)（¥6/月起，IEPL / 中转 / 专线）
+- [寰宇云](/airport/huanyuyun)（¥7.4/月起，IPLC / IEPL / 中转 / 专线）
+- [光年梯](/airport/guangnianti)（¥7.5/月起，IPLC / IEPL / 专线）
 - [极连云](/airport/jilianyun)（¥8/月起，IPLC / 专线）
 - [可信云](/airport/kexinyun)（¥8/月起，IEPL / 专线）
-- [青云梯](/airport/qingyunti)（¥8/月起，IPLC / 专线）
-- [极速云](/airport/jisuyun)（¥8.25/月起，IEPL / BGP / 中转 / 专线）
+- [青云梯](/airport/qingyunti)（¥8/月起，IPLC / IEPL / BGP / 专线）
+- [光速云](/airport/guangshuyun)（¥8.25/月起，IPLC / IEPL / BGP / 中转 / 专线）
+- [极速云](/airport/jisuyun)（¥8.25/月起，IPLC / IEPL / BGP / Anycast / 中转 / 专线）
 - [拼好连](/airport/pinhaolian)（¥9.9/月起，IEPL / BGP / 专线）
-- [哆啦A梦](/airport/duolaameng)（¥10/月起，IEPL / 专线）
-- [花云](/airport/huayunjichang)（¥10.6/月起，IEPL / BGP / 专线）
+- [哆啦A梦](/airport/duolaameng)（¥10/月起，IEPL / BGP / 中转 / 专线）
+- [可达加速器](/airport/keda)（¥10/月起，IPLC / IEPL / BGP / 中转 / 专线）
+- [花云](/airport/huayunjichang)（¥10.6/月起，IEPL / BGP / 中转 / 专线）
 - [边界云](/airport/bianjiyun)（¥12.33/月起，IPLC / IEPL / 中转 / 专线）
-- [山水云](/airport/shanshuiyun)（¥14.99/月起，IEPL / 专线）
-- [飞鸟](/airport/feiniaojichang)（¥15/月起，IEPL / 专线）
-- [龙猫云](/airport/longmaoyun)（¥15/月起，IEPL / 专线）
+- [山水云](/airport/shanshuiyun)（¥14.99/月起，IPLC / IEPL / 中转 / 专线）
+- [飞鸟](/airport/feiniaojichang)（¥15/月起，IPLC / IEPL / 中转 / 专线）
+- [龙猫云](/airport/longmaoyun)（¥15/月起，IEPL / BGP / 中转 / 专线）
+- [迅达VPN](/airport/xundavpn)（¥15/月起，IEPL / BGP / 中转 / 专线）
+- [星岛梦](/airport/xingdaomeng)（¥16/月起，IPLC / IEPL / BGP / 中转 / 专线）
 - [Edge-X](/airport/edge-x)（¥16.8/月起，IPLC / IEPL / 专线）
 - [影子](/airport/yingzi)（¥18.8/月起，IEPL / 专线）
-- [大哥云](/airport/dageyun)（¥19.9/月起，IPLC / IEPL / 专线）
-- [全球云](/airport/quanqiuyun)（¥20/月起，IEPL / BGP / 中转 / 专线）
+- [大哥云](/airport/dageyun)（¥19.9/月起，IPLC / IEPL / BGP / 中转 / 专线）
+- [全球云](/airport/quanqiuyun)（¥20/月起，IPLC / IEPL / BGP / 中转 / 专线）
 - [灵猫网络](/airport/lingmao)（见评测页，IPLC / 专线）
 - [Nice加速](/airport/nice)（见评测页，IPLC / IEPL / 专线）
 
@@ -87,33 +92,40 @@ date: 2026-10-20
 
 全家多设备、宿舍或路由器共享可优先看不限设备数的机场（以评测页与官网说明为准）。
 
+- [山海](/airport/shanhai)（¥6/月起）
 - [速界](/airport/sujie)（¥7.5/月起）
 - [可信云](/airport/kexinyun)（¥8/月起）
+- [青云梯](/airport/qingyunti)（¥8/月起）
+- [光速云](/airport/guangshuyun)（¥8.25/月起）
+- [极速云](/airport/jisuyun)（¥8.25/月起）
 - [边缘节点](/airport/bianyuanjiedian)（¥9/月起）
 - [快狸](/airport/kuaili)（¥10/月起）
 - [Lumina](/airport/lumina)（¥10/月起）
 - [边界云](/airport/bianjiyun)（¥12.33/月起）
+- [山水云](/airport/shanshuiyun)（¥14.99/月起）
+- [星岛梦](/airport/xingdaomeng)（¥16/月起）
+- [全球云](/airport/quanqiuyun)（¥20/月起）
 
 ### 低价入门机场（起步 ¥10/月以内） {#budget}
 
 预算有限或第一次尝试，先用低价月付试水。更系统的比较见[性价比机场排行](/airport/best-value)与[便宜机场推荐](/airport/cheap-airport)。
 
 - [锦云](/airport/jinyun)（¥6/月起，中转 / 专线）
-- [山海](/airport/shanhai)（¥6/月起，专线）
-- [寰宇云](/airport/huanyuyun)（¥7.4/月起，IEPL / 专线）
+- [山海](/airport/shanhai)（¥6/月起，IEPL / 中转 / 专线）
+- [寰宇云](/airport/huanyuyun)（¥7.4/月起，IPLC / IEPL / 中转 / 专线）
 - [99吧](/airport/99bar)（¥7.5/月起，见评测页）
-- [光年梯](/airport/guangnianti)（¥7.5/月起，IPLC / 专线）
+- [光年梯](/airport/guangnianti)（¥7.5/月起，IPLC / IEPL / 专线）
 - [速界](/airport/sujie)（¥7.5/月起，见评测页）
 - [极连云](/airport/jilianyun)（¥8/月起，IPLC / 专线）
 - [可信云](/airport/kexinyun)（¥8/月起，IEPL / 专线）
-- [青云梯](/airport/qingyunti)（¥8/月起，IPLC / 专线）
-- [光速云](/airport/guangshuyun)（¥8.25/月起，BGP / 专线）
-- [极速云](/airport/jisuyun)（¥8.25/月起，IEPL / BGP / 中转 / 专线）
+- [青云梯](/airport/qingyunti)（¥8/月起，IPLC / IEPL / BGP / 专线）
+- [光速云](/airport/guangshuyun)（¥8.25/月起，IPLC / IEPL / BGP / 中转 / 专线）
+- [极速云](/airport/jisuyun)（¥8.25/月起，IPLC / IEPL / BGP / Anycast / 中转 / 专线）
 - [瞬云](/airport/shunyun)（¥8.25/月起，Anycast / 专线）
 - [边缘节点](/airport/bianyuanjiedian)（¥9/月起，中转）
 - [拼好连](/airport/pinhaolian)（¥9.9/月起，IEPL / BGP / 专线）
-- [哆啦A梦](/airport/duolaameng)（¥10/月起，IEPL / 专线）
-- [可达加速器](/airport/keda)（¥10/月起，中转 / 专线）
+- [哆啦A梦](/airport/duolaameng)（¥10/月起，IEPL / BGP / 中转 / 专线）
+- [可达加速器](/airport/keda)（¥10/月起，IPLC / IEPL / BGP / 中转 / 专线）
 - [快狸](/airport/kuaili)（¥10/月起，专线）
 - [LiZione](/airport/lizione)（¥10/月起，BGP / 中转 / 专线）
 - [Lumina](/airport/lumina)（¥10/月起，中转）

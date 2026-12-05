@@ -1,14 +1,12 @@
 ---
 title: "Bing 流量监控仪表板"
-description: "实时监控网站在 Bing 搜索中的流量数据、关键词排名和点击率"
+description: "道一博客内部监控页面：用于查看和记录网站在 Bing 搜索中的点击次数、印象数、点击率与平均排名变化趋势，已设置 noindex 不参与搜索引擎公开索引。"
 head:
   - - meta
     - name: robots
       content: noindex,follow
 tag:
-  - 监控
-  - SEO
-  - Bing流量
+  - 站点维护
 category: 工具
 ---
 

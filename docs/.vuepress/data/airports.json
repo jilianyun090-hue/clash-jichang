@@ -28,9 +28,11 @@
     "status": "active",
     "affiliateUrl": "https://shanhai.sbs/#/register?code=qVTbPfWP",
     "lineTypes": [
+      "IEPL",
+      "中转",
       "专线"
     ],
-    "unlimitedDevice": false
+    "unlimitedDevice": true
   },
   {
     "slug": "huanyuyun",
@@ -44,7 +46,9 @@
     "status": "active",
     "affiliateUrl": "https://hyy.52kok.cn/#/register?code=K6h5VWw2",
     "lineTypes": [
+      "IPLC",
       "IEPL",
+      "中转",
       "专线"
     ],
     "unlimitedDevice": false
@@ -76,6 +80,7 @@
     "affiliateUrl": "https://gnt001.gntvipaff.cc/#/?code=j1ufpE44",
     "lineTypes": [
       "IPLC",
+      "IEPL",
       "专线"
     ],
     "unlimitedDevice": false
@@ -141,9 +146,11 @@
     "affiliateUrl": "https://airportgo.org/",
     "lineTypes": [
       "IPLC",
+      "IEPL",
+      "BGP",
       "专线"
     ],
-    "unlimitedDevice": false
+    "unlimitedDevice": true
   },
   {
     "slug": "guangshuyun",
@@ -157,10 +164,13 @@
     "status": "active",
     "affiliateUrl": "https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL",
     "lineTypes": [
+      "IPLC",
+      "IEPL",
       "BGP",
+      "中转",
       "专线"
     ],
-    "unlimitedDevice": false
+    "unlimitedDevice": true
   },
   {
     "slug": "jisuyun",
@@ -174,12 +184,14 @@
     "status": "active",
     "affiliateUrl": "https://tg.sintotgch.com/#/register?code=RENHYxqv",
     "lineTypes": [
+      "IPLC",
       "IEPL",
       "BGP",
+      "Anycast",
       "中转",
       "专线"
     ],
-    "unlimitedDevice": false
+    "unlimitedDevice": true
   },
   {
     "slug": "shunyun",
@@ -245,6 +257,8 @@
     "affiliateUrl": "https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k",
     "lineTypes": [
       "IEPL",
+      "BGP",
+      "中转",
       "专线"
     ],
     "unlimitedDevice": false
@@ -261,6 +275,9 @@
     "status": "active",
     "affiliateUrl": "https://1.mkd997.com/#/register?code=JgTY5JiT",
     "lineTypes": [
+      "IPLC",
+      "IEPL",
+      "BGP",
       "中转",
       "专线"
     ],
@@ -330,6 +347,7 @@
     "lineTypes": [
       "IEPL",
       "BGP",
+      "中转",
       "专线"
     ],
     "unlimitedDevice": false
@@ -337,10 +355,10 @@
   {
     "slug": "naiyun",
     "name": "奈云",
-    "title": "奈云机场怎么样？套餐、线路与订阅信息整理",
-    "date": "2026-05-22",
+    "title": "奈云机场怎么样？确认跑路停服记录与避坑提示",
+    "date": "2026-06-20",
     "path": "/airport/naiyun",
-    "priceText": "月均起价约 ¥10.6/月，支持微信/支付宝付款",
+    "priceText": "月均起价约 ¥10.6/月",
     "fromMonthly": 10.6,
     "coupon": "",
     "status": "warning",
@@ -398,10 +416,12 @@
     "status": "active",
     "affiliateUrl": "https://47.86.34.254:5210/#/register?code=jkziWeb8",
     "lineTypes": [
+      "IPLC",
       "IEPL",
+      "中转",
       "专线"
     ],
-    "unlimitedDevice": false
+    "unlimitedDevice": true
   },
   {
     "slug": "feiniaojichang",
@@ -415,7 +435,9 @@
     "status": "active",
     "affiliateUrl": "https://airportgo.org/",
     "lineTypes": [
+      "IPLC",
       "IEPL",
+      "中转",
       "专线"
     ],
     "unlimitedDevice": false
@@ -433,6 +455,8 @@
     "affiliateUrl": "https://airportgo.org/",
     "lineTypes": [
       "IEPL",
+      "BGP",
+      "中转",
       "专线"
     ],
     "unlimitedDevice": false
@@ -449,6 +473,7 @@
     "status": "active",
     "affiliateUrl": "https://sulianproxy.com/register?code=lfITU4zy",
     "lineTypes": [
+      "IEPL",
       "BGP",
       "中转",
       "专线"
@@ -467,11 +492,13 @@
     "status": "active",
     "affiliateUrl": "https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj",
     "lineTypes": [
+      "IPLC",
+      "IEPL",
       "BGP",
       "中转",
       "专线"
     ],
-    "unlimitedDevice": false
+    "unlimitedDevice": true
   },
   {
     "slug": "dengta",
@@ -536,6 +563,8 @@
     "lineTypes": [
       "IPLC",
       "IEPL",
+      "BGP",
+      "中转",
       "专线"
     ],
     "unlimitedDevice": false
@@ -552,12 +581,13 @@
     "status": "active",
     "affiliateUrl": "https://haozevpn.gcvipaff.cc/#/?code=WRQJc2v4",
     "lineTypes": [
+      "IPLC",
       "IEPL",
       "BGP",
       "中转",
       "专线"
     ],
-    "unlimitedDevice": false
+    "unlimitedDevice": true
   },
   {
     "slug": "yuntu",
@@ -579,16 +609,15 @@
   {
     "slug": "yinyun",
     "name": "隐云",
-    "title": "隐云机场怎么样？套餐、线路与订阅信息整理",
-    "date": "2026-05-21",
+    "title": "隐云机场怎么样？现状与高危联动风险预警",
+    "date": "2026-06-20",
     "path": "/airport/yinyun",
-    "priceText": "月均起价约 ¥25/月，支持微信/支付宝付款",
+    "priceText": "月均起价约 ¥25/月",
     "fromMonthly": 25,
     "coupon": "",
     "status": "warning",
     "affiliateUrl": "https://haozevpn.civetaff.com/#/?code=1pboeliL",
     "lineTypes": [
-      "IPLC",
       "专线"
     ],
     "unlimitedDevice": false

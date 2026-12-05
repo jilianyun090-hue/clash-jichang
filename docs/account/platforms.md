@@ -6,15 +6,8 @@ head:
     - name: keywords
       content: 银河录像局, 账号星球, 奈飞, 奈飞合租, 银河录像局优惠码, 账号星球官网, Netflix合租, 流媒体合租, 合租平台, 共享账号, ChatGPT合租, 拼车平台
 tag:
-  - 银河录像局
-  - 账号星球
-  - 奈飞
-  - 奈飞合租
   - 账号合租
-  - 合租平台
-  - Netflix合租
-  - ChatGPT合租
-  - 拼车平台
+  - 流媒体
 category:
   - 账号合租
 ---

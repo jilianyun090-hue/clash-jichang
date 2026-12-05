@@ -7,9 +7,6 @@ head:
       content: Midjourney,AI绘画,AI生成图片,Midjourney教程,Prompt提示词,AI艺术,文生图,Midjourney注册,Discord
 tag:
   - AI工具
-  - Midjourney
-  - AI绘画
-  - 设计工具
 ---
 
 Midjourney 是一款 AI 图像生成工具，通过文字描述（Prompt）即可生成风格多样的图像，设计师、插画师和普通用户都可以用它做视觉创作。

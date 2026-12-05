@@ -162,6 +162,7 @@ export default hopeTheme({
                 text: "AI 工具与平台",
                 children: [
                     { text: "AI使用指南首页", link: "" },
+                    { text: "ChatGPT/Claude 封号降智排查", link: "chatgpt-claude-ip-risk-guide" },
                     { text: "ChatGPT国内注册与使用", link: "chatgpt" },
                     { text: "Claude国内注册与使用教程", link: "claude-guide" },
                     { text: "Google Gemini使用指南", link: "gemini" },
@@ -212,6 +213,7 @@ export default hopeTheme({
                     { text: "SSR与Trojan协议性能对比", link: "protocol-comparison" },
                     { text: "Hysteria2最快协议详解", link: "hysteria-guide" },
                     { text: "AnyTLS新协议原理与配置", link: "anytls-guide" },
+                    { text: "sing-box 与 VLESS Reality 入门", link: "sing-box-vless-reality-guide" },
                     { text: "机场流媒体解锁原理解析", link: "streaming-unlock-guide" },
                 ],
             },
@@ -238,6 +240,7 @@ export default hopeTheme({
                 collapsible: true,
                 children: [
                     { text: "备用机场与双订阅策略", link: "backup-airport-guide" },
+                    { text: "Clash Verge TUN 与 DNS 排障", link: "clash-verge-dns-tun-troubleshooting" },
                     { text: "翻墙后必逛境外网站", link: "after-fanqiang-guide" },
                     { text: "有哪些国外网站被墙", link: "gfw-websites" },
                     { text: "国内中转拔线专线枯竭", link: "relay-crackdown-2026" },
@@ -283,11 +286,12 @@ export default hopeTheme({
                     }
                 };
 
-                // 自动生成的聚合页（标签、分类、文章列表、时间轴等）不参与索引，
+                // 自动生成的聚合页、内部监控页与 404 页不参与索引，
                 // 但仍输出完整长度（95+字符）的元描述，避免 Bing Site Scan 报告全站“元描述过短”警告。
-                if (/^\/(tag|category|article|timeline|star)\//.test(page.path)) {
+                const normalizedPath = page.path.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+                if (/^\/(tag|category|article|timeline|star|monitoring)(\/|$)/.test(normalizedPath) || normalizedPath === '/404') {
                     const topic = page.title || '专题';
-                    const desc = `道一博客「${topic}」专题文章归档与站内导航：汇总该主题相关的2026年机场测评、IPLC/IEPL专线对比、Clash与Shadowrocket小火箭配置教程及AI工具使用指南，方便按标签快速检索查阅。`;
+                    const desc = `道一博客「${topic}」归档与站内导航：汇总该主题相关的2026年机场测评、IPLC/IEPL专线对比、Clash与Shadowrocket小火箭配置教程及AI工具使用指南，方便按分类与标签快速检索查阅。`;
                     upsertMeta({ name: 'description' }, desc);
                     upsertMeta({ property: 'og:description' }, desc);
                 }
@@ -302,15 +306,23 @@ export default hopeTheme({
                 upsertMeta({ name: 'twitter:card' }, 'summary_large_image');
                 if (!head.some(item => item[0] === 'meta' && item[1].property === 'og:image')) {
                     head.push(['meta', { property: 'og:image', content: 'https://clash-jichang.com/globe.png' }]);
-                    head.push(['meta', { property: 'og:image:width', content: '610' }]);
-                    head.push(['meta', { property: 'og:image:height', content: '610' }]);
+                    head.push(['meta', { property: 'og:image:width', content: '320' }]);
+                    head.push(['meta', { property: 'og:image:height', content: '320' }]);
                 }
                 if (!head.some(item => item[0] === 'meta' && item[1].name === 'twitter:image')) {
                     head.push(['meta', { name: 'twitter:image', content: 'https://clash-jichang.com/globe.png' }]);
                 }
 
-                // 自动注入 Canonical 规范链接与 BreadcrumbList 面包屑 JSON-LD
-                const pageUrl = `https://clash-jichang.com${page.path.replace(/\.html$/, '')}`;
+                // 自动注入 Canonical 规范链接（重复门页统一指向主落地页，消除关键词自相残杀）与 BreadcrumbList 面包屑 JSON-LD
+                const CANONICAL_OVERRIDES = {
+                    '/proxy/tizi-tuijian-2026': '/proxy/tizi-guide-2026',
+                    '/airport/zhuanxian-jichang-tuijian-2026': '/airport/iepl-iplc',
+                    '/proxy/airport-keyword-guide-2026': '/airport/best-airport-2026',
+                    '/proxy/cost-effective-airport-guide': '/airport/best-value',
+                    '/proxy/vpn-guide': '/proxy/vpn-tuijian-2026',
+                };
+                const canonicalTarget = CANONICAL_OVERRIDES[normalizedPath] || page.path.replace(/\.html$/, '');
+                const pageUrl = `https://clash-jichang.com${canonicalTarget}`;
                 const canonical = head.find(item => item[0] === 'link' && item[1].rel === 'canonical');
                 if (canonical) canonical[1].href = pageUrl;
                 else head.push(['link', { rel: 'canonical', href: pageUrl }]);

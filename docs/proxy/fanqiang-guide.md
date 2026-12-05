@@ -7,17 +7,6 @@ head:
       content: 翻墙,科学上网,Clash,代理工具,VPN,机场,Shadowsocks,V2Ray,Trojan,翻墙教程,Clash与VPN区别
 tag:
   - 科学上网
-  - Clash
-  - 翻墙教程
-  - VPN对比
-  - 代理工具
-  - Shadowsocks
-  - V2Ray
-  - Trojan
-  - 2026翻墙
-  - 机场推荐
-  - GFW
-  - 免费代理
 ---
 
 ## 什么是翻墙？2026年Clash代理工具完整使用指南

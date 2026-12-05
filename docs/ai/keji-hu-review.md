@@ -6,11 +6,8 @@ head:
     - name: keywords
       content: 科技狐模型,科技狐AI评测,AI中转站,模型倍率,Claude中转,DeepSeek中转,GPT中转,Gemini中转,Grok中转,AI生图,AI API,模型供应商
 tag:
-  - 科技狐模型
+  - AI工具
   - AI中转站
-  - 模型倍率
-  - AI生图
-  - 多供应商
 category:
   - AI工具
 ---

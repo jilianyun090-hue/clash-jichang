@@ -6,11 +6,8 @@ head:
     - name: keywords
       content: shadowrockets windows, shadowrocket windows, shadowrocket 官网, shadowrocket download, shadowrocket pc, shadowsocks windows, 小火箭电脑版, 小火箭官网, 梯子工具, 科学上网, Clash Verge
 tag:
-  - Shadowrocket
-  - Windows翻墙
-  - Shadowsocks Windows
-  - 梯子工具
   - 科学上网
+  - Shadowrocket
 category:
   - 科学上网知识库
 date: 2026-10-02

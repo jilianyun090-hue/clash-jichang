@@ -1,17 +1,13 @@
 ---
-title: "Clash机场推荐2026：适合Clash Verge使用的稳定机场订阅推荐"
-description: "2026最新Clash机场推荐：精选15家适合Clash Verge、Clash Meta使用的稳定机场订阅，包含IPLC/IEPL专线机场、便宜机场推荐，对比套餐价格与线路质量，附Clash订阅导入教程、节点配置方法和机场优惠码。"
+title: "Clash 订阅机场选型指南 2026：兼容 Clash Verge Rev 与 mihomo 内核"
+description: "梳理2026年支持Clash Verge Rev与mihomo内核一键订阅的主流服务商，覆盖IPLC/IEPL专线与高性价比中转方案，附YAML订阅导入步骤、协议兼容性说明及分流规则排查建议。"
 head:
   - - meta
     - name: keywords
-      content: Clash机场推荐,Clash订阅机场推荐,Clash节点推荐,Clash Verge机场推荐,Clash Meta机场推荐,Clash科学上网机场,Clash机场订阅
+      content: Clash订阅,Clash Verge Rev,mihomo内核,Clash配置,机场选型
 tag:
-  - Clash机场推荐
-  - Clash订阅
-  - 机场推荐
-  - Clash Verge
-  - Clash Meta
-  - 科学上网
+  - 机场测评
+  - Clash配置
 category: 机场测评
 date: 2026-11-22
 ---

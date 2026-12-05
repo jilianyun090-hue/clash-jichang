@@ -13,19 +13,19 @@ head:
 
 | 分类 | 适合解决的问题 | 推荐入口 |
 | :--- | :--- | :--- |
-| 入门与选购 | VPN、梯子、机场怎么选，如何避免跑路 | [机场关键词合并指南](./airport-keyword-guide-2026) · [免费机场与 GitHub 节点核查](./free-airport-github-guide) · [VPN推荐](./vpn-tuijian-2026) |
+| 入门与选购 | VPN、梯子、机场怎么选，如何避免跑路 | [稳定机场选型](/airport/best-airport-2026) · [免费机场与 GitHub 节点核查](./free-airport-github-guide) · [VPN推荐](./vpn-tuijian-2026) |
 | 线路与协议 | IPLC/IEPL、BGP、SSR、Trojan、Hysteria、AnyTLS | [线路类型解析](./line-type-guide) · [协议对比](./protocol-comparison) |
 | 客户端与订阅 | VPN下载、Clash、Shadowrocket、路由器配置 | [客户端汇总](./clients) · [VPN下载](./vpn-download-guide-2026) · [Windows VPN 类型](./windows-vpn-connection-types) |
 | 故障与应急 | 订阅失败、节点异常、机场失效、备用方案 | [备用机场策略](./backup-airport-guide) · [常见问题](/faq/) |
 | 海外工具与平台 | Telegram、被墙网站、翻墙后资源 | [Telegram指南](./telegram-guide) · [被墙网站大全](./gfw-websites) |
 
-## Bing 关键词对应的新增专题
+## 热点专题与核查指南
 
-截图中的“小火箭共享账号网站”“账号星球”“银河录像局”“奈飞”“LetsVPN”“Shadowrocket”“机场推荐”“梯子”等词已有独立页面，继续由现有页面承接。新补充的三组内容按搜索意图合并，避免同义词各建一篇重复文章：
+针对高频提问的免费 VPN 对比、Windows 连接方式区分及免费节点风险核查，本站按使用场景整理了以下独立专题：
 
-- [Proton VPN、NordVPN 与 Urban VPN 怎么选](./proton-nord-urban-vpn-guide)：承接品牌对比、free VPN、VPN free、VPN gratis 与 Windows 免费版需求。
-- [Windows VPN 连接类型与配置](./windows-vpn-connection-types)：区分 Windows 内置连接、Radmin VPN、FortiClient 与机场订阅。
-- [免费机场与 GitHub 节点核查](./free-airport-github-guide)：承接免费机场、公益机场、机场推荐 GitHub 和 Clash 订阅相关问题。
+- [Proton VPN、NordVPN 与 Urban VPN 怎么选](./proton-nord-urban-vpn-guide)：对比主流国际 VPN 的免费计划限制、官方下载渠道与隐私条款。
+- [Windows VPN 连接类型与配置](./windows-vpn-connection-types)：区分 Windows 内置连接、Radmin VPN、FortiClient 与代理客户端的适用场景。
+- [免费机场与 GitHub 节点核查](./free-airport-github-guide)：梳理公益节点与开源订阅的来源辨别及隐私安全注意事项。
 
 ## 2026 年 10 月新增专题
 
@@ -36,8 +36,8 @@ head:
 ## 本站内容导览
 
 <div class="card-grid">
-  <a class="card-item" href="/proxy/vpn-guide">
-    <div class="card-title">科学上网入门指南</div>
+  <a class="card-item" href="/proxy/vpn-tuijian-2026">
+    <div class="card-title">科学上网与 VPN 选购指南</div>
     <div class="card-desc">什么是翻墙？机场与VPN有什么区别？如何选择适合你的方案？新手必读。</div>
   </a>
   <a class="card-item" href="/proxy/fanqiang-guide">
@@ -68,13 +68,13 @@ head:
     <div class="card-title">2026 奈飞(Netflix)账号合租与防封指南</div>
     <div class="card-desc">银河录像局 vs 账号星球对比，奈飞同户装置限制解除，专属优惠码 (Theo / Lucky) 与 4K 流媒体解锁节点选择。</div>
   </a>
-  <a class="card-item" href="/proxy/cost-effective-airport-guide">
-    <div class="card-title">2026高性价比机场与Clash节点选购指南</div>
-    <div class="card-desc">深度对比免费公益节点与稳定专线梯子工具，解析晚高峰测速、4K流媒体解锁与Clash Verge节点导入避坑技巧。</div>
+  <a class="card-item" href="/airport/best-value">
+    <div class="card-title">2026性价比机场按价排序</div>
+    <div class="card-desc">按起步月价从低到高整理在营服务商，结合线路类型、流量倍率与避坑核查清单选型。</div>
   </a>
-  <a class="card-item" href="/proxy/airport-keyword-guide-2026">
-    <div class="card-title">机场核心关键词合并与选购指南</div>
-    <div class="card-desc">把机场推荐、稳定机场、便宜机场、IPLC/IEPL、节点地区、倍率、设备数与订阅故障等搜索词合并成一套实用选购方法。</div>
+  <a class="card-item" href="/airport/best-airport-2026">
+    <div class="card-title">稳定机场与专线选型参考</div>
+    <div class="card-desc">梳理 IPLC/IEPL 专线与 BGP 中转的适用场景、设备限制、退款规则与晚高峰自测方法。</div>
   </a>
   <a class="card-item" href="/proxy/tizi-guide-2026">
     <div class="card-title">2026年梯子推荐与选购指南</div>
@@ -115,6 +115,14 @@ head:
   <a class="card-item" href="/proxy/hysteria-guide">
     <div class="card-title">Hysteria 协议全面解析</div>
     <div class="card-desc">基于 UDP/QUIC 的新一代高速翻墙协议，高丢包网络下速度最快，了解其原理与优势。</div>
+  </a>
+  <a class="card-item" href="/proxy/clash-verge-dns-tun-troubleshooting">
+    <div class="card-title">Clash Verge Rev 故障排查指南</div>
+    <div class="card-desc">解决节点有延迟却打不开网页、TUN 模式失效、Fake-IP 国内断网与 DNS 泄漏等高频问题。</div>
+  </a>
+  <a class="card-item" href="/proxy/sing-box-vless-reality-guide">
+    <div class="card-title">sing-box 与 VLESS Reality 入门</div>
+    <div class="card-desc">解析 Reality 无需证书的 TLS 伪装机制、与 Hysteria2/AnyTLS 对比及全平台 sing-box 客户端选择。</div>
   </a>
   <a class="card-item" href="/proxy/anytls-guide">
     <div class="card-title">AnyTLS 新协议深度指南</div>

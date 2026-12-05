@@ -6,13 +6,7 @@ head:
     - name: keywords
       content: 稳定机场,稳定机场推荐,机场线路,机场测评,机场观察,IPLC机场,IEPL机场,机场推荐
 tag:
-  - 梯子推荐
-  - VPN推荐
-  - 机场推荐
-  - 节点推荐
   - 机场测评
-  - 科学上网
-  - 翻墙梯子
 category: 机场测评
 date: 2026-09-26
 ---

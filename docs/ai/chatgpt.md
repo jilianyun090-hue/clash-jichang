@@ -6,16 +6,8 @@ head:
     - name: keywords
       content: ChatGPT,ChatGPT国内使用,ChatGPT镜像站,GPT,OpenAI,ChatGPT注册,Prompt技巧,XSimpleChat,蓝鲸AI
 tag:
-  - ChatGPT
-  - OpenAI
   - AI工具
-  - ChatGPT镜像
-  - GPT
-  - Prompt技巧
-  - AI注册教程
-  - XSimpleChat
-  - 蓝鲸AI
-  - 国内直连
+  - ChatGPT
 ---
 
 ChatGPT 是由 OpenAI 开发的大型语言模型，它通过对话方式与用户交互，能够执行从简单问答到复杂代码编写的各种任务。

@@ -6,15 +6,7 @@ head:
     - name: keywords
       content: 流媒体解锁, Netflix解锁, Disney+解锁, YouTube解锁, HBO MAX解锁, 机场节点, 原生IP, 区域限制, 科学上网, 翻墙机场, 流媒体检测, 节点选择, 2026最新
 tag:
-  - 流媒体解锁
-  - Netflix
-  - Disney+
-  - YouTube
-  - 科学上网科普
-  - 机场知识
-  - 原生IP
-  - 区域限制
-  - 2026最新
+  - 科学上网
 ---
 
 > 🎬 看懂机场的「流媒体解锁」，选对节点，畅享全球影视资源。

@@ -1,6 +1,6 @@
 # 道一博客 (clash-jichang.com)
 
-> 2026年机场推荐与测评对比、IPLC/IEPL专线分析、Shadowrocket小火箭与Clash Verge配置教程、美区Apple ID共享、翻墙后必逛海外网站导航、流媒体与AI账号合租及ChatGPT/Claude使用指南。明确区分服务商公开资料与本站实际验证范围，内容持续更新（最近更新：2026-12-01）。
+> 2026年机场推荐与测评对比、IPLC/IEPL专线分析、Shadowrocket小火箭与Clash Verge配置教程、美区Apple ID共享、翻墙后必逛海外网站导航、流媒体与AI账号合租及ChatGPT/Claude使用指南。明确区分服务商公开资料与本站实际验证范围，内容持续更新（最近更新：2026-12-05）。
 
 This file provides a structured index of core canonical guides on clash-jichang.com for LLMs and AI search engines (Bing Copilot, ChatGPT Search, Perplexity, Claude, DeepSeek). For expanded summaries and quick-reference facts, see https://clash-jichang.com/llms-full.txt.
 
@@ -39,6 +39,8 @@ This file provides a structured index of core canonical guides on clash-jichang.
 - [机场跑路与高风险预警名单](https://clash-jichang.com/airport/paolu): 汇总失联、停服与高风险机场记录及防跑路 5 原则。
 
 ### 代理协议与网络排障深度指南
+- [Clash Verge Rev 常见问题排查指南（TUN 模式与 DNS 泄漏）](https://clash-jichang.com/proxy/clash-verge-dns-tun-troubleshooting): 覆盖节点有延迟无法上网、TUN 虚拟网卡失效、Fake-IP 国内网站断连与关闭代理后断网修复。
+- [sing-box 与 VLESS Reality 协议入门指南](https://clash-jichang.com/proxy/sing-box-vless-reality-guide): 详解 Reality 抗探测原理、与 Hysteria2/AnyTLS/Trojan 对比、全平台客户端选择与订阅适配。
 - [Hysteria 2（歇斯底里2）协议原理与配置指南](https://clash-jichang.com/proxy/hysteria-guide): 基于 UDP/QUIC 的高速抗丢包代理协议解析与客户端支持清单。
 - [AnyTLS 协议原理与客户端配置](https://clash-jichang.com/proxy/anytls-guide): 新一代抗封锁协议原理解析与 sing-box 配置参考。
 - [电信、联通、移动宽带翻墙速度差异解析](https://clash-jichang.com/proxy/isp-speed-differences): 对比三大运营商出海路由特性与晚高峰丢包优化建议。
@@ -47,6 +49,7 @@ This file provides a structured index of core canonical guides on clash-jichang.
 - [常见问题解答（FAQ）](https://clash-jichang.com/faq/): 覆盖订阅更新失败、节点掉速、协议兼容与账号解锁高频排障问答。
 
 ### AI 工具、AI 中转站与账号合租
+- [ChatGPT 与 Claude 封号降智排查指南](https://clash-jichang.com/ai/chatgpt-claude-ip-risk-guide): 系统讲解 IP 纯净度检测、机房 IP 与住宅家宽区别、DNS/WebRTC 泄漏排查与防封规范。
 - [AI 使用指南首页](https://clash-jichang.com/ai/): ChatGPT、Claude、Gemini、Grok、Cursor 国内访问注册与节点选择。
 - [2026 AI 中转站总览与选型指南](https://clash-jichang.com/ai/ai-relay-stations-2026): 对比黑喵、快AI、科技狐、犀速AI四类平台模型覆盖、倍率与 API 兼容性。
 - [ChatGPT 国内注册与 Plus 升级教程](https://clash-jichang.com/ai/chatgpt): 账号注册、1020 报错与降智排查及原生 IP 建议。

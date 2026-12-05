@@ -6,14 +6,7 @@ head:
     - name: keywords
       content: Gemini,Google Gemini,Gemini中文网,国内使用Gemini,Gemini镜像,AI工具,Google AI,Gemini Advanced
 tag:
-  - Google Gemini
   - AI工具
-  - Gemini镜像站
-  - Google AI
-  - Gemini Advanced
-  - 多模态AI
-  - 国内直连
-  - Gemini中文网
 ---
 
 Google Gemini（原名 Bard）是 Google 的多模态 AI 模型，与 Google 的各项服务有较深的集成，擅长多媒体理解和与 Google 搜索、Workspace 的联动。

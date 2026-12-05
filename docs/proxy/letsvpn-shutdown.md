@@ -9,12 +9,8 @@ head:
     - name: content-language
       content: zh-CN
 tag:
-  - 快连VPN
-  - 机场跑路
-  - 行业动态
-  - 快连替代品
-  - 机场推荐
   - 科学上网
+  - VPN指南
 category: 科学上网知识库
 date: 2026-04-28
 ---

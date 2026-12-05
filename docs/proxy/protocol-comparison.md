@@ -7,15 +7,7 @@ head:
       content: SSR,VLESS,Trojan,翻墙协议,科学上网协议,代理协议对比,ShadowsocksR,V2Ray,协议速度对比,翻墙速度,抗封锁能力
 tag:
   - 科学上网
-  - 翻墙协议
-  - SSR
-  - VLESS
-  - Trojan
-  - V2Ray
-  - 代理工具
-  - 协议对比
-  - 2026翻墙
-  - 网络安全
+  - 协议与线路
 ---
 
 ## SSR、VLESS 与 Trojan 深度对比：2026年哪种翻墙协议速度最快？

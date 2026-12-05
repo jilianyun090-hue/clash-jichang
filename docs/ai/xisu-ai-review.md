@@ -7,12 +7,9 @@ head:
     - name: keywords
       content: 犀速AI,Xisu AI,AI中转站,无需翻墙使用Codex,Gemini中转,Claude中转,GPT中转,Grok中转,AI API,OpenAI Responses,OpenAI Images,AI生图,模型价格
 tag:
-  - 犀速AI
+  - AI工具
   - AI中转站
   - Claude
-  - GPT
-  - Gemini
-  - Grok
 category:
   - AI工具
 ---

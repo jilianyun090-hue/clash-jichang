@@ -37,13 +37,31 @@ const entries = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => ({
 
 const cutoff = Date.now() - DAYS * 24 * 3600 * 1000;
 const explicit = (process.env.INDEXNOW_URLS || "").split(",").map((s) => s.trim()).filter(Boolean);
-const selected = explicit.length ? explicit : entries
-  .filter((e) => e.loc)
-  .filter((e) => process.env.INDEXNOW_ALL === "1" || !e.lastmod || new Date(e.lastmod).getTime() >= cutoff)
-  .map((e) => e.loc);
+const selectedEntries = explicit.length
+  ? explicit.map((loc) => ({ loc, lastmod: "" }))
+  : entries
+      .filter((e) => e.loc)
+      .filter((e) => process.env.INDEXNOW_ALL === "1" || (e.lastmod && new Date(e.lastmod).getTime() >= cutoff));
 
-const urlList = [...new Set(selected)].slice(0, MAX_URLS);
-console.log(`[IndexNow] sitemap 共 ${entries.length} 个 URL，其中近 ${DAYS} 天有改动或为新页面的有 ${selected.length} 个，本次提交 ${urlList.length} 个`);
+// 防误推保护：若非全量提交模式，却一次性命中大量相同时间戳的 URL（常见于浅克隆或全局模板修改），限制单次推送量避免触发搜索引擎高频推送风控
+let finalEntries = selectedEntries;
+if (process.env.INDEXNOW_ALL !== "1" && !explicit.length && selectedEntries.length > 25) {
+  console.log(
+    `[IndexNow] ⚠️ 检测到单次命中 ${selectedEntries.length} 个 URL（疑似批量改动），为避免高频全站推送触发风控，本次仅推送核心入口及前 15 个页面（如需全量请显式设置 INDEXNOW_ALL=1）`
+  );
+  const coreUrls = [
+    `https://${HOST}/`,
+    `https://${HOST}/airport/`,
+    `https://${HOST}/airport/compare`,
+    `https://${HOST}/airport/best-value`,
+    `https://${HOST}/proxy/`,
+  ];
+  const rest = selectedEntries.map((e) => e.loc).filter((u) => !coreUrls.includes(u)).slice(0, 10);
+  finalEntries = [...coreUrls, ...rest].map((loc) => ({ loc }));
+}
+
+const urlList = [...new Set(finalEntries.map((e) => e.loc))].slice(0, MAX_URLS);
+console.log(`[IndexNow] sitemap 共 ${entries.length} 个 URL，其中近 ${DAYS} 天有真实改动的有 ${selectedEntries.length} 个，本次提交 ${urlList.length} 个`);
 
 if (urlList.length === 0) {
   console.log("[IndexNow] 没有需要提交的 URL，已跳过。");

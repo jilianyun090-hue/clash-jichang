@@ -6,12 +6,8 @@ head:
     - name: keywords
       content: 灵猫网络,灵猫网络机场,灵猫网络评测,IPLC专线,流媒体解锁,ChatGPT,科学上网
 tag:
-  - 机场推荐
-  - 灵猫网络
+  - 机场测评
   - IPLC专线
-  - 流媒体解锁
-  - AI解锁
-  - 科学上网
 category: 机场测评
 date: 2026-08-03
 ---

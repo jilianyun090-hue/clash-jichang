@@ -7,11 +7,7 @@ head:
       content: AnyTLS,AnyTLS协议,sing-box,科学上网,翻墙协议,TLS混淆,代理配置,网络安全,流量填充
 tag:
   - 科学上网
-  - AnyTLS
-  - sing-box
-  - 翻墙协议
-  - TLS混淆
-  - 代理配置
+  - 协议与线路
 ---
 
 ## AnyTLS 协议详解：2026年如何用 AnyTLS 畅享自由网络？

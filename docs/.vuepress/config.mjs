@@ -54,8 +54,8 @@ export default defineUserConfig({
                         "logo": {
                             "@type": "ImageObject",
                             "url": "https://clash-jichang.com/globe.png",
-                            "width": 610,
-                            "height": 610
+                            "width": 320,
+                            "height": 320
                         },
                         "sameAs": [
                             "https://t.me/JIAN6688"
@@ -81,12 +81,31 @@ export default defineUserConfig({
             })
         ],
     ],
-    // 自动生成的聚合页、内部监控页与辅助页：noindex,follow。sitemap 插件会跳过带 noindex 的页面。
+    // 自动生成的聚合页、内部监控页与重复门页：noindex,follow。sitemap 插件会跳过带 noindex 的页面。
     extendsPage: (page) => {
-        const p = page.path.replace(/\.html$/, "");
-        const lowValue = /^\/(tag|category|article|timeline|star|monitoring)(\/|$)/.test(p) || p === "/stats" || p === "/404";
+        const p = page.path.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+        const lowValue =
+            /^\/(tag|category|article|timeline|star|monitoring)(\/|$)/.test(p) ||
+            p === "/stats" ||
+            p === "/404" ||
+            // 历史重复/内耗门页：保留可访问以防 404，但退出索引并通过 canonical 将权重集中到对应主页面
+            [
+                "/proxy/tizi-tuijian-2026",
+                "/airport/zhuanxian-jichang-tuijian-2026",
+                "/proxy/airport-keyword-guide-2026",
+                "/proxy/cost-effective-airport-guide",
+                "/proxy/vpn-guide",
+            ].includes(p);
         if (lowValue) {
-            page.frontmatter.head = [...(page.frontmatter.head || []), ["meta", { name: "robots", content: "noindex,follow" }]];
+            const hasRobots = (page.frontmatter.head || []).some(
+                (item) => item?.[0] === "meta" && item?.[1]?.name === "robots"
+            );
+            if (!hasRobots) {
+                page.frontmatter.head = [
+                    ...(page.frontmatter.head || []),
+                    ["meta", { name: "robots", content: "noindex,follow" }],
+                ];
+            }
         }
     },
     theme,

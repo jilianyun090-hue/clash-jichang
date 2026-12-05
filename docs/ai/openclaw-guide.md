@@ -6,12 +6,7 @@ head:
     - name: keywords
       content: OpenClaw, 小龙虾, AI智能体, OpenClaw安装教程, 飞书机器人, Telegram机器人, ChatGPT接入, Claude接入, AI助理, Node.js, 2026最新教程, 大模型部署, AI工具
 tag:
-  - OpenClaw
-  - AI智能体
-  - 飞书机器人
-  - Telegram机器人
-  - AI工具教程
-  - 2026最新
+  - AI工具
 ---
 
 ![OpenClaw Banner](/assets/img/guide/openclaw/banner.png)

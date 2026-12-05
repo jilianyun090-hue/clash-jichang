@@ -5,9 +5,7 @@ date: 2026-10-06
 category:
   - 科学上网知识库
 tag:
-  - 免费机场
-  - 公益机场
-  - Clash
+  - 科学上网
 head:
   - - meta
     - name: keywords

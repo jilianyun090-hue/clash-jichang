@@ -5,10 +5,8 @@ date: 2026-10-11
 category:
   - 科学上网知识库
 tag:
-  - Clash Verge Rev
-  - mihomo
-  - 机场订阅
-  - 客户端更新
+  - 科学上网
+  - 客户端配置
 head:
   - - meta
     - name: keywords

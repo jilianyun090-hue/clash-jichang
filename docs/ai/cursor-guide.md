@@ -7,9 +7,6 @@ head:
       content: Cursor,AI编程,智能编辑器,Cursor教程,AI代码补全,VS Code,AI模型,AI编程助手,AI开发工具,Cursor安装
 tag:
   - AI工具
-  - Cursor
-  - 编程工具
-  - 开发效率
 ---
 
 Cursor 是一款基于 VS Code 的 AI 驱动代码编辑器，内置多家厂商的主流 AI 模型（具体列表以 Cursor 内显示为准），让你直接在编辑器中与 AI 对话编程。它正在改变开发者的工作方式，被誉为"程序员的 AI 副驾驶"。

@@ -6,11 +6,9 @@ head:
     - name: keywords
       content: 快AI,快AI模型,快AI评测,AI中转站,Claude中转,GPT中转,DeepSeek中转,Gemini中转,OpenAI API,Anthropic API,多模型平台
 tag:
-  - 快AI
+  - AI工具
   - AI中转站
-  - 多模型
   - Claude
-  - DeepSeek
 category:
   - AI工具
 ---

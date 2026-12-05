@@ -7,11 +7,7 @@ head:
       content: 账号合租,Netflix合租,ChatGPT合租,Disney+合租,YouTube合租,Spotify合租,银河录像局,账号星球
 tag:
   - 账号合租
-  - Netflix
-  - ChatGPT
   - 流媒体
-  - 银河录像局
-  - 账号星球
 ---
 
 **账号合租**是一种多人共享同一付费账号订阅成本的方式，可以用远低于官方的价格享受 Netflix、ChatGPT Plus、Disney+、YouTube Premium、Spotify 等高端服务。本页汇总了各大平台的合租行情、推荐平台以及合租注意事项。

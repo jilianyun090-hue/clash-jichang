@@ -10,12 +10,8 @@ head:
     - name: geo.placename
       content: China
 tag:
-  - 暗影火箭
-  - 影子火箭
+  - 科学上网
   - Shadowrocket
-  - 小火箭
-  - iOS科学上网
-  - 客户端教程
 category:
   - 科学上网知识库
 ---

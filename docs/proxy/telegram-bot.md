@@ -6,12 +6,8 @@ head:
     - name: keywords
       content: Telegram搜索, Telegram机器人, TG搜索, 极搜Bot, 搜搜Bot, 神马搜索, Telegram资源, 电报机器人, 电报搜索, Telegram群组搜索, 频道搜索, 文件搜索, 2026最新
 tag:
-  - Telegram
-  - 机器人
-  - 资源搜索
-  - 效率工具
-  - 电报搜索
-  - Bot推荐
+  - 科学上网
+  - 海外资源
 ---
 
 Telegram 拥有庞大的频道、群组和文件资源生态。但如何在海量信息中快速找到你需要的内容**搜索机器**是最高效的方式。本文推荐几款经过实测的 Telegram 搜索机器人，帮你轻松定位各种资源。

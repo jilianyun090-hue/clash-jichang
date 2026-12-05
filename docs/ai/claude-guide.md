@@ -8,8 +8,6 @@ head:
 tag:
   - AI工具
   - Claude
-  - Anthropic
-  - 注册教程
 ---
 
 Claude 由 Anthropic 开发，在代码生成和长文写作方面被许多用户认为是表现最好的 AI 模型之一。其 Artifacts 功能可以在对话中实时预览和交互式修改前端代码，对开发者和设计师尤为实用。

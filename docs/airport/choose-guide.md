@@ -6,10 +6,7 @@ head:
     - name: keywords
       content: 机场避坑,机场跑路,VPN选购,IPLC专线,IEPL专线,BGP中转,翻墙机场评测,科学上网教程
 tag:
-  - 机场推荐
-  - 机场避坑
-  - 跑路
-  - 机场评测
+  - 机场测评
 date: 2026-03-07
 ---
 

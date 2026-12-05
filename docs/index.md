@@ -1,54 +1,54 @@
 ---
 home: true
-title: "机场推荐2026：稳定机场推荐、便宜机场推荐与专线机场排行榜"
-description: "2026最新机场推荐与机场排行榜：汇总38家稳定机场推荐、便宜机场推荐、专线机场推荐，对比IPLC/IEPL专线机场价格与线路，包含机场优惠码、跑路预警、Clash机场推荐与Shadowrocket订阅配置，帮助选择靠谱高速机场。"
+title: "2026机场推荐与科学上网指南：稳定专线对比、客户端配置与避坑参考"
+description: "道一博客整理2026年38家主流服务商的公开套餐与价格，涵盖IPLC/IEPL专线与BGP中转对比、跑路风险预警、优惠码汇总，以及Clash Verge、Shadowrocket小火箭与ChatGPT/Claude使用教程。"
 head:
   - - meta
     - name: keywords
-      content: 机场推荐,机场推荐2026,稳定机场推荐,便宜机场推荐,专线机场推荐,机场排行榜,IPLC机场,IEPL机场,Clash机场推荐,Shadowrocket机场推荐
+      content: 机场推荐,科学上网,稳定机场,便宜机场,IPLC专线,IEPL专线,Clash教程,Shadowrocket,小火箭,AI指南
 heroImage: /network-globe-logo.png
 heroAlt: 全球网络连接示意图
-heroText: 机场推荐 2026 · 稳定机场排行榜
-tagline: 专线机场推荐、便宜机场推荐、高速机场推荐，附机场观察、套餐对比与Clash订阅教程。
+heroText: 2026 机场选型与科学上网指南
+tagline: 公开套餐与线路整理 · 跑路风险核查 · Clash / Shadowrocket 全平台配置教程
 actions:
-  - text: 查看机场推荐排行榜
+  - text: 查看38家机场对比总览
     link: /airport/
     type: primary
   - text: AI 使用指南
     link: /ai/
 features:
-  - title: 机场推荐排行榜
-    details: 38 家机场完整对比，按价格、线路、稳定性整理。
+  - title: 机场测评总览
+    details: 38 家服务商公开套餐整理，按价格、线路与风险状态分类对比。
     link: /airport/
-  - title: 便宜机场推荐
-    details: 学生党首选，月付 ¥8-20 的高性价比机场推荐。
+  - title: 便宜机场选型
+    details: 学生党与轻度用户参考，月付 ¥8–20 价位段的公开套餐整理。
     link: /airport/cheap-airport
-  - title: 性价比机场排行
-    details: 按起步月价对比 33 家机场，含线路与评测入口。
+  - title: 性价比按价排序
+    details: 按起步月价从低到高排序，附线路说明与独立资料页入口。
     link: /airport/best-value
-  - title: 稳定机场推荐
-    details: IEPL/IPLC 专线与 BGP 中转对比，晚高峰稳定优先。
+  - title: 稳定与专线参考
+    details: 对比 IEPL/IPLC 专线与 BGP 中转机制，梳理晚高峰稳定性核查方法。
     link: /airport/best-airport-2026
-  - title: 机场对比表
-    details: 一张表对比 36 家机场的价格、线路、优惠码。
+  - title: 全站机场对比表
+    details: 一张表横向查看全部在营机场的起步价、线路类型与优惠码。
     link: /airport/compare
-  - title: 跑路预警
-    details: 已跑路与高风险机场名单，购买前必查。
+  - title: 跑路预警名单
+    details: 已跑路与高风险服务商记录，下单前务必核对避免踩坑。
     link: /airport/paolu
-  - title: Clash机场推荐
-    details: 适合 Clash Verge 使用的稳定机场订阅导入教程。
+  - title: Clash 订阅配置
+    details: Clash Verge Rev / mihomo 订阅兼容性说明与客户端导入教程。
     link: /airport/clash-jichang-tuijian-2026
-  - title: 机场优惠码
-    details: 最新优惠码与折扣汇总。
+  - title: 机场优惠码汇总
+    details: 已收录服务商的公开折扣码与结算核对说明。
     link: /airport/coupons
   - title: AI 使用指南
-    details: ChatGPT、Claude、Gemini 等工具使用教程。
+    details: ChatGPT、Claude、Gemini、Cursor 与国内中转站配置攻略。
     link: /ai/
-  - title: 知识库
-    details: 翻墙基础、Clash 配置、协议科普。
+  - title: 科学上网知识库
+    details: 代理协议科普、线路原理、小火箭与全平台客户端配置文档。
     link: /proxy/
 copyright: Copyright © 2026 clash-jichang.com
-footer: '<a href="/airport/">机场推荐</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比机场</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>本站部分链接为推广链接，详见推广披露'
+footer: '<a href="/airport/">机场测评</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比排行</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>本站部分链接为推广链接，详见推广披露'
 ---
 
 ## 机场推荐 2026：3 分钟按需求选对稳定、便宜或专线机场
@@ -69,8 +69,8 @@ footer: '<a href="/airport/">机场推荐</a> · <a href="/airport/compare">机�
 
 - **iOS 小火箭（Shadowrocket）**：[免费美区 Apple ID 共享实时列表](/airport/apple-id-shared) · [小火箭共享账号防锁机安全指南](/proxy/xiaohuojian-gongxiang-zhanghao) · [小火箭配置教程](/airport/client-ios) · [Shadowrocket 电脑版替代方案](/proxy/shadowrocket-windows)
 - **翻墙后必看导航**：[翻墙后必逛海外热门网站大全](/proxy/after-fanqiang-guide) · [被墙国外网站访问状态清单](/proxy/gfw-websites)
-- **协议与客户端进阶**：[Hysteria 2 高速抗丢包协议详解](/proxy/hysteria-guide) · [AnyTLS 新协议原理与配置](/proxy/anytls-guide) · [全平台客户端下载汇总](/airport/software) · [Windows Clash Verge 教程](/airport/client-windows)
-- **流媒体 / AI 合租与 VPN 替代**：[Netflix / ChatGPT 正规合租平台对比](/account/platforms) · [银河录像局评测](/account/yinheluxiangju) · [账号星球评测](/account/zhanghaoxingqiu) · [快连 VPN（LetsVPN）异常与稳定替代](/proxy/letsvpn-shutdown)
+- **协议与排障进阶**：[Clash Verge TUN/DNS 排障指南](/proxy/clash-verge-dns-tun-troubleshooting) · [sing-box 与 VLESS Reality 入门](/proxy/sing-box-vless-reality-guide) · [Hysteria 2 高速抗丢包协议](/proxy/hysteria-guide) · [AnyTLS 新协议配置](/proxy/anytls-guide) · [全平台客户端下载](/airport/software)
+- **AI 防封与流媒体合租**：[ChatGPT/Claude 封号降智排查](/ai/chatgpt-claude-ip-risk-guide) · [Netflix / ChatGPT 合租对比](/account/platforms) · [银河录像局评测](/account/yinheluxiangju) · [账号星球评测](/account/zhanghaoxingqiu) · [快连 VPN 替代参考](/proxy/letsvpn-shutdown)
 
 ### 🎯 3 步避坑决策原则
 

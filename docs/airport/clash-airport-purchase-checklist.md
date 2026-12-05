@@ -5,9 +5,8 @@ date: 2026-10-11
 category:
   - 机场推荐
 tag:
-  - Clash机场
-  - 机场订阅
-  - 节点选择
+  - 机场测评
+  - Clash配置
 head:
   - - meta
     - name: keywords

@@ -5,9 +5,8 @@ date: 2026-10-06
 category:
   - 科学上网知识库
 tag:
-  - VPN
-  - 免费VPN
-  - VPN下载
+  - 科学上网
+  - VPN指南
 head:
   - - meta
     - name: keywords

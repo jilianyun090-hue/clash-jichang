@@ -6,11 +6,9 @@ head:
     - name: keywords
       content: AI中转站,AI中转,国内模型,ChatGPT中转,Claude中转,DeepSeek中转,OpenAI API,AI接口,快AI,黑喵中转站,科技狐模型,犀速AI,Xisu AI,Codex,Gemini,AI模型平台
 tag:
+  - AI工具
   - AI中转站
-  - AI模型
   - ChatGPT
-  - Claude
-  - DeepSeek
 category:
   - AI工具
 ---

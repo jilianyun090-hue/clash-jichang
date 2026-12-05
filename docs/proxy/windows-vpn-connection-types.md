@@ -5,9 +5,8 @@ date: 2026-10-06
 category:
   - 科学上网知识库
 tag:
-  - Windows VPN
-  - Radmin VPN
-  - FortiClient
+  - 科学上网
+  - VPN指南
 head:
   - - meta
     - name: keywords

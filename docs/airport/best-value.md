@@ -19,37 +19,37 @@ date: 2026-10-20
 | 排序 | 机场 | 起步价 | 线路 | 评测 |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | 锦云 | ¥6/月起 | 中转 / 专线 | [查看评测](/airport/jinyun) |
-| 2 | 山海 | ¥6/月起 | 专线 | [查看评测](/airport/shanhai) |
-| 3 | 寰宇云 | ¥7.4/月起 | IEPL / 专线 | [查看评测](/airport/huanyuyun) |
+| 2 | 山海 | ¥6/月起 | IEPL / 中转 / 专线 | [查看评测](/airport/shanhai) |
+| 3 | 寰宇云 | ¥7.4/月起 | IPLC / IEPL / 中转 / 专线 | [查看评测](/airport/huanyuyun) |
 | 4 | 99吧 | ¥7.5/月起 | 见评测页 | [查看评测](/airport/99bar) |
-| 5 | 光年梯 | ¥7.5/月起 | IPLC / 专线 | [查看评测](/airport/guangnianti) |
+| 5 | 光年梯 | ¥7.5/月起 | IPLC / IEPL / 专线 | [查看评测](/airport/guangnianti) |
 | 6 | 速界 | ¥7.5/月起 | 见评测页 | [查看评测](/airport/sujie) |
 | 7 | 极连云 | ¥8/月起 | IPLC / 专线 | [查看评测](/airport/jilianyun) |
 | 8 | 可信云 | ¥8/月起 | IEPL / 专线 | [查看评测](/airport/kexinyun) |
-| 9 | 青云梯 | ¥8/月起 | IPLC / 专线 | [查看评测](/airport/qingyunti) |
-| 10 | 光速云 | ¥8.25/月起 | BGP / 专线 | [查看评测](/airport/guangshuyun) |
-| 11 | 极速云 | ¥8.25/月起 | IEPL / BGP / 中转 / 专线 | [查看评测](/airport/jisuyun) |
+| 9 | 青云梯 | ¥8/月起 | IPLC / IEPL / BGP / 专线 | [查看评测](/airport/qingyunti) |
+| 10 | 光速云 | ¥8.25/月起 | IPLC / IEPL / BGP / 中转 / 专线 | [查看评测](/airport/guangshuyun) |
+| 11 | 极速云 | ¥8.25/月起 | IPLC / IEPL / BGP / Anycast / 中转 / 专线 | [查看评测](/airport/jisuyun) |
 | 12 | 瞬云 | ¥8.25/月起 | Anycast / 专线 | [查看评测](/airport/shunyun) |
 | 13 | 边缘节点 | ¥9/月起 | 中转 | [查看评测](/airport/bianyuanjiedian) |
 | 14 | 拼好连 | ¥9.9/月起 | IEPL / BGP / 专线 | [查看评测](/airport/pinhaolian) |
-| 15 | 哆啦A梦 | ¥10/月起 | IEPL / 专线 | [查看评测](/airport/duolaameng) |
-| 16 | 可达加速器 | ¥10/月起 | 中转 / 专线 | [查看评测](/airport/keda) |
+| 15 | 哆啦A梦 | ¥10/月起 | IEPL / BGP / 中转 / 专线 | [查看评测](/airport/duolaameng) |
+| 16 | 可达加速器 | ¥10/月起 | IPLC / IEPL / BGP / 中转 / 专线 | [查看评测](/airport/keda) |
 | 17 | 快狸 | ¥10/月起 | 专线 | [查看评测](/airport/kuaili) |
 | 18 | LiZione | ¥10/月起 | BGP / 中转 / 专线 | [查看评测](/airport/lizione) |
 | 19 | Lumina | ¥10/月起 | 中转 | [查看评测](/airport/lumina) |
-| 20 | 花云 | ¥10.6/月起 | IEPL / BGP / 专线 | [查看评测](/airport/huayunjichang) |
+| 20 | 花云 | ¥10.6/月起 | IEPL / BGP / 中转 / 专线 | [查看评测](/airport/huayunjichang) |
 | 21 | 鲲鹏加速 | ¥12/月起 | 专线 | [查看评测](/airport/kunpeng) |
 | 22 | 边界云 | ¥12.33/月起 | IPLC / IEPL / 中转 / 专线 | [查看评测](/airport/bianjiyun) |
-| 23 | 山水云 | ¥14.99/月起 | IEPL / 专线 | [查看评测](/airport/shanshuiyun) |
-| 24 | 飞鸟 | ¥15/月起 | IEPL / 专线 | [查看评测](/airport/feiniaojichang) |
-| 25 | 龙猫云 | ¥15/月起 | IEPL / 专线 | [查看评测](/airport/longmaoyun) |
-| 26 | 迅达VPN | ¥15/月起 | BGP / 中转 / 专线 | [查看评测](/airport/xundavpn) |
-| 27 | 星岛梦 | ¥16/月起 | BGP / 中转 / 专线 | [查看评测](/airport/xingdaomeng) |
+| 23 | 山水云 | ¥14.99/月起 | IPLC / IEPL / 中转 / 专线 | [查看评测](/airport/shanshuiyun) |
+| 24 | 飞鸟 | ¥15/月起 | IPLC / IEPL / 中转 / 专线 | [查看评测](/airport/feiniaojichang) |
+| 25 | 龙猫云 | ¥15/月起 | IEPL / BGP / 中转 / 专线 | [查看评测](/airport/longmaoyun) |
+| 26 | 迅达VPN | ¥15/月起 | IEPL / BGP / 中转 / 专线 | [查看评测](/airport/xundavpn) |
+| 27 | 星岛梦 | ¥16/月起 | IPLC / IEPL / BGP / 中转 / 专线 | [查看评测](/airport/xingdaomeng) |
 | 28 | 灯塔 | ¥16.6/月起 | 见评测页 | [查看评测](/airport/dengta) |
 | 29 | Edge-X | ¥16.8/月起 | IPLC / IEPL / 专线 | [查看评测](/airport/edge-x) |
 | 30 | 影子 | ¥18.8/月起 | IEPL / 专线 | [查看评测](/airport/yingzi) |
-| 31 | 大哥云 | ¥19.9/月起 | IPLC / IEPL / 专线 | [查看评测](/airport/dageyun) |
-| 32 | 全球云 | ¥20/月起 | IEPL / BGP / 中转 / 专线 | [查看评测](/airport/quanqiuyun) |
+| 31 | 大哥云 | ¥19.9/月起 | IPLC / IEPL / BGP / 中转 / 专线 | [查看评测](/airport/dageyun) |
+| 32 | 全球云 | ¥20/月起 | IPLC / IEPL / BGP / 中转 / 专线 | [查看评测](/airport/quanqiuyun) |
 | 33 | 云图 | ¥20/月起 | 中转 / 专线 | [查看评测](/airport/yuntu) |
 
 ## 排序只按价格，购买前还要核对

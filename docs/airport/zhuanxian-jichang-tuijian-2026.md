@@ -1,16 +1,14 @@
 ---
-title: "专线机场推荐2026：IPLC机场推荐、IEPL机场推荐与中转机场对比"
-description: "2026最新专线机场推荐：精选IPLC机场推荐、IEPL机场推荐、CN2 GIA机场推荐，对比IPLC/IEPL/中转线路优缺点，包含专线机场价格、晚高峰稳定性测评、ChatGPT机场推荐、流媒体解锁机场推荐。"
+title: "IPLC 与 IEPL 专线线路整理 2026（归档专题）"
+description: "整理IPLC、IEPL与普通中转线路的技术架构区别、典型资费区间及晚高峰核验思路，更多详细线路对比与在营服务商名单请前往本站IEPL/IPLC专线主专题页查阅。"
 head:
   - - meta
     - name: keywords
-      content: 专线机场推荐,IPLC机场推荐,IEPL机场推荐,中转机场推荐,CN2机场推荐,BGP机场推荐,原生IP机场,晚高峰稳定机场
+      content: IPLC专线,IEPL专线,中转线路,线路对比
 tag:
-  - 专线机场
-  - IPLC机场
-  - IEPL机场
-  - 机场推荐
-  - 高速机场
+  - 机场测评
+  - IPLC专线
+  - IEPL专线
 category: 机场测评
 date: 2026-11-22
 ---

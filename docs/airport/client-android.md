@@ -6,9 +6,8 @@ head:
     - name: keywords
       content: Clash安卓,Android翻墙,手机科学上网,Clash Meta,APK下载,安卓代理工具
 tag:
-  - Clash Meta
-  - Android
-  - 翻墙教程
+  - 客户端配置
+  - Clash配置
 date: 2026-03-07
 ---
 

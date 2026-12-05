@@ -1,3 +1,12 @@
+---
+title: "Bing Webmaster Tools API 配置文档"
+description: "道一博客内部站点运维文档：记录 Bing Webmaster Tools API 密钥获取、环境变量配置与自动化数据拉取流程，仅用于站内维护参考，不参与搜索引擎公开索引。"
+head:
+  - - meta
+    - name: robots
+      content: noindex,follow
+---
+
 # Bing Webmaster Tools API 获取指南
 
 ## ✅ 步骤1：获取 API 密钥

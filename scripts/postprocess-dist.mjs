@@ -1,9 +1,11 @@
 /**
  * 构建后处理（在 vuepress build 之后运行）：
  * 1. 给联盟/推广外链加 rel="sponsored nofollow noopener"
- *    （/go/ 跳转、airports.json 中的注册链接域名、airportgo.org）
- * 2. 写入 _headers：/go/* 不索引、不跟踪
- * 3. 从 sitemap.xml 删除 noindex 页面以外仍可能出现的辅助页（兜底）
+ * 2. 修复 vuepress-theme-hope 生成的导航图标空 alt 与非法 JSON-LD "image":[""]
+ * 3. 兜底审计全站 HTML 元描述，防止缺失或过短描述触发 Bing 警告
+ * 4. 写入 _headers：安全响应头 + /go/* 不索引、不跟踪
+ * 5. 从 sitemap.xml 删除 noindex / 重复归档页（兜底）
+ * 6. 用干净源码 robots.txt 覆盖插件追加的冲突规则
  */
 import fs from "fs";
 import path from "path";
@@ -18,11 +20,14 @@ const hosts = new Set(["airportgo.org"]);
 const airportsFile = path.resolve("docs/.vuepress/data/airports.json");
 if (fs.existsSync(airportsFile)) {
   for (const a of JSON.parse(fs.readFileSync(airportsFile, "utf8"))) {
-    if (a.affiliateUrl) hosts.add(new URL(a.affiliateUrl).hostname);
+    if (a.affiliateUrl) {
+      try {
+        hosts.add(new URL(a.affiliateUrl).hostname);
+      } catch {}
+    }
   }
 }
 
-// 带推广参数的链接（?aff= / ?ref= / ?code= / ?invite=）同样视为推广链接
 const PROMO_PARAM = /[?&](aff|ref|code|invite)=/i;
 const isSponsored = (href) => {
   if (/^https?:/i.test(href) && PROMO_PARAM.test(href)) return true;
@@ -36,16 +41,15 @@ const isSponsored = (href) => {
 
 let changedFiles = 0;
 let changedLinks = 0;
-const walk = (dir) => {
-  for (const name of fs.readdirSync(dir)) {
-    const p = path.join(dir, name);
-    if (fs.statSync(p).isDirectory()) walk(p);
-    else if (name.endsWith(".html")) rewrite(p);
-  }
-};
+let fixedEmptySchemaImg = 0;
+let fixedShortDesc = 0;
+let totalHtml = 0;
 
 const REL = "sponsored nofollow noopener";
+const DEFAULT_IMG = "https://clash-jichang.com/globe.png";
+
 const rewrite = (file) => {
+  totalHtml++;
   const before = fs.readFileSync(file, "utf8");
   let after = before.replace(/<a\b([^>]*?)>/g, (tag, attrs) => {
     const href = (attrs.match(/\shref="([^"]*)"/) || [])[1];
@@ -54,18 +58,50 @@ const rewrite = (file) => {
     if (/\srel="/.test(attrs)) return `<a${attrs.replace(/\srel="[^"]*"/, ` rel="${REL}"`)}>`;
     return `<a${attrs} rel="${REL}">`;
   });
-  // vuepress-theme-hope 输出的导航 Logo 与 Telegram 图标默认使用空 alt。
-  // 它们会在每个页面重复出现，补充稳定的可访问性文本可显著减少 Bing 图片 alt 警告。
+
+  // 修复导航 Logo 与 Telegram 图标空 alt
   after = after
     .replace(/<img class="vp-nav-logo" src="\/globe\.png" alt>/g, '<img class="vp-nav-logo" src="/globe.png" alt="道一博客">')
     .replace(/<img class="vp-icon" src="\/tg-plane\.svg" alt aria-hidden/g, '<img class="vp-icon" src="/tg-plane.svg" alt="Telegram频道" aria-hidden');
+
+  // 修复 vuepress-theme-hope Article JSON-LD 中非法的 "image":[""]
+  if (after.includes('"image":[""]')) {
+    after = after.replace(/"image":\[""\]/g, `"image":["${DEFAULT_IMG}"]`);
+    fixedEmptySchemaImg++;
+  }
+
+  // 兜底检查 meta description（确保没有任何 HTML 页面缺失或低于 50 字符）
+  const descM = after.match(/<meta\s+name="description"\s+content="([^"]*)"\s*\/?>/i);
+  const titleM = after.match(/<title>([^<]*)<\/title>/i);
+  const pageTitle = (titleM ? titleM[1].replace(/\s*\|\s*道一博客\s*$/, "").trim() : "道一博客") || "道一博客";
+  const fallbackDesc = `${pageTitle} - 道一博客整理2026年科学上网与机场公开套餐资料、IPLC/IEPL专线对比、Clash与Shadowrocket小火箭配置指南及AI工具使用参考，帮助按需求理性选型。`;
+
+  if (!descM) {
+    after = after.replace(/<\/head>/i, `<meta name="description" content="${fallbackDesc.replace(/"/g, "&quot;")}"></head>`);
+    fixedShortDesc++;
+  } else if (descM[1].trim().length < 50) {
+    after = after.replace(descM[0], `<meta name="description" content="${fallbackDesc.replace(/"/g, "&quot;")}">`);
+    fixedShortDesc++;
+  }
+
   if (after !== before) {
     fs.writeFileSync(file, after);
     changedFiles++;
   }
 };
+
+const walk = (dir) => {
+  for (const name of fs.readdirSync(dir)) {
+    const p = path.join(dir, name);
+    if (fs.statSync(p).isDirectory()) walk(p);
+    else if (name.endsWith(".html")) rewrite(p);
+  }
+};
+
 walk(dist);
-console.log(`postprocess-dist: rel 已写入 ${changedLinks} 个链接（${changedFiles} 个文件）`);
+console.log(
+  `postprocess-dist: 扫描 ${totalHtml} 个 HTML，rel 写入 ${changedLinks} 处，修复空 Schema image ${fixedEmptySchemaImg} 处，兜底短描述 ${fixedShortDesc} 处（共修改 ${changedFiles} 个文件）`,
+);
 
 fs.writeFileSync(
   path.join(dist, "_headers"),
@@ -86,18 +122,17 @@ fs.writeFileSync(
 const sitemapPath = path.join(dist, "sitemap.xml");
 if (fs.existsSync(sitemapPath)) {
   const xml = fs.readFileSync(sitemapPath, "utf8");
-  const skip = /<loc>https:\/\/clash-jichang\.com\/(tag|category|article|timeline|star|monitoring)(\/|<)|<loc>https:\/\/clash-jichang\.com\/(stats)(\.html)?<\/loc>/;
+  const skip =
+    /<loc>https:\/\/clash-jichang\.com\/(tag|category|article|timeline|star|monitoring)(\/|<)|<loc>https:\/\/clash-jichang\.com\/(stats|404)(\.html)?<\/loc>|<loc>https:\/\/clash-jichang\.com\/(proxy\/tizi-tuijian-2026|airport\/zhuanxian-jichang-tuijian-2026|proxy\/airport-keyword-guide-2026|proxy\/cost-effective-airport-guide|proxy\/vpn-guide)(\.html)?<\/loc>/;
   let removed = 0;
   const out = xml.replace(/<url>[\s\S]*?<\/url>/g, (u) => (skip.test(u) ? (removed++, "") : u));
   fs.writeFileSync(sitemapPath, out);
-  console.log(`postprocess-dist: sitemap 兜底移除 ${removed} 个辅助页`);
+  console.log(`postprocess-dist: sitemap 兜底移除 ${removed} 个低价值/重复归档页`);
 }
 
-// @vuepress/plugin-seo 会在构建产物 dist/robots.txt 末尾额外追加 "User-agent:*\nDisallow:"，
-// 与 public/robots.txt 中的 Disallow 规则产生冲突。此处用干净的源码 robots.txt 覆盖构建产物。
 const srcRobots = path.resolve("docs/.vuepress/public/robots.txt");
 const distRobots = path.join(dist, "robots.txt");
 if (fs.existsSync(srcRobots)) {
   fs.copyFileSync(srcRobots, distRobots);
-  console.log("postprocess-dist: 已恢复干净的 robots.txt（移除插件追加的冲突规则）");
+  console.log("postprocess-dist: 已恢复干净的 robots.txt");
 }
