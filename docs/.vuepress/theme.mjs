@@ -239,8 +239,10 @@ export default hopeTheme({
                 text: "故障排查与行业动态",
                 collapsible: true,
                 children: [
+                    { text: "GFW RST 定向阻断实测与排查", link: "gfw-rst-targeted-blocking-2026" },
+                    { text: "极搜(Jisou)关停公告与替代方案", link: "jisou-telegram-shutdown-2026" },
                     { text: "备用机场与双订阅策略", link: "backup-airport-guide" },
-                    { text: "Clash Verge TUN 与 DNS 排障", link: "clash-verge-dns-tun-troubleshooting" },
+                    { text: "Clash Verge Rev TUN 与 DNS 排障", link: "clash-verge-dns-tun-troubleshooting" },
                     { text: "翻墙后必逛境外网站", link: "after-fanqiang-guide" },
                     { text: "有哪些国外网站被墙", link: "gfw-websites" },
                     { text: "国内中转拔线专线枯竭", link: "relay-crackdown-2026" },
@@ -522,6 +524,42 @@ export default hopeTheme({
                         {
                             q: '哪些客户端支持 Hysteria 2 协议？',
                             a: 'Windows/macOS 推荐使用 Clash Verge Rev（mihomo 内核）或 v2rayN，Android 推荐 Clash Meta（CMFA）或 v2rayNG，iOS 推荐 Shadowrocket（小火箭）或 Sing-box。',
+                        },
+                    ],
+                    '/proxy/gfw-rst-targeted-blocking-2026': [
+                        {
+                            q: '同一部手机、同一家中国移动，为什么 SIM A 连不上机场而 SIM B 完全正常？',
+                            a: '这是近期观察到的用户侧与运营商接入侧差异化阻断特征。当 SIM A 所处的运营商接入会话或 CGNAT 映射上下文在特定时段被中间设备标记后，针对该会话的代理流量可能触发定向 RST 阻断；而 SIM B 拥有独立的接入会话状态，因此访问同一服务器 IP 和端口时依然正常。',
+                        },
+                        {
+                            q: '为什么开关飞行模式或重启手机后，受阻断的移动 SIM 卡还是连不上？',
+                            a: '短时间内开关飞行模式或重启终端可能仍会被调度至相同网关或 CGNAT 地址池，且如果中间检测机制启用了会话状态持续关联（会话粘性），阻断标记会在一定时间窗口内持续生效，因此简单重连往往无法立即恢复。',
+                        },
+                        {
+                            q: '为什么机场刚换的新入口 IP 上线 5 分钟左右就被阻断了？',
+                            a: '在排除入口信息提前泄露的前提下，推测与跨目的地 IP 阻断追踪有关：当已被标记的源侧会话迅速切向新入口 IP 并建立同特征连接时，检测系统可能在几分钟内将新目标链路关联并触发阻断。',
+                        },
+                        {
+                            q: '遇到移动流量大面积断连时，普通用户最快能恢复的方法是什么？',
+                            a: '建议依次排查：切换至 Wi-Fi（优先联通或电信宽带）或异网副卡测试；关闭客户端定时自动测速以避免持续触发会话关联；切换至 Hysteria 2、VLESS Reality 或 AnyTLS 等不同传输协议及不同入口架构的备用机场订阅。',
+                        },
+                    ],
+                    '/proxy/jisou-telegram-shutdown-2026': [
+                        {
+                            q: '极搜（Jisou）是真的跑路了吗？为什么要关停？',
+                            a: '没有跑路。根据拥有 40 万订阅的「极搜官方公告」频道发布的正式说明，极搜关停实属形势所迫，并非内部矛盾或利益分配不均所致，且团队已启动退款与善后工作。',
+                        },
+                        {
+                            q: '网传“极搜换了新机器人”“极搜 2.0 回归”是真的吗？',
+                            a: '全部是假消息。极搜官方公告明确声明没有进行任何项目迁移，没有开发新的技术或机器人，不会迁移任何数据，没有回归计划，原机器人用户名及相关群组均无出售计划。',
+                        },
+                        {
+                            q: '极搜退款、@utbot 钱包余额和防封保险密钥怎么处理？',
+                            a: '需按原官方公告频道置顶说明，在截止日期（2026年12月7日）前完成收益账户提现、未使用防封保险密钥退款申请及 @utbot 钱包余额转出；遇到退款问题仅联系官方公告注明的 @jisouAdminBot。',
+                        },
+                        {
+                            q: '极搜关停后，还有哪些安全的方法可以搜索 Telegram 群组和资源？',
+                            a: '最安全的方式是使用 Google 或 Bing 的 site:t.me 与 site:t.me/s/ 语法结合关键词搜索公开频道，以及使用 Telegram 原生全局搜索；如需使用其他中文搜索机器人，务必坚持只用免费检索、不在第三方机器人沉淀资金的原则。',
                         },
                     ],
                 };

@@ -135,6 +135,8 @@ tag:
 ---
 
 **相关阅读：**
+- [GFW RST 定向阻断实测解析：移动 SIM 卡断连与会话粘性排查指南](/proxy/gfw-rst-targeted-blocking-2026)
+- [极搜(Jisou)正式关停与退款公告解读：防骗避坑及 Telegram 替代方案](/proxy/jisou-telegram-shutdown-2026)
 - [2026年翻墙机场推荐评测](/airport/)
 - [机场线路类型详解：IPLC/IEPL/BGP中转](/proxy/line-type-guide)
 - [SSR、VLESS与Trojan协议对比](/proxy/protocol-comparison)

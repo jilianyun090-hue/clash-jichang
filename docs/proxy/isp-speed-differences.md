@@ -50,6 +50,7 @@ date: 2026-04-23
 - **国际出口带宽极小**
 - **路由路径奇葩**：发往日本的数据，非要先绕道香港再转一圈
 - 在科学上网圈被称为 **"墙中墙"**，直连海外体验极差
+- **2026 年 12 月最新异常**：近期实测还观察到中国移动蜂窝网络出现同机双 SIM 卡分化断连与疑似 RST 定向阻断现象，详尽排查请见 [GFW RST 定向阻断实测解析与移动卡排障指南](/proxy/gfw-rst-targeted-blocking-2026)
 
 | 运营商 | 国际出口带宽 | 晚高峰直连表现 | 科学上网友好度 |
 | :--- | :--- | :--- | :--- |
@@ -141,6 +142,7 @@ BGP 就像一个万能适配器。如果机场使用 BGP 入口，它会**自动
 
 ---
 
+- [GFW RST 定向阻断实测解析：移动 SIM 卡断连与排查指南](/proxy/gfw-rst-targeted-blocking-2026)
 - [机场线路类型完全指南](/proxy/line-type-guide)
 - [直连、中转、IPLC/IEPL 专线怎么选？](/proxy/line-type-guide)
 - [SSR、VLESS、Trojan 协议速度对比](/proxy/protocol-comparison)

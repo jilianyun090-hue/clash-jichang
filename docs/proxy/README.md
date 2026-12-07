@@ -16,8 +16,8 @@ head:
 | 入门与选购 | VPN、梯子、机场怎么选，如何避免跑路 | [稳定机场选型](/airport/best-airport-2026) · [免费机场与 GitHub 节点核查](./free-airport-github-guide) · [VPN推荐](./vpn-tuijian-2026) |
 | 线路与协议 | IPLC/IEPL、BGP、SSR、Trojan、Hysteria、AnyTLS | [线路类型解析](./line-type-guide) · [协议对比](./protocol-comparison) |
 | 客户端与订阅 | VPN下载、Clash、Shadowrocket、路由器配置 | [客户端汇总](./clients) · [VPN下载](./vpn-download-guide-2026) · [Windows VPN 类型](./windows-vpn-connection-types) |
-| 故障与应急 | 订阅失败、节点异常、机场失效、备用方案 | [备用机场策略](./backup-airport-guide) · [常见问题](/faq/) |
-| 海外工具与平台 | Telegram、被墙网站、翻墙后资源 | [Telegram指南](./telegram-guide) · [被墙网站大全](./gfw-websites) |
+| 故障与应急 | 订阅失败、移动断连、RST阻断、机场失效、备用方案 | [GFW RST定向阻断排查](./gfw-rst-targeted-blocking-2026) · [备用机场策略](./backup-airport-guide) · [常见问题](/faq/) |
+| 海外工具与平台 | Telegram、极搜关停替代、被墙网站、翻墙后资源 | [Telegram指南](./telegram-guide) · [极搜关停与替代方案](./jisou-telegram-shutdown-2026) · [被墙网站大全](./gfw-websites) |
 
 ## 热点专题与核查指南
 
@@ -26,6 +26,11 @@ head:
 - [Proton VPN、NordVPN 与 Urban VPN 怎么选](./proton-nord-urban-vpn-guide)：对比主流国际 VPN 的免费计划限制、官方下载渠道与隐私条款。
 - [Windows VPN 连接类型与配置](./windows-vpn-connection-types)：区分 Windows 内置连接、Radmin VPN、FortiClient 与代理客户端的适用场景。
 - [免费机场与 GitHub 节点核查](./free-airport-github-guide)：梳理公益节点与开源订阅的来源辨别及隐私安全注意事项。
+
+## 2026 年 12 月最新热点专题
+
+- [GFW RST 定向阻断实测解析：移动 SIM 卡断连与会话粘性排查指南](./gfw-rst-targeted-blocking-2026)：复盘同一 iPhone 双移动卡分化、新入口 IP 五分钟触发阻断背后的 CGNAT 关联与会话粘性推测，提供 5 步排查与应急方案。
+- [极搜(Jisou)正式关停与退款公告解读：防骗避坑及 Telegram 搜索替代方案](./jisou-telegram-shutdown-2026)：还原 40 万订阅极搜官方公告与四点辟谣声明，整理退款及 `@utbot` 资产核查清单，预警假冒新机器人骗局并提供安全检索替代思路。
 
 ## 2026 年 10 月新增专题
 
@@ -135,6 +140,14 @@ head:
   <a class="card-item" href="/proxy/relay-crackdown-2026">
     <div class="card-title">2026年4月中转拔线潮深度解析</div>
     <div class="card-desc">国内运营商专项治理下机场行业震荡，中转服务器大面积清退，解析行业趋势与用户应对策略。</div>
+  </a>
+  <a class="card-item" href="/proxy/gfw-rst-targeted-blocking-2026">
+    <div class="card-title">GFW RST 定向阻断实测与排查</div>
+    <div class="card-desc">同机双移动 SIM 卡分化、新入口 5 分钟阻断背后的 CGNAT 与会话粘性推测及 5 步自救指南。</div>
+  </a>
+  <a class="card-item" href="/proxy/jisou-telegram-shutdown-2026">
+    <div class="card-title">极搜(Jisou)关停公告与替代方案</div>
+    <div class="card-desc">还原极搜官方业务关闭与四点辟谣声明，梳理退款防骗红线与安全可靠的 Telegram 搜索替代方案。</div>
   </a>
   <a class="card-item" href="/proxy/letsvpn-shutdown">
     <div class="card-title">快连(LetsVPN)停运洗牌内幕</div>

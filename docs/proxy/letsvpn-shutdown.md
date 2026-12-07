@@ -103,6 +103,8 @@ date: 2026-04-28
 
 ---
 
+- [极搜(Jisou)正式关停与退款公告解读：防骗与替代方案](/proxy/jisou-telegram-shutdown-2026)
+- [GFW RST 定向阻断实测解析：移动 SIM 卡断连与排查指南](/proxy/gfw-rst-targeted-blocking-2026)
 - [科学上网知识库首页](/proxy/)
 - [中转机场的至暗时刻](/proxy/relay-darkest-hour)
 - [回到首页](/)
