@@ -1,24 +1,24 @@
 ---
 home: true
-title: "2026机场推荐与科学上网指南：稳定专线对比、客户端配置与避坑参考"
-description: "道一博客整理2026年38家主流服务商的公开套餐与价格，涵盖IPLC/IEPL专线与BGP中转对比、跑路风险预警、优惠码汇总，以及Clash Verge、Shadowrocket小火箭与ChatGPT/Claude使用教程。"
+title: "2026年12月机场推荐与科学上网指南：39家稳定便宜VPN梯子与IPLC专线排行"
+description: "道一博客2026年12月更新：整理39家主流科学上网VPN与翻墙梯子的公开套餐价格与机场排行，涵盖稳定机场、便宜机场、IPLC/IEPL专线与BGP中转对比、优惠码及跑路风险预警，附Clash Verge、Shadowrocket小火箭与ChatGPT/Claude使用教程。"
 head:
   - - meta
     - name: keywords
-      content: 机场推荐,科学上网,稳定机场,便宜机场,IPLC专线,IEPL专线,Clash教程,Shadowrocket,小火箭,AI指南
+      content: 机场推荐,机场排行,梯子推荐,科学上网,VPN,稳定机场,便宜机场,IPLC专线,IEPL专线,2026年12月更新,39家机场,Clash教程,Shadowrocket,小火箭,AI指南
 heroImage: /network-globe-logo.png
 heroAlt: 全球网络连接示意图
-heroText: 2026 机场选型与科学上网指南
-tagline: 公开套餐与线路整理 · 跑路风险核查 · Clash / Shadowrocket 全平台配置教程
+heroText: 2026年12月机场推荐与科学上网指南
+tagline: 39家稳定便宜VPN梯子与IPLC专线排行 · 跑路风险核查 · Clash / Shadowrocket 全平台配置教程
 actions:
-  - text: 查看38家机场对比总览
+  - text: 查看39家机场推荐与排行
     link: /airport/
     type: primary
   - text: AI 使用指南
     link: /ai/
 features:
-  - title: 机场测评总览
-    details: 38 家服务商公开套餐整理，按价格、线路与风险状态分类对比。
+  - title: 机场推荐与机场排行
+    details: 2026年12月更新：39 家稳定机场、便宜机场与科学上网 VPN 公开套餐整理，按价格、IPLC专线与风险状态对比。
     link: /airport/
   - title: 便宜机场选型
     details: 学生党与轻度用户参考，月付 ¥8–20 价位段的公开套餐整理。

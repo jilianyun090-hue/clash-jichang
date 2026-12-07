@@ -54,7 +54,7 @@
 - https://clash-jichang.com/airport/client-android — Android 端 Clash Meta (CMFA) 使用教程
 
 ### 2.3 机场推荐、榜单对比与风险核查
-- https://clash-jichang.com/airport/ — 机场推荐总览（38家服务商汇总与交互对比工具）
+- https://clash-jichang.com/airport/ — 2026年12月机场推荐与机场排行（39家稳定便宜科学上网VPN与IPLC专线汇总与交互对比工具）
 - https://clash-jichang.com/airport/compare — 2026机场对比表（起步价/线路/优惠码）
 - https://clash-jichang.com/airport/best-value — 2026性价比机场排行（按起步月价排序）
 - https://clash-jichang.com/airport/best-airport-2026 — 稳定机场选择参考（专线与口碑优先）

@@ -25,7 +25,7 @@ This file provides a structured index of core canonical guides on clash-jichang.
 - [Android 端 Clash Meta (CMFA) 使用教程](https://clash-jichang.com/airport/client-android): 安卓端下载安装、订阅导入与分流配置。
 
 ### 机场推荐、专线对比与代表性服务商资料
-- [机场推荐总览与选购参考](https://clash-jichang.com/airport/): 汇总 38 家机场公开套餐、线路说明、独立资料页与选购决策方法。
+- [2026年12月机场推荐与机场排行（39家稳定便宜科学上网VPN与IPLC专线）](https://clash-jichang.com/airport/): 2026年12月更新，汇总 39 家稳定机场、便宜机场与科学上网 VPN 公开套餐、IPLC/IEPL专线对比、独立资料页与选购决策方法。
 - [2026机场对比表](https://clash-jichang.com/airport/compare): 一张表横向对比起步价、线路类型、优惠码与评测更新日期。
 - [2026性价比机场排行](https://clash-jichang.com/airport/best-value): 按起步月价从低到高排序，附流量与线路对比。
 - [稳定机场选择参考](https://clash-jichang.com/airport/best-airport-2026): 按 IPLC/IEPL 专线、晚高峰表现与长期运营记录整理。
