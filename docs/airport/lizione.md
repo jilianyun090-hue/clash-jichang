@@ -35,7 +35,7 @@ LiZione定位概述：多线BGP中转机场，月均10元起，兼容Shadowsocks
 **按公开数据折算参考：**
 - **迷你套餐**：100GB/月，标价 ¥10.00/月（折合月均约 ¥10.0，约 ¥10.0/100GB） — 适合网页冲浪、轻度视频浏览用户。
 
-👉 **[前往 LiZione 官网查看最新套餐](https://clash-jichang.org/go/lizione)**
+👉 **[前往 LiZione 官网查看最新套餐](https://clash-jichang.com/go/lizione)**
 
 ## 同价位横向对比与购前核查
 

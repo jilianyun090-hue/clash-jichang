@@ -17,6 +17,10 @@ date: 2026-04-28
 
 ## 【机场跑路确认】从辟谣到“拔管”：快连VPN宣布停止运营与洗牌内幕
 
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+
+> **替代选型直达**：快连（LetsVPN）异常后的实时在营替代名单、月付低价方案与跑路预警已持续更新至 **Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 与 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）**，也可关注 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)** 接收最新通知。
+
 ### 昔日巨头快连（LetsVPN）的陨落
 
 **快连VPN (LetsVPN)** 曾经凭借“一键傻瓜式连接”和“永远在线”的承诺，在科学上网圈内积攒了极高人气。它通过独立的客户端和号称自有的加密手段，成为了许多不愿折腾的外贸人士、AI 开发者及普通网民的首选（其官网曾多番变更为 letsvpn.world 等地址）。然而，这棵大树最终也倒在了高压封锁之下。

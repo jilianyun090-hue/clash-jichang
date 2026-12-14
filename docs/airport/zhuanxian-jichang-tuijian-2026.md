@@ -77,7 +77,7 @@ date: 2026-11-22
 - Netflix、Disney+原生解锁
 - ChatGPT完美访问
 
-👉 [极连云详细评测](/airport/jilianyun) | [直达官网](https://clash-jichang.org/go/jilianyun)
+👉 [极连云详细评测](/airport/jilianyun) | [直达官网](https://clash-jichang.com/go/jilianyun)
 
 ---
 
@@ -92,7 +92,7 @@ date: 2026-11-22
 | **协议** | SS 协议 |
 | **设备限制** | 不限客户端 |
 
-👉 [光年梯详细评测](/airport/guangnianti) | [直达官网](https://clash-jichang.org/go/guangnianti)
+👉 [光年梯详细评测](/airport/guangnianti) | [直达官网](https://clash-jichang.com/go/guangnianti)
 
 ---
 
@@ -129,7 +129,7 @@ date: 2026-11-22
 - 适合游戏加速
 - 大带宽高并发
 
-👉 [边界云详细评测](/airport/bianjiyun) | [直达官网](https://clash-jichang.org/go/bianjiyun)
+👉 [边界云详细评测](/airport/bianjiyun) | [直达官网](https://clash-jichang.com/go/bianjiyun)
 
 ---
 
@@ -143,7 +143,7 @@ date: 2026-11-22
 | **价格** | ¥10/月起（年付） |
 | **特色节点** | 家宽IP + AI专用节点 |
 
-👉 [Nice加速详细评测](/airport/nice) | [直达官网](https://clash-jichang.org/go/nice)
+👉 [Nice加速详细评测](/airport/nice) | [直达官网](https://clash-jichang.com/go/nice)
 
 ---
 
@@ -157,7 +157,7 @@ date: 2026-11-22
 | **价格** | ¥18.8/月起（150GB） |
 | **使用限制** | 仅限个人使用 |
 
-👉 [影子详细评测](/airport/yingzi) | [直达官网](https://clash-jichang.org/go/yingzi)
+👉 [影子详细评测](/airport/yingzi) | [直达官网](https://clash-jichang.com/go/yingzi)
 
 ---
 

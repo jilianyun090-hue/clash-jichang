@@ -18,11 +18,11 @@ head:
 
 ## 2026暗影火箭(影子火箭/Shadowrocket)官网正版下载与小火箭共享账号网站获取全指南
 
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+
 在众多 iOS 平台科学上网与梯子工具中，**Shadowrocket** 绝对是普及度最高、生态最完善的神器。然而，很多中国大陆用户在搜索引擎中搜索时，经常会遇到大量五花八门的称呼：**“暗影火箭”**、**“影子火箭”**、**“小火箭”**、甚至是机翻的**“影袜窗户”**。更令人头疼的是，网络上充斥着所谓的“暗影火箭官网”和“影子火箭中文站”，不少新手因此误入钓鱼欺诈网站，不仅被骗取金钱，甚至可能导致手机账号被锁。
 
-本文将为你全面理清关于暗影火箭（Shadowrocket）的所有真相，带你认准官方正版下载渠道，推荐安全靠谱的**小火箭共享账号网站**，并手把手教你如何从零完成暗影火箭节点订阅与规则分流配置！
-
-> **内容来源：「道一博客」** | 更新时间：2026年12月 | 获取最新教程 [@JLYjichang](https://t.me/JLYjichang) | [完整资源库](https://clash-jichang.org)
+本指南由 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）** 与 **Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 联合整理，带你认准 Apple App Store 正版 Shadowrocket 开发者、安全获取小火箭共享账号并完成节点导入；最新教程与订阅更新请关注 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)**。
 
 ---
 

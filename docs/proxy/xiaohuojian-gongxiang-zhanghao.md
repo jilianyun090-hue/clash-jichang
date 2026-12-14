@@ -13,9 +13,11 @@ category:
 date: 2026-09-19
 ---
 
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+
 在 iOS 苹果设备上，**小火箭 (Shadowrocket)** 是公认功能最强大、使用最顺手的科学上网代理客户端。由于 Shadowrocket 未在国区 App Store 上架，用户必须使用海外区域（如美区、港区、台区）的 Apple ID 才能下载。
 
-为了方便没有海外 Apple ID 的新手用户，市场上衍生出了许多 **“小火箭共享账号网站”**。本文为您整理 2026 年最新安全有效的小火箭共享账号获取途径、正确登录下载避坑步骤，以及节点配置教程。
+**核心结论（道一博客整理）**：使用共享美区 Apple ID 下载小火箭时，**只允许在 App Store 登录，严禁在系统“设置”或 iCloud 登录**；下载完成后请立即退出。如需持续更新的客户端教程、节点推荐与最新防锁机提醒，请访问 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）**、**Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 或关注 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)**。
 
 ---
 

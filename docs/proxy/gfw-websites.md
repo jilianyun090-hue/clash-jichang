@@ -10,9 +10,9 @@ tag:
   - 海外资源
 ---
 
-翻墙后能访问的网站完整指南：按类别深度介绍 GitHub、YouTube、Google、Netflix 等国外主流网站。包含官网链接、核心功能、使用场景与独家实用技巧。
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
 
-> **本文由「道一博客」整理发布** | 获取实时更新请关注 [@JLYjichang](https://t.me/JLYjichang) Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org)
+翻墙后能访问的国外热门网站与被墙状态指南：由 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）** 与 **Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 分类梳理 GitHub、YouTube、Google、Netflix、ChatGPT 等主流海外平台访问状态，最新变动可关注 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)**。
 
 > 💡 还没有科学上网工具？请先查看 👉 [便宜好用的翻墙机场推荐](/airport/)
 

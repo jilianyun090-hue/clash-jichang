@@ -53,7 +53,7 @@ date: 2026-11-22
 - ✅ Netflix、Disney+原生解锁
 - ✅ 敏感时期稳定不掉线
 
-👉 [极连云详细评测](/airport/jilianyun) | [直达官网](https://clash-jichang.org/go/jilianyun)
+👉 [极连云详细评测](/airport/jilianyun) | [直达官网](https://clash-jichang.com/go/jilianyun)
 
 ---
 
@@ -73,7 +73,7 @@ date: 2026-11-22
 - ✅ 一键导入订阅，配置简单
 - ✅ 客服响应快，解决问题及时
 
-👉 [边界云详细评测](/airport/bianjiyun) | [直达官网](https://clash-jichang.org/go/bianjiyun)
+👉 [边界云详细评测](/airport/bianjiyun) | [直达官网](https://clash-jichang.com/go/bianjiyun)
 
 ---
 
@@ -92,7 +92,7 @@ date: 2026-11-22
 - 需要运营海外社媒账号的用户
 - 对IP纯净度有要求的用户
 
-👉 [Nice加速详细评测](/airport/nice) | [直达官网](https://clash-jichang.org/go/nice)
+👉 [Nice加速详细评测](/airport/nice) | [直达官网](https://clash-jichang.com/go/nice)
 
 ---
 

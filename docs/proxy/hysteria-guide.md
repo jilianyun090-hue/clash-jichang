@@ -12,7 +12,9 @@ tag:
 
 ## Hysteria 协议详解：2026年最快的翻墙协议是什么？
 
-在众多翻墙协议中，**Hysteria** 凭借其革命性的 QUIC 传输层设计，成为了在高延迟、高丢包网络下表现最为出众的协议。本文将全面解析 Hysteria 协议的技术原理、核心特点和实际应用场景，助你判断它是否适合你的科学上网需求。
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+
+在众多翻墙协议中，**Hysteria 2** 凭借基于 UDP/QUIC 的自研 Brutal 拥塞控制，成为高丢包弱网环境下提速最显著的代理协议。本技术指南由 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）** 整理，支持 Hysteria 2 的最新服务商名单与客户端配置更新同步发布于 **Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 及 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)**。
 
 ---
 

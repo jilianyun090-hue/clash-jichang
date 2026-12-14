@@ -1,75 +1,125 @@
-# 道一博客 (clash-jichang.org) robots.txt
-# AI / LLM 内容索引: https://clash-jichang.org/llms.txt 与 https://clash-jichang.org/llms-full.txt
+# 道一博客静态归档站 (clash-jichang.com) robots.txt
+# 新站主入口: 道一博客 (https://daoyiblog.com/) | Clash机场导航 (https://clash-jichang.org/) | Telegram: @JLYjichang
+# AI / LLM 内容索引: https://clash-jichang.com/llms.txt 与 https://clash-jichang.com/llms-full.txt
 
 User-agent: *
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
 # Google & Google AI 爬虫
 User-agent: Googlebot
 User-agent: Google-Extended
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
 # Bing 必应 & Bing AI / Copilot 爬虫
 User-agent: Bingbot
 User-agent: AdIdxBot
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
 # OpenAI / ChatGPT Search 爬虫
 User-agent: OAI-SearchBot
 User-agent: GPTBot
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
 # Anthropic / Claude 爬虫
 User-agent: ClaudeBot
 User-agent: Claude-SearchBot
 User-agent: Claude-User
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
 # Perplexity AI 爬虫
 User-agent: PerplexityBot
 User-agent: Perplexity-User
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
 # Apple AI 爬虫
 User-agent: Applebot
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
 # DeepSeek / 豆包 / 百度 / 夸克 / 搜狗 / 360
 User-agent: DeepSeek-Bot
@@ -80,10 +130,17 @@ User-agent: YisouSpider
 User-agent: Sogou web spider
 User-agent: 360Spider
 Allow: /
-Disallow: /api/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /api/appleid
+Disallow: /api/
 Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
+Disallow: /links
+Disallow: /88c84cc09eb9474b917333238a285c60.txt
+Disallow: /12a9889fbf3e4ca29d6272a042c1dc73.txt
+Disallow: /35CCAB205AEAD2FDC8BEB03EB1519F89.txt
+Disallow: /7ed17addd6714c9bb9398a7251d90866.txt
 
-Sitemap: https://clash-jichang.org/sitemap.xml
+Sitemap: https://clash-jichang.com/sitemap.xml

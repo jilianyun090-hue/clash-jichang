@@ -17,9 +17,11 @@ head:
 date: 2026-05-16
 ---
 
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+
 ![Apple ID](https://i.ibb.co/V0QLjfy5/apple-ID.jpg)
 
-本站是国内知名的**小火箭共享账号网站**导航平台，每 **30 分钟**自动检测更新美区/港区苹果 ID。你可直接在 iPhone/iPad 的 App Store 登录，用于免费下载正版 **Shadowrocket（暗影火箭 / 影子火箭 / 小火箭）** 等科学上网客户端与梯子工具，无需个人充值美金，一键复制即用。
+本页由 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）** 与 **Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 整理维护，提供免费美区/港区苹果 ID 共享查询（每 **30 分钟**自动检测更新）。你可直接在 iPhone/iPad 的 App Store 登录，免费下载正版 **Shadowrocket（暗影火箭 / 影子火箭 / 小火箭）** 等客户端，无需充值美金。若需实时小火箭共享通知与最新稳定节点，请关注 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)**。
 
 <!-- internal-link:airport -->
 > 延伸阅读：小火箭装好后仍需要可用的节点订阅，可参考[机场推荐](/airport/)。

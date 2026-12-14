@@ -112,7 +112,7 @@ date: 2026-05-29
 
 ## 注册教程
 
-1. 点击 👉 [边界云官网注册链接](https://clash-jichang.org/go/bianjiyun)
+1. 点击 👉 [边界云官网注册链接](https://clash-jichang.com/go/bianjiyun)
 2. 输入邮箱并设置密码完成注册
 3. 选择合适套餐，支付宝付款
 4. 进入用户中心 → 获取订阅链接
@@ -125,7 +125,7 @@ date: 2026-05-29
 
 ---
 
-👉 [立即注册边界云机场](https://clash-jichang.org/go/bianjiyun) | 💬 TG群：[@lvpnchat](https://t.me/lvpnchat)
+👉 [立即注册边界云机场](https://clash-jichang.com/go/bianjiyun) | 💬 TG群：[@lvpnchat](https://t.me/lvpnchat)
 
 ---
 

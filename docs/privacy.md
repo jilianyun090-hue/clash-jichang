@@ -1,6 +1,6 @@
 ---
 title: "隐私政策"
-description: "道一博客隐私政策：说明clash-jichang.org的访问日志、无Cookie统计工具Umami的数据收集范围、第三方外链跳转隐私提示及用户数据保护原则，本站不收集个人敏感身份信息。"
+description: "道一博客隐私政策：说明clash-jichang.com的访问日志、无Cookie统计工具Umami的数据收集范围、第三方外链跳转隐私提示及用户数据保护原则，本站不收集个人敏感身份信息。"
 date: 2026-10-20
 ---
 

@@ -47,13 +47,15 @@ features:
   - title: 科学上网知识库
     details: 代理协议科普、线路原理、小火箭与全平台客户端配置文档。
     link: /proxy/
-copyright: 道一博客 · Copyright © 2026 clash-jichang.org
-footer: '<a href="/airport/">机场测评</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比排行</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>道一博客整理 · 部分链接为推广链接，详见推广披露'
+copyright: 道一博客 · Copyright © 2026 clash-jichang.com
+footer: '<a href="/airport/">机场测评</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比排行</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a><br/>本站已转为静态归档 · 最新内容见道一博客（daoyiblog.com）与 Clash机场导航（clash-jichang.org）'
 ---
 
 ## 机场推荐 2026：3 分钟按需求选对稳定、便宜或专线机场
 
-> **最后核对日期：2026 年 12 月 1 日**。下表价格与线路来自各服务商公开套餐整理（非实时接口），本站明确区分公开信息与实测边界，建议先用月付或短周期方案在个人网络环境中验证后再续费。
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+>
+> **新站直达**：持续更新的机场台账与深度教程已同步发布在 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）** 与 **Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）**，订阅 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)** 获取最新节点动态与优惠码。下表为历史整理参考，请先月付验证后再续费。
 
 ### ⚡ 按使用场景快速筛选
 

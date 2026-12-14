@@ -36,11 +36,11 @@ date: 2026-06-28
 
 | 套餐名称 | 每月流量 | 价格 | 限制 | 适用建议 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **基础套餐·月付** | 150GB/月 | ¥18.80/月 | 全高速专线IEPL跨境 | 适合日常轻度使用，性价比极高 | [购买链接](https://clash-jichang.org/go/yingzi) |
-| **标准套餐·月付** | 350GB/月 | ¥38.80/月 | 全高速专线IEPL跨境 | 适合中度视频/办公用户首选 | [购买链接](https://clash-jichang.org/go/yingzi) |
-| **高级套餐·月付** | 850GB/月 | ¥84.80/月 | 全高速专线IEPL跨境 | 重度下载/团队协作首选 | [购买链接](https://clash-jichang.org/go/yingzi) |
+| **基础套餐·月付** | 150GB/月 | ¥18.80/月 | 全高速专线IEPL跨境 | 适合日常轻度使用，性价比极高 | [购买链接](https://clash-jichang.com/go/yingzi) |
+| **标准套餐·月付** | 350GB/月 | ¥38.80/月 | 全高速专线IEPL跨境 | 适合中度视频/办公用户首选 | [购买链接](https://clash-jichang.com/go/yingzi) |
+| **高级套餐·月付** | 850GB/月 | ¥84.80/月 | 全高速专线IEPL跨境 | 重度下载/团队协作首选 | [购买链接](https://clash-jichang.com/go/yingzi) |
 
-👉 **[前往影子官网购买 (直达链接)](https://clash-jichang.org/go/yingzi)**
+👉 **[前往影子官网购买 (直达链接)](https://clash-jichang.com/go/yingzi)**
 
 ---
 

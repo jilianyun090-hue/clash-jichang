@@ -37,11 +37,11 @@ Lumina 提供极其灵活的套餐选择，支持月付：
 
 | 套餐名称 | 每月流量 | 价格 | 限制 | 协议及架构 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Nano** | 200GB/月 | ¥10.00/月 | 不限设备，1000Mbps | xTom优质直连，Hysteria2协议，覆盖美德荷日 | [购买链接](https://clash-jichang.org/go/lumina) |
-| **Basic** | 200GB/月 | ¥15.00/月 | 不限设备，1000Mbps | GoMAMI HK中转，AnyTLS协议，覆盖香港/日本/新加坡等 | [购买链接](https://clash-jichang.org/go/lumina) |
-| **Premium** | 500GB/月 | ¥30.00/月 | 不限设备，1000Mbps | 进阶三网中转，AnyTLS协议，覆盖34+全球节点 | [购买链接](https://clash-jichang.org/go/lumina) |
+| **Nano** | 200GB/月 | ¥10.00/月 | 不限设备，1000Mbps | xTom优质直连，Hysteria2协议，覆盖美德荷日 | [购买链接](https://clash-jichang.com/go/lumina) |
+| **Basic** | 200GB/月 | ¥15.00/月 | 不限设备，1000Mbps | GoMAMI HK中转，AnyTLS协议，覆盖香港/日本/新加坡等 | [购买链接](https://clash-jichang.com/go/lumina) |
+| **Premium** | 500GB/月 | ¥30.00/月 | 不限设备，1000Mbps | 进阶三网中转，AnyTLS协议，覆盖34+全球节点 | [购买链接](https://clash-jichang.com/go/lumina) |
 
-👉 **[前往 Lumina 官网购买 (直达链接)](https://clash-jichang.org/go/lumina)**
+👉 **[前往 Lumina 官网购买 (直达链接)](https://clash-jichang.com/go/lumina)**
 
 ---
 

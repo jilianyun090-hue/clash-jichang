@@ -12,7 +12,9 @@ tag:
 
 ## 翻墙后做什么？2026年老司机推荐必逛的海外热门网站
 
-成功实现科学上网后，一个全新的互联网世界向你打开了大门。本文为你整理了海外最值得探索的网站和应用，涵盖社交、娱乐、学习、工作、购物等各个领域，助你充分利用翻墙后的网络资源。
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+
+成功实现科学上网后，一个全新的互联网世界向你打开了大门。本指南由 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）** 与 **Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 联合整理，涵盖社交、流媒体、AI 工具与学习开源社区，实时资源更新可关注 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)**。
 
 ---
 

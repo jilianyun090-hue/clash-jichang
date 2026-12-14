@@ -35,12 +35,12 @@ date: 2026-09-15
 
 | 套餐名称 | 每月流量 | 价格 | 限制 | 适用建议 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **轻量套餐** | 120GB/月 | ¥30/月 (¥200/年) | 3台设备 / 150Mbps | 折合 ¥16.6/月，个人日常轻度使用首选，无退款保障 | [购买链接](https://clash-jichang.org/go/dengta) |
-| **VIP套餐** | 300GB/月 | ¥68/月 (¥498/年) | 3台设备 / 200Mbps | 24小时退款保障，主流追剧与办公推荐 | [购买链接](https://clash-jichang.org/go/dengta) |
-| **SVIP套餐** | 800GB/月 | ¥138/月 (¥798/年) | 6台设备 / 300Mbps | 24小时退款保障，6台设备，可联系客服定制专用节点 | [购买链接](https://clash-jichang.org/go/dengta) |
-| **无限流量套餐** | 1.0TB/年 | 年付套餐 (限量) | 3台设备 / 200Mbps | 1年有效期，超出1TB后限速5Mbps不限流量，无退款保障 | [购买链接](https://clash-jichang.org/go/dengta) |
+| **轻量套餐** | 120GB/月 | ¥30/月 (¥200/年) | 3台设备 / 150Mbps | 折合 ¥16.6/月，个人日常轻度使用首选，无退款保障 | [购买链接](https://clash-jichang.com/go/dengta) |
+| **VIP套餐** | 300GB/月 | ¥68/月 (¥498/年) | 3台设备 / 200Mbps | 24小时退款保障，主流追剧与办公推荐 | [购买链接](https://clash-jichang.com/go/dengta) |
+| **SVIP套餐** | 800GB/月 | ¥138/月 (¥798/年) | 6台设备 / 300Mbps | 24小时退款保障，6台设备，可联系客服定制专用节点 | [购买链接](https://clash-jichang.com/go/dengta) |
+| **无限流量套餐** | 1.0TB/年 | 年付套餐 (限量) | 3台设备 / 200Mbps | 1年有效期，超出1TB后限速5Mbps不限流量，无退款保障 | [购买链接](https://clash-jichang.com/go/dengta) |
 
-👉 **[前往灯塔机场官网注册购买 (直达链接)](https://clash-jichang.org/go/dengta)**
+👉 **[前往灯塔机场官网注册购买 (直达链接)](https://clash-jichang.com/go/dengta)**
 
 ---
 

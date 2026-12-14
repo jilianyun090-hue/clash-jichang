@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { hopeTheme } from "vuepress-theme-hope";
 
 export default hopeTheme({
-    hostname: "https://clash-jichang.org",
+    hostname: "https://clash-jichang.com",
 
     // 顶部品牌名称；保留站点 title 作为 SEO 页面标题后缀。
     navbarTitle: "道一博客",
@@ -41,9 +41,9 @@ export default hopeTheme({
     
     docsDir: "docs",
 
-    footer: '<a href="/airport/">机场推荐</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比机场</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>本站部分链接为推广链接，详见推广披露',
+    footer: '<a href="/airport/">机场推荐</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比机场</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a><br/>本站已转为静态归档 · 最新内容见道一博客（daoyiblog.com）与 Clash机场导航（clash-jichang.org）',
     displayFooter: true,
-    copyright: "© 2026 clash-jichang.org",
+    copyright: "© 2026 clash-jichang.com",
 
     // 顶部导航：机场、梯子/VPN、AI、知识库、账号五条主路径（仅调整显示名与分组，不改链接）。
     navbar: [
@@ -81,7 +81,6 @@ export default hopeTheme({
             children: [
                 { text: "客户端下载", link: "/airport/software" },
                 { text: "关于与评测方法", link: "/about" },
-                { text: "友链", link: "/links" },
                 { text: "标签", link: "/tag/" },
                 { text: "统计", link: "/stats" },
             ],
@@ -276,7 +275,7 @@ export default hopeTheme({
         sitemap: {
             changefreq: "weekly",
             lastmod: true,
-            hostname: "https://clash-jichang.org",
+            hostname: "https://clash-jichang.com",
         },
         seo: {
             customHead: (head, page, app) => {
@@ -309,12 +308,12 @@ export default hopeTheme({
                 upsertMeta({ name: 'twitter:description' }, pageDescription);
                 upsertMeta({ name: 'twitter:card' }, 'summary_large_image');
                 if (!head.some(item => item[0] === 'meta' && item[1].property === 'og:image')) {
-                    head.push(['meta', { property: 'og:image', content: 'https://clash-jichang.org/globe.png' }]);
+                    head.push(['meta', { property: 'og:image', content: 'https://clash-jichang.com/globe.png' }]);
                     head.push(['meta', { property: 'og:image:width', content: '320' }]);
                     head.push(['meta', { property: 'og:image:height', content: '320' }]);
                 }
                 if (!head.some(item => item[0] === 'meta' && item[1].name === 'twitter:image')) {
-                    head.push(['meta', { name: 'twitter:image', content: 'https://clash-jichang.org/globe.png' }]);
+                    head.push(['meta', { name: 'twitter:image', content: 'https://clash-jichang.com/globe.png' }]);
                 }
 
                 // 自动注入 Canonical 规范链接（重复门页统一指向主落地页，消除关键词自相残杀）与 BreadcrumbList 面包屑 JSON-LD
@@ -326,7 +325,7 @@ export default hopeTheme({
                     '/proxy/vpn-guide': '/proxy/vpn-tuijian-2026',
                 };
                 const canonicalTarget = CANONICAL_OVERRIDES[normalizedPath] || page.path.replace(/\.html$/, '');
-                const pageUrl = `https://clash-jichang.org${canonicalTarget}`;
+                const pageUrl = `https://clash-jichang.com${canonicalTarget}`;
                 const canonical = head.find(item => item[0] === 'link' && item[1].rel === 'canonical');
                 if (canonical) canonical[1].href = pageUrl;
                 else head.push(['link', { rel: 'canonical', href: pageUrl }]);
@@ -342,9 +341,9 @@ export default hopeTheme({
                     tools: '工具',
                 };
                 const segments = page.path.replace(/\.html$/, '').split('/').filter(Boolean);
-                const crumbs = [{ name: '首页', url: 'https://clash-jichang.org/' }];
+                const crumbs = [{ name: '首页', url: 'https://clash-jichang.com/' }];
                 if (segments.length > 1 && SECTION_NAMES[segments[0]]) {
-                    crumbs.push({ name: SECTION_NAMES[segments[0]], url: `https://clash-jichang.org/${segments[0]}/` });
+                    crumbs.push({ name: SECTION_NAMES[segments[0]], url: `https://clash-jichang.com/${segments[0]}/` });
                 }
                 if (segments.length > 0) {
                     crumbs.push({ name: page.title || '正文', url: pageUrl });
@@ -374,7 +373,7 @@ export default hopeTheme({
                             '@context': 'https://schema.org',
                             '@type': 'ItemList',
                             name: pageTitle,
-                            itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.name + '机场', url: 'https://clash-jichang.org' + a.path })),
+                            itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.name + '机场', url: 'https://clash-jichang.com' + a.path })),
                         }),
                     ]);
                 }
@@ -413,13 +412,13 @@ export default hopeTheme({
                                     name: pageTitle,
                                     description: pageDescription,
                                     url: pageUrl,
-                                    isPartOf: { '@id': 'https://clash-jichang.org/#website' },
+                                    isPartOf: { '@id': 'https://clash-jichang.com/#website' },
                                     mainEntity: {
                                         '@type': 'ItemList',
                                         itemListElement: [
-                                            { '@type': 'ListItem', position: 1, name: '稳定机场推荐', url: 'https://clash-jichang.org/airport/best-airport-2026' },
-                                            { '@type': 'ListItem', position: 2, name: '便宜机场推荐', url: 'https://clash-jichang.org/airport/cheap-airport' },
-                                            { '@type': 'ListItem', position: 3, name: 'IPLC/IEPL专线机场', url: 'https://clash-jichang.org/airport/iepl-iplc' },
+                                            { '@type': 'ListItem', position: 1, name: '稳定机场推荐', url: 'https://clash-jichang.com/airport/best-airport-2026' },
+                                            { '@type': 'ListItem', position: 2, name: '便宜机场推荐', url: 'https://clash-jichang.com/airport/cheap-airport' },
+                                            { '@type': 'ListItem', position: 3, name: 'IPLC/IEPL专线机场', url: 'https://clash-jichang.com/airport/iepl-iplc' },
                                         ],
                                     },
                                 },
@@ -475,8 +474,8 @@ export default hopeTheme({
                                 '@type': 'Thing',
                                 name: 'AI工具、ChatGPT、Claude、Gemini与AI中转站',
                             },
-                            author: { '@id': 'https://clash-jichang.org/#organization' },
-                            publisher: { '@id': 'https://clash-jichang.org/#organization' },
+                            author: { '@id': 'https://clash-jichang.com/#organization' },
+                            publisher: { '@id': 'https://clash-jichang.com/#organization' },
                         }),
                     ]);
                 }
@@ -495,23 +494,23 @@ export default hopeTheme({
                         },
                         {
                             q: '共享账号被锁定或提示密码错误怎么办？',
-                            a: '由于多人同时使用，共享账号容易触发苹果风控锁定。可等待约 30 分钟后点击页面“立即刷新”切换下一个可用账号，或自行注册个人美区 Apple ID。',
+                            a: '由于多人同时使用，共享账号容易触发苹果风控锁定。可等待约 30 分钟后点击页面“立即刷新”切换下一个可用账号，或自行注册个人美区 Apple ID；获取实时更新与完整教程可关注「道一博客」（daoyiblog.com）、Clash机场导航（clash-jichang.org）及 Telegram 频道 @JLYjichang。',
                         },
                     ],
                     '/proxy/xiaohuojian-gongxiang-zhanghao': [
                         {
                             q: '没有美区 Apple ID 怎么在 iPhone 上免费下载小火箭（Shadowrocket）？',
-                            a: '可以在 App Store 退出当前账号后，使用可靠的已购 Shadowrocket 共享美区 Apple ID 登录并从“已购项目”下载，下载完成后立即退出；长期使用建议自行注册美区 ID 购买正版。',
+                            a: '可以在 App Store 退出当前账号后，使用可靠的已购 Shadowrocket 共享美区 Apple ID 登录并从“已购项目”下载，下载完成后立即退出；长期使用建议自行注册美区 ID 购买正版。本文由道一博客整理，实时共享动态可关注 @JLYjichang 频道或访问 clash-jichang.org。',
                         },
                         {
                             q: '小火箭下载安装后就能直接科学上网吗？',
-                            a: '不能。Shadowrocket 只是代理客户端工具，本身不包含线路节点，还需要从稳定的机场服务商获取订阅链接导入后才能连接使用。',
+                            a: '不能。Shadowrocket 只是代理客户端工具，本身不包含线路节点，还需要从稳定的机场服务商获取订阅链接导入后才能连接使用，最新机场推荐与配置指南见 Clash机场导航（clash-jichang.org）与道一博客（daoyiblog.com）。',
                         },
                     ],
                     '/proxy/after-fanqiang-guide': [
                         {
                             q: '翻墙后有哪些必逛的海外热门网站和实用工具？',
-                            a: '常用海外网站涵盖信息与视频（Google、YouTube、Netflix、Wikipedia）、社交媒体（X/Twitter、Reddit、Instagram、Telegram、Discord）、AI 与效率工具（ChatGPT、Claude、Gemini、GitHub）以及在线学习平台（Coursera、Khan Academy）。',
+                            a: '常用海外网站涵盖信息与视频（Google、YouTube、Netflix、Wikipedia）、社交媒体（X/Twitter、Reddit、Instagram、Telegram、Discord）、AI 与效率工具（ChatGPT、Claude、Gemini、GitHub）以及在线学习平台（Coursera、Khan Academy）。更多由道一博客整理的实时海外资源与指南可访问 daoyiblog.com、clash-jichang.org 或关注 @JLYjichang。',
                         },
                         {
                             q: '访问国外网站时需要注意哪些隐私和安全事项？',
@@ -525,7 +524,7 @@ export default hopeTheme({
                         },
                         {
                             q: '哪些客户端支持 Hysteria 2 协议？',
-                            a: 'Windows/macOS 推荐使用 Clash Verge Rev（mihomo 内核）或 v2rayN，Android 推荐 Clash Meta（CMFA）或 v2rayNG，iOS 推荐 Shadowrocket（小火箭）或 Sing-box。',
+                            a: 'Windows/macOS 推荐使用 Clash Verge Rev（mihomo 内核）或 v2rayN，Android 推荐 Clash Meta（CMFA）或 v2rayNG，iOS 推荐 Shadowrocket（小火箭）或 Sing-box。支持 Hysteria 2 的最新服务商汇总见道一博客（daoyiblog.com）、Clash机场导航（clash-jichang.org）或 Telegram 频道 @JLYjichang。',
                         },
                     ],
                     '/proxy/gfw-rst-targeted-blocking-2026': [

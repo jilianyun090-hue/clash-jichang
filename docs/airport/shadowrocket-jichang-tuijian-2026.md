@@ -49,7 +49,7 @@ Shadowrocket（小火箭）是iOS平台最受欢迎的代理客户端：
 - 晚高峰YouTube 4K流畅播放
 - ChatGPT/Claude完美访问
 
-👉 [极连云详细评测](/airport/jilianyun) | [直达官网注册](https://clash-jichang.org/go/jilianyun)
+👉 [极连云详细评测](/airport/jilianyun) | [直达官网注册](https://clash-jichang.com/go/jilianyun)
 
 ---
 
@@ -64,7 +64,7 @@ Shadowrocket（小火箭）是iOS平台最受欢迎的代理客户端：
 | **iOS支持** | ✅ 提供iOS专用订阅 |
 | **退款政策** | 3天无理由退款 |
 
-👉 [边界云详细评测](/airport/bianjiyun) | [直达官网注册](https://clash-jichang.org/go/bianjiyun)
+👉 [边界云详细评测](/airport/bianjiyun) | [直达官网注册](https://clash-jichang.com/go/bianjiyun)
 
 ---
 
@@ -78,7 +78,7 @@ Shadowrocket（小火箭）是iOS平台最受欢迎的代理客户端：
 | **最低月均** | ¥10/月（年付） |
 | **特色节点** | 家宽IP + AI专用节点 |
 
-👉 [Nice加速详细评测](/airport/nice) | [直达官网注册](https://clash-jichang.org/go/nice)
+👉 [Nice加速详细评测](/airport/nice) | [直达官网注册](https://clash-jichang.com/go/nice)
 
 ---
 
@@ -90,7 +90,7 @@ Shadowrocket（小火箭）是iOS平台最受欢迎的代理客户端：
 - **流量配额**：45GB/月  
 - **iOS支持**：✅ Shadowrocket完美支持
 
-👉 [山海机场详细评测](/airport/shanhai) | [直达官网注册](https://clash-jichang.org/go/shanhai)
+👉 [山海机场详细评测](/airport/shanhai) | [直达官网注册](https://clash-jichang.com/go/shanhai)
 
 ### 光年梯 - IPLC专线便宜机场
 
@@ -98,7 +98,7 @@ Shadowrocket（小火箭）是iOS平台最受欢迎的代理客户端：
 - **线路类型**：IPLC 物理专线
 - **iOS体验**：后台稳定不掉线
 
-👉 [光年梯详细评测](/airport/guangnianti) | [直达官网注册](https://clash-jichang.org/go/guangnianti)
+👉 [光年梯详细评测](/airport/guangnianti) | [直达官网注册](https://clash-jichang.com/go/guangnianti)
 
 ---
 

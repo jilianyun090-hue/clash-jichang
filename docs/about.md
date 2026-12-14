@@ -1,6 +1,6 @@
 ---
 title: 关于本站、内容整理方法与推广披露
-description: "关于道一博客（clash-jichang.org）：公开说明本站机场推荐、机场观察与教程的内容整理方法、服务商公开信息与实测边界的区分口径、更新日期规则、推广披露原则及站长联系方式。"
+description: "关于道一博客（clash-jichang.com）：公开说明本站机场推荐、机场观察与教程的内容整理方法、服务商公开信息与实测边界的区分口径、更新日期规则、推广披露原则及站长联系方式。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 ## 关于本站、内容整理方法与推广披露
 
-clash-jichang.org 整理科学上网机场、客户端教程和 AI 工具使用信息，帮助读者在购买和使用前先了解价格、线路类型和风险。
+clash-jichang.com 整理科学上网机场、客户端教程和 AI 工具使用信息，帮助读者在购买和使用前先了解价格、线路类型和风险。
 
 ---
 
@@ -50,6 +50,6 @@ clash-jichang.org 整理科学上网机场、客户端教程和 AI 工具使用�
 
 发现数据失效、优惠码失效或机场异常，欢迎联系：
 
-- **Telegram**：[@JLYjichang](https://t.me/JLYjichang) | [t.me/JIAN6688](https://t.me/JIAN6688)
+- **Telegram 订阅频道**：[@JLYjichang](https://t.me/JLYjichang)
 - **邮箱**：[haozevpn@gmail.com](mailto:haozevpn@gmail.com)
-- **品牌声明**：本页面由「道一博客」整理发布，内容为公开资料汇编与使用经验分享。
+- **品牌与新站说明**：本静态站由「道一博客」归档维护；持续更新内容已迁移至新站 **道一博客（daoyiblog.com）** 与 **Clash机场导航（clash-jichang.org）**。

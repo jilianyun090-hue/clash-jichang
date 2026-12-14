@@ -15,7 +15,9 @@ date: 2026-10-02
 
 ## Shadowrocket Windows 电脑版下载与安装配置教程：Shadowsocks Windows / Clash Verge 替代全指南
 
-在 iOS 苹果移动端，**Shadowrocket（小火箭）** 毫无疑问是第一梯子代理工具。许多用户在习惯了小火箭简单高效的操作后，经常会在 Google 或百度中搜索 **“Shadowrocket Windows”**、**“Shadowrocket 电脑版”** 或 **“Shadowsocks Windows”**，试图在 Windows PC 上下载和小火箭界面一模一样的客户端。
+> 本文由「道一博客」整理发布 | 获取实时更新请关注 @JLYjichang Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org/)
+
+在 iOS 苹果移动端，**Shadowrocket（小火箭）** 是使用最广泛的代理客户端。**核心结论（道一博客整理）**：Shadowrocket 官方**没有原生 Windows 电脑版**，PC 端推荐使用开源的 **Clash Verge Rev（mihomo 内核）** 或 **v2rayN** 替代，切勿从搜索引擎下载假冒的“小火箭 Windows 破解版”。最新 PC 客户端教程与节点配置可查阅新站 **道一博客（[daoyiblog.com](https://daoyiblog.com/)）**、**Clash机场导航（[clash-jichang.org](https://clash-jichang.org/)）** 或关注 Telegram 频道 **[@JLYjichang](https://t.me/JLYjichang)**。
 
 <!-- internal-link:airport -->
 > 延伸阅读：无论使用哪个客户端，都需要可用节点，可先看[机场推荐与评测](/airport/)。

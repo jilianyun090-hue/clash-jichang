@@ -37,13 +37,13 @@ date: 2026-09-19
 
 | 机场名称 | 最低月费 | 线路架构 | 节点规模 | 流媒体 / AI 解锁 | 设备限制 | 核心优势 | 官网直达 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **极连云** | ¥8/月 | IPLC/IEPL 专线 | 100+ | Netflix/Disney+/ChatGPT | 无限制 | 全专线极速低延迟，游戏与办公主力首选 | [官网直达](https://clash-jichang.org/go/jilianyun) |
-| **光年梯** | ¥7.5/月（年付） | IPLC 专线 | 80+ | Netflix/ChatGPT/YouTube 4K | 无限制 | 晚高峰抗封锁强，性价比极高 | [官网直达](https://clash-jichang.org/go/guangnianti) |
-| **云图机场** | ¥20/月 | 金融级 IEPL 专线 | 60+ | 原生 4K/8K 流媒体/Claude | 无限制 | 8K 视频秒开，顶级线路质量 | [官网直达](https://clash-jichang.org/go/yuntu) |
-| **边缘节点** | ¥9/月（年付） | 稳定 BGP 中转 | 60+ | 流媒体全解 / ChatGPT | 多设备 | 专属自研客户端，开箱即用退款保障 | [官网直达](https://clash-jichang.org/go/bianyuanjiedian) |
-| **灯塔机场** | ¥16.6/月（年付） | 全节点加速 | 50+ | 流媒体 / AI 常用解锁 | 3-6台 | 提供 1TB 独享年付包与 24h 退款保障 | [官网直达](https://clash-jichang.org/go/dengta) |
-| **灵猫网络** | ¥7.08/月（年付） | 全 IPLC 专线 | 40+ | 原生住宅级 IP / ChatGPT | 无限制 | 年付性价比杀手，全专线零丢包 | [官网直达](https://clash-jichang.org/go/lingmao) |
-| **瞬云机场** | ¥8.25/月（年付） | Anycast 负载专线 | 50+ | 流媒体秒开 / ChatGPT | 无限制 | 智能入口调度，晚高峰极度稳定 | [官网直达](https://clash-jichang.org/go/shunyun) |
+| **极连云** | ¥8/月 | IPLC/IEPL 专线 | 100+ | Netflix/Disney+/ChatGPT | 无限制 | 全专线极速低延迟，游戏与办公主力首选 | [官网直达](https://clash-jichang.com/go/jilianyun) |
+| **光年梯** | ¥7.5/月（年付） | IPLC 专线 | 80+ | Netflix/ChatGPT/YouTube 4K | 无限制 | 晚高峰抗封锁强，性价比极高 | [官网直达](https://clash-jichang.com/go/guangnianti) |
+| **云图机场** | ¥20/月 | 金融级 IEPL 专线 | 60+ | 原生 4K/8K 流媒体/Claude | 无限制 | 8K 视频秒开，顶级线路质量 | [官网直达](https://clash-jichang.com/go/yuntu) |
+| **边缘节点** | ¥9/月（年付） | 稳定 BGP 中转 | 60+ | 流媒体全解 / ChatGPT | 多设备 | 专属自研客户端，开箱即用退款保障 | [官网直达](https://clash-jichang.com/go/bianyuanjiedian) |
+| **灯塔机场** | ¥16.6/月（年付） | 全节点加速 | 50+ | 流媒体 / AI 常用解锁 | 3-6台 | 提供 1TB 独享年付包与 24h 退款保障 | [官网直达](https://clash-jichang.com/go/dengta) |
+| **灵猫网络** | ¥7.08/月（年付） | 全 IPLC 专线 | 40+ | 原生住宅级 IP / ChatGPT | 无限制 | 年付性价比杀手，全专线零丢包 | [官网直达](https://clash-jichang.com/go/lingmao) |
+| **瞬云机场** | ¥8.25/月（年付） | Anycast 负载专线 | 50+ | 流媒体秒开 / ChatGPT | 无限制 | 智能入口调度，晚高峰极度稳定 | [官网直达](https://clash-jichang.com/go/shunyun) |
 
 ---
 
