@@ -275,6 +275,8 @@ export default hopeTheme({
         blog: true,
         sitemap: {
             changefreq: "weekly",
+            lastmod: true,
+            hostname: "https://clash-jichang.com",
         },
         seo: {
             customHead: (head, page, app) => {
