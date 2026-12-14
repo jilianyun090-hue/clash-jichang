@@ -36,11 +36,11 @@ date: 2026-06-28
 
 | 套餐名称 | 每月流量 | 价格 | 限制 | 适用建议 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **特惠拼** | 100GB/月 | ¥9.90/月 | 限速200Mbps，不限连接数 | 建议季付起购，一年折后省¥20.80 | [购买链接](https://clash-jichang.com/go/pinhaolian) |
-| **万人好评拼** | 200GB/月 | ¥19.90/月 | 限速400Mbps，不限连接数 | 日常主力首选，BGP高速线路，一年折后省¥38.80 | [购买链接](https://clash-jichang.com/go/pinhaolian) |
-| **至尊金牌拼** | 600GB/月 | ¥50.00/月 | 不限速，不限连接数 | BGP+IEPL高端专线，7*24h客服，一年折后省¥100.00 | [购买链接](https://clash-jichang.com/go/pinhaolian) |
+| **特惠拼** | 100GB/月 | ¥9.90/月 | 限速200Mbps，不限连接数 | 建议季付起购，一年折后省¥20.80 | [购买链接](https://clash-jichang.org/go/pinhaolian) |
+| **万人好评拼** | 200GB/月 | ¥19.90/月 | 限速400Mbps，不限连接数 | 日常主力首选，BGP高速线路，一年折后省¥38.80 | [购买链接](https://clash-jichang.org/go/pinhaolian) |
+| **至尊金牌拼** | 600GB/月 | ¥50.00/月 | 不限速，不限连接数 | BGP+IEPL高端专线，7*24h客服，一年折后省¥100.00 | [购买链接](https://clash-jichang.org/go/pinhaolian) |
 
-👉 **[前往拼好连官网购买 (直达链接)](https://clash-jichang.com/go/pinhaolian)**
+👉 **[前往拼好连官网购买 (直达链接)](https://clash-jichang.org/go/pinhaolian)**
 
 ---
 

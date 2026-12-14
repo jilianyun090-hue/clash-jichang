@@ -12,6 +12,8 @@ tag:
 
 翻墙后能访问的网站完整指南：按类别深度介绍 GitHub、YouTube、Google、Netflix 等国外主流网站。包含官网链接、核心功能、使用场景与独家实用技巧。
 
+> **本文由「道一博客」整理发布** | 获取实时更新请关注 [@JLYjichang](https://t.me/JLYjichang) Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org)
+
 > 💡 还没有科学上网工具？请先查看 👉 [便宜好用的翻墙机场推荐](/airport/)
 
 ---

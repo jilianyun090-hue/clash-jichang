@@ -55,7 +55,7 @@ import { bingTrafficData, bingTrafficChartData } from '/.vuepress/data/bing-traf
 
 ```bash
 BING_API_KEY=你的API密钥
-BING_SITE_URL=https://clash-jichang.com
+BING_SITE_URL=https://clash-jichang.org
 ```
 
 ### 3. 运行监控脚本

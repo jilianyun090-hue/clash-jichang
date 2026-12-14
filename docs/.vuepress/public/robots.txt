@@ -1,5 +1,5 @@
-# 道一博客 (clash-jichang.com) robots.txt
-# AI / LLM 内容索引: https://clash-jichang.com/llms.txt 与 https://clash-jichang.com/llms-full.txt
+# 道一博客 (clash-jichang.org) robots.txt
+# AI / LLM 内容索引: https://clash-jichang.org/llms.txt 与 https://clash-jichang.org/llms-full.txt
 
 User-agent: *
 Allow: /
@@ -86,4 +86,4 @@ Disallow: /umami/
 Disallow: /go/
 Disallow: /monitoring/
 
-Sitemap: https://clash-jichang.com/sitemap.xml
+Sitemap: https://clash-jichang.org/sitemap.xml

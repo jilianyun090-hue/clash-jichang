@@ -34,7 +34,7 @@ date: 2026-09-26
 * **资费低至**：¥8/月（60GB 流量）
 * **设备限制**：不限设备数
 * **公开能力说明**：页面或服务商资料中提到的流媒体与 AI 能力，购买前请按目标平台自行验证
-* 👉 **[前往极连云独立深度评测报告](/airport/jilianyun)** | **[直达极连云官方网站](https://clash-jichang.com/go/jilianyun)**
+* 👉 **[前往极连云独立深度评测报告](/airport/jilianyun)** | **[直达极连云官方网站](https://clash-jichang.org/go/jilianyun)**
 
 **资料摘要**：本页所列线路、协议、倍率、设备数和优惠信息来自本站收录的服务商资料，可能随套餐调整而变化；本站未对以上信息做统一测速或持续验证，请通过独立资料页和服务商当前页面复核。
 
@@ -45,7 +45,7 @@ date: 2026-09-26
 * **资费低至**：¥7.5/月（年付入门版）
 * **设备限制**：不限客户端
 * **公开资料**：SS 协议与高峰表现以服务商当前套餐说明为准，本站未做统一测速
-* 👉 **[前往光年梯独立深度评测报告](/airport/guangnianti)** | **[直达光年梯官方网站](https://clash-jichang.com/go/guangnianti)**
+* 👉 **[前往光年梯独立深度评测报告](/airport/guangnianti)** | **[直达光年梯官方网站](https://clash-jichang.org/go/guangnianti)**
 
 **资料摘要**：页面所列线路范围、协议、设备限制与付款方式需以服务商当前说明为准；建议先核对具体套餐并在自己的网络环境中试用。
 
@@ -56,7 +56,7 @@ date: 2026-09-26
 * **资费低至**：¥18.80/月（150GB 流量）
 * **设备限制**：仅限个人使用
 * **公开能力说明**：页面或服务商资料中提到的流媒体与 AI 能力，购买前请按目标平台自行验证
-* 👉 **[前往影子独立深度评测报告](/airport/yingzi)** | **[直达影子官方网站](https://clash-jichang.com/go/yingzi)**
+* 👉 **[前往影子独立深度评测报告](/airport/yingzi)** | **[直达影子官方网站](https://clash-jichang.org/go/yingzi)**
 
 **优势简评**：影子机场是一家专注于高端 IEPL 跨境专线的机场服务商，采用企业级专线过境，在延迟和丢包控制上表现极佳。敏感时期依然坚挺，能够完美绕过公网封锁。对 Netflix、Disney+、TikTok、ChatGPT 做到全线原生解锁，适合对网络质量、延迟和流媒体解锁有极致高要求的个人专业用户。
 
@@ -65,14 +65,14 @@ date: 2026-09-26
 ### 边界云：线路与套餐资料
 * **最低资费**：¥12.33/月（年付） | **线路**：IEPL 专线
 * **推荐理由**：边界云是一家老牌 IEPL 中转优化线路机场，提供 50+ 全球节点覆盖。最高带宽可达 1000Mbps，全套餐支持 UDP 协议和流媒体全线解锁。最独特的是其提供了 3 天无理由全额退款保障，极其适合新手尝鲜且无后顾之忧。
-* 👉 **[前往边界云独立测评](/airport/bianjiyun)** | **[直达边界云官网](https://clash-jichang.com/go/bianjiyun)**
+* 👉 **[前往边界云独立测评](/airport/bianjiyun)** | **[直达边界云官网](https://clash-jichang.org/go/bianjiyun)**
 
 ---
 
 ### Nice加速：线路与套餐资料
 * **最低资费**：¥10/月（年付） | **线路**：IEPL 专线
 * **推荐理由**：Nice加速是站长长期自用的一款机场，运营超2年，极少掉线。采用IEPL南北双通道专线，热门地区（美/台/港/韩/日等）均覆盖家宽节点，且有纯净的AI解锁节点，非常适合长期主力使用。
-* 👉 **[前往Nice加速独立测评](/airport/nice)** | **[直达Nice加速官网](https://clash-jichang.com/go/nice)**
+* 👉 **[前往Nice加速独立测评](/airport/nice)** | **[直达Nice加速官网](https://clash-jichang.org/go/nice)**
 
 ---
 
@@ -86,49 +86,49 @@ date: 2026-09-26
 ### 云图机场：线路与套餐资料
 * **最低资费**：¥20/月（岚图套餐） | **线路**：金融级专线
 * **推荐理由**：云图机场线路传输采用金融级专线，提供无脑下单即可的高质量稳定节点。全线完美解锁 Netflix、Disney+ , YouTube、ChatGPT、TikTok 等主流流媒体及 AI 平台，支持原生 IP，全节点均为 1倍率，无高倍率扣费陷阱。本站专属八折优惠码 `yt88`。
-* 👉 **[前往云图机场独立测评](/airport/yuntu)** | **[直达云图机场官网](https://clash-jichang.com/go/yuntu)**
+* 👉 **[前往云图机场独立测评](/airport/yuntu)** | **[直达云图机场官网](https://clash-jichang.org/go/yuntu)**
 
 ---
 
 ### 鲲鹏加速：线路与套餐资料
 * **最低资费**：¥12/月（99GB，支持1元试用） | **线路**：原生IP专线/中转
 * **推荐理由**：鲲鹏加速提供全站 1.0 倍率无暗扣扣费，原生 IP 完美解锁 ChatGPT 与 Netflix 4K。支持 1元/1G 扶摇尝鲜试用包，常规套餐性价比极高，多设备并发在线无压力。
-* 👉 **[前往鲲鹏加速独立测评](/airport/kunpeng)** | **[直达鲲鹏加速官网](https://clash-jichang.com/go/kunpeng)**
+* 👉 **[前往鲲鹏加速独立测评](/airport/kunpeng)** | **[直达鲲鹏加速官网](https://clash-jichang.org/go/kunpeng)**
 
 ---
 
 ### 可信云：线路与套餐资料
 * **最低资费**：¥8/月（年付） | **线路**：IEPL 专线
 * **推荐理由**：可信云全线使用 IEPL 专线出口，对所有套餐均不限速、不限制并发设备数。解锁流媒体及 AI 平台流畅度高，覆盖 60+ 顶级专线节点，性价比极高，适合寻找低成本且体验优秀的专线梯子用户。
-* 👉 **[前往可信云独立测评](/airport/kexinyun)** | **[直达可信云官网](https://clash-jichang.com/go/kexinyun)**
+* 👉 **[前往可信云独立测评](/airport/kexinyun)** | **[直达可信云官网](https://clash-jichang.org/go/kexinyun)**
 
 ---
 
 ### 速界：线路与套餐资料
 * **最低资费**：¥7.5/月（年付） | **线路**：大带宽中转优化
 * **推荐理由**：速界在 7.5 元档位提供了大带宽保障，不仅不限速不限设备，而且提供了极易上手的自研定制客户端，无需复杂导入，对新手用户非常友好。
-* 👉 **[前往速界独立测评](/airport/sujie)** | **[直达速界官网](https://clash-jichang.com/go/sujie)**
+* 👉 **[前往速界独立测评](/airport/sujie)** | **[直达速界官网](https://clash-jichang.org/go/sujie)**
 
 ---
 
 ### 快狸：线路与套餐资料
 * **最低资费**：¥10/月（年付） | **线路**：高速专线/中转
 * **推荐理由**：快狸专门为新手用户定制了专属客户端，实现了开箱即用。其拥有 60+ 全球优质节点，具备良好的解锁流媒体与 AI 支持，敏感时期连接率依然优异。
-* 👉 **[前往快狸独立测评](/airport/kuaili)** | **[直达快狸官网](https://clash-jichang.com/go/kuaili)**
+* 👉 **[前往快狸独立测评](/airport/kuaili)** | **[直达快狸官网](https://clash-jichang.org/go/kuaili)**
 
 ---
 
 ### 边缘节点：线路与套餐资料
 * **最低资费**：¥9/月（年付） | **线路**：中转优化加速
 * **推荐理由**：边缘节点（Edge Node）提供了极具竞争力的限时年付方案，网络丢包率低，覆盖地区广泛。同样支持自研客户端，一键登录极其简单，退款机制健全。
-* 👉 **[前往边缘节点独立测评](/airport/bianyuanjiedian)** | **[直达边缘节点官网](https://clash-jichang.com/go/bianyuanjiedian)**
+* 👉 **[前往边缘节点独立测评](/airport/bianyuanjiedian)** | **[直达边缘节点官网](https://clash-jichang.org/go/bianyuanjiedian)**
 
 ---
 
 ### 光速云：线路与套餐资料
 * **最低资费**：¥8.25/月（年付） | **线路**：IEPL 专线
 * **推荐理由**：光速云主攻流媒体的纯净住宅 IP 解锁，十分适合跨境电商、海外直播运营等商用和重度多媒体用户。拥有稳定低延迟的 IEPL 专线，不限制设备连接。
-* 👉 **[前往光速云独立测评](/airport/guangshuyun)** | **[直达光速云官网](https://clash-jichang.com/go/guangshuyun)**
+* 👉 **[前往光速云独立测评](/airport/guangshuyun)** | **[直达光速云官网](https://clash-jichang.org/go/guangshuyun)**
 
 ---
 
@@ -138,63 +138,63 @@ date: 2026-09-26
 
 1. **[灵猫网络](/airport/lingmao)** (最低 ¥7.08/月)
    * **定位**：全 IPLC 企业专线，原生 IP 流媒体及 AI 解锁，极具性价比的年付小包订阅。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/lingmao)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/lingmao)
 
 2. **[星岛梦](/airport/xingdaomeng)** (最低 ¥16/月)
    * **定位**：IEPL 专线大流量，无限制设备并发，晚高峰稳定无降速，适合家庭或宿舍多设备组网。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/xingdaomeng)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/xingdaomeng)
 
 3. **[全球云](/airport/quanqiuyun)** (最低 ¥20/月)
    * **定位**：BGP 智能调度中转，流媒体/AI 商业级解锁，顶级游戏延迟与缓冲表现。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/quanqiuyun)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/quanqiuyun)
 
 4. **[瞬云机场](/airport/shunyun)** (最低 ¥8.25/月)
    * **定位**：Anycast 负载调度标杆，主打极致秒开和高峰期灾备稳定性。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/shunyun)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/shunyun)
 
 5. **[寰宇云](/airport/huanyuyun)** (最低 ¥7.4/月)
    * **定位**：原生 IP 级别流媒体与 AI 工具专用，防止频繁滑块风控或封号。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/huanyuyun)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/huanyuyun)
 
 6. **[Lumina](/airport/lumina)** (最低 ¥10/月)
    * **定位**：直连与中转大带宽混合网络，Hysteria2 协议支持，不限制设备连接数。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/lumina)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/lumina)
 
 7. **[拼好连](/airport/pinhaolian)** (最低 ¥9.9/月)
    * **定位**：高性价比拼团共享，不限客户端连接，BGP/IEPL 混合专线。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/pinhaolian)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/pinhaolian)
 
 8. **[99吧](/airport/99bar)** (最低 ¥7.5/月)
    * **定位**：SS 协议加密通道，支持 99 台设备同时在线，支持 ChatGPT 等 AI 解锁。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/99bar)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/99bar)
 
 9. **[锦云](/airport/jinyun)** (最低 ¥6/月)
    * **定位**：月付 6 元入门专线，季付支持 6 台设备，性价比极高的多终端分享选择。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/jinyun)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/jinyun)
 
 10. **[极速云](/airport/jisuyun)** (最低 ¥8.25/月)
    * **定位**：大流量下载与追剧神器，入门套餐起步即有 800GB/月 超大容量。
-   * **直达官网**：[直达官网](https://clash-jichang.com/go/jisuyun)
+   * **直达官网**：[直达官网](https://clash-jichang.org/go/jisuyun)
 
 11. **[山水云](/airport/shanshuiyun)** (最低 ¥14.99/月)
     * **定位**：三网深度优化，联通移动电信网络均能享受到出色的低延迟体验。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/shanshuiyun)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/shanshuiyun)
 
 12. **[秒秒云](/airport/miaomiaoyun)** (最低 ¥14/月)
     * **定位**：BGP 智能多线中转，完全不设设备限制，多设备多终端用户福音。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/miaomiaoyun)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/miaomiaoyun)
 
 13. **[迅达VPN](/airport/xundavpn)** (最低 ¥15/月)
     * **定位**：流媒体解锁先锋，原生流媒体 IP 解锁率高，极少被提示代理警告。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/xundavpn)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/xundavpn)
 
 14. **[Edge-X机场](/airport/edge-x)** (最低 ¥16.8/月)
     * **定位**：高端企业级 IEPL 极端宽带，全节点零超售，提供 12 小时退款保障。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/edge-x)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/edge-x)
 
 15. **[可达加速器](/airport/keda)** (最低 ¥10/月)
     * **定位**：低成本直连优化。适合偶尔查查文献、上 Google 的轻度使用群体。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/keda)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/keda)
 
 16. **~~[奈云](/airport/naiyun)~~ (⚠️ 已确认跑路)** (最低 ¥10.6/月)
     * **定位**：**【已跑路】**老牌 IEPL 专线，已于2026年6月跑路，官网打不开、节点全灭。请勿购买！
@@ -206,35 +206,35 @@ date: 2026-09-26
 
 18. **[山海机场](/airport/shanhai)** (最低 ¥6/月)
     * **定位**：当前全网门槛最低的高性价比梯子。每月 6 元，提供 45GB 流量，极度适合学生党。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/shanhai)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/shanhai)
 
 19. **[LiZione](/airport/lizione)** (最低 ¥10/月)
     * **定位**：多线 BGP 中转。兼容 Shadowsocks，节点延迟低，流媒体秒开率高。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/lizione)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/lizione)
 
 20. **[哆啦A梦](/airport/duolaameng)** (最低 ¥10/月)
     * **定位**：IEPL 专线大带宽。针对香港和新加坡节点专门扩容，主打游戏延迟控制。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/duolaameng)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/duolaameng)
 
 21. **[大哥云](/airport/dageyun)** (最低 ¥19.9/月)
     * **定位**：4年老牌一键式翻墙。提供自研定制客户端，无需复杂配置，对中老年与小白极友好。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/dageyun)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/dageyun)
 
 22. **[龙猫云](/airport/longmaoyun)** (最低 ¥15/月)
     * **定位**：性价比极高的高速 IEPL 专线。提供多周期优惠，完美解锁 Netflix 和 ChatGPT。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/longmaoyun)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/longmaoyun)
 
 23. **[飞鸟机场](/airport/feiniaojichang)** (最低 ¥15/月)
     * **定位**：高端全 IEPL 物理专线。敏感时期和晚高峰抗干扰性能优异，突发带宽大。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/feiniaojichang)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/feiniaojichang)
 
 24. **[青云梯](/airport/qingyunti)** (最低 ¥8/月)
     * **定位**：大流量低价直连优化，适合以浏览网页和偶尔查看学术文献为主的轻度用户。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/qingyunti)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/qingyunti)
 
 25. **[花云 (FlowerCloud)](/airport/huayunjichang)** (最低 ¥10.6/月)
     * **定位**：行业金牌旗舰级 IEPL 专线。资费起步为年付 128 元起，拥有首屈一指的稳定性。
-    * **直达官网**：[直达官网](https://clash-jichang.com/go/huayunjichang)
+    * **直达官网**：[直达官网](https://clash-jichang.org/go/huayunjichang)
 
 ---
 

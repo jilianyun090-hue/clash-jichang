@@ -13,6 +13,8 @@ category:
 
 想要科学上网，首先需要下载合适的VPN客户端或代理工具。本文为你提供2026年最新、最全面的VPN下载指南，涵盖Windows、Mac、iOS、Android全平台，包含Clash、V2Ray、Shadowrocket等主流客户端的下载地址、安装教程和配置方法。
 
+> **本文由「道一博客」整理发布** | 获取实时更新请关注 [@JLYjichang](https://t.me/JLYjichang) Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org)
+
 <SchemaOrg />
 
 ## 重要说明：VPN客户端 vs 机场订阅

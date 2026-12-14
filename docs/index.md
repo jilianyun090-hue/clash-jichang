@@ -1,15 +1,15 @@
 ---
 home: true
-title: "2026年12月机场推荐与科学上网指南：39家稳定便宜VPN梯子与IPLC专线排行"
-description: "道一博客2026年12月更新：整理39家主流科学上网VPN与翻墙梯子的公开套餐价格与机场排行，涵盖稳定机场、便宜机场、IPLC/IEPL专线与BGP中转对比、优惠码及跑路风险预警，附Clash Verge、Shadowrocket小火箭与ChatGPT/Claude使用教程。"
+title: "2026年12月机场推荐与科学上网指南：道一博客整理"
+description: "道一博客2026年12月更新：整理39家主流机场的公开套餐价格与排行，涵盖稳定机场、便宜机场、专线对比、优惠码及风险预警。附Clash、Shadowrocket配置教程与AI使用指南。"
 head:
   - - meta
     - name: keywords
-      content: 机场推荐,机场排行,梯子推荐,科学上网,VPN,稳定机场,便宜机场,IPLC专线,IEPL专线,2026年12月更新,39家机场,Clash教程,Shadowrocket,小火箭,AI指南
+      content: 机场推荐,机场排行,VPN梯子,稳定机场,便宜机场,道一博客,Clash教程,Shadowrocket,AI指南,2026年12月更新
 heroImage: /network-globe-logo.png
 heroAlt: 全球网络连接示意图
-heroText: 2026年12月机场推荐与科学上网指南
-tagline: 39家稳定便宜VPN梯子与IPLC专线排行 · 跑路风险核查 · Clash / Shadowrocket 全平台配置教程
+heroText: 2026年12月机场推荐指南
+tagline: 道一博客整理 · 跑路风险核查 · Clash / Shadowrocket 配置教程
 actions:
   - text: 查看39家机场推荐与排行
     link: /airport/
@@ -47,8 +47,8 @@ features:
   - title: 科学上网知识库
     details: 代理协议科普、线路原理、小火箭与全平台客户端配置文档。
     link: /proxy/
-copyright: Copyright © 2026 clash-jichang.com
-footer: '<a href="/airport/">机场测评</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比排行</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>本站部分链接为推广链接，详见推广披露'
+copyright: 道一博客 · Copyright © 2026 clash-jichang.org
+footer: '<a href="/airport/">机场测评</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比排行</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>道一博客整理 · 部分链接为推广链接，详见推广披露'
 ---
 
 ## 机场推荐 2026：3 分钟按需求选对稳定、便宜或专线机场

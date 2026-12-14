@@ -18,6 +18,8 @@ tag:
 ---
 
 > **快速入口**：[稳定机场推荐](/airport/best-airport-2026) · [性价比机场](/airport/best-value) · [便宜机场推荐](/airport/cheap-airport) · [机场对比表](/airport/compare) · [机场优惠码](/airport/coupons) · [机场库](/airport/brands) · [机场测评合集](/airport/reviews) · [跑路预警](/airport/paolu) · [机场观察](/airport/observation)
+> 
+> **本文由「道一博客」整理发布** | 获取实时更新请关注 [@JLYjichang](https://t.me/JLYjichang) Telegram 频道 | [查看完整机场推荐指南](https://clash-jichang.org)
 >
 > 本页更新日期：2026年12月（已整理 39 家机场服务商）。该日期不代表所有服务商价格、线路或可用性均已同步复核；具体套餐与验证范围请查看各独立资料页。
 
@@ -115,47 +117,47 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 名称 | 直达官网 | 试用 | 最便宜订阅 | 不限时 | 群 | 详情 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [**极连云**](#极连云) | [直达官网](https://clash-jichang.com/go/jilianyun) | 无 | 8元 60GB/月 | ✅ | [TG](https://t.me/JLYCloud) | [前往](#极连云) |
-| [**光年梯**](#光年梯) | [直达官网](https://clash-jichang.com/go/guangnianti) | 无 | 7.5元 50GB/月（年付） | ✅ | [TG](https://t.me/guangnianti) | [前往](#光年梯) |
+| [**极连云**](#极连云) | [直达官网](https://clash-jichang.org/go/jilianyun) | 无 | 8元 60GB/月 | ✅ | [TG](https://t.me/JLYCloud) | [前往](#极连云) |
+| [**光年梯**](#光年梯) | [直达官网](https://clash-jichang.org/go/guangnianti) | 无 | 7.5元 50GB/月（年付） | ✅ | [TG](https://t.me/guangnianti) | [前往](#光年梯) |
 | [**飞猫云**](#飞猫云) | [直达官网](https://flycat.flycatvipaff.cc/#/?code=1arEKHqh) | 无 | 25元 150GB/月 | ✅ | 暂无 | [前往](#飞猫云) |
-| [**云图机场**](#云图) | [直达官网](https://clash-jichang.com/go/yuntu) | 无 | 20元 150GB/月 | ✅ | 暂无 | [前往](#云图) |
-| [**鲲鹏加速**](#鲲鹏加速) | [直达官网](https://clash-jichang.com/go/kunpeng) | 有 | 12元 99GB/月 | ✅ | 暂无 | [前往](#鲲鹏加速) |
+| [**云图机场**](#云图) | [直达官网](https://clash-jichang.org/go/yuntu) | 无 | 20元 150GB/月 | ✅ | 暂无 | [前往](#云图) |
+| [**鲲鹏加速**](#鲲鹏加速) | [直达官网](https://clash-jichang.org/go/kunpeng) | 有 | 12元 99GB/月 | ✅ | 暂无 | [前往](#鲲鹏加速) |
 | [**极速cloud**](#极速cloud) | [直达官网](https://august.jsjc456789.com) | 无 | 8.9元 100GB/月 | ✅ | 暂无 | [前往](#极速cloud) |
 | [**九云机场**](#九云) | [直达官网](https://daoyi.jiuyyq.com) | 无 | 6元 150GB/月 | ✅ | 暂无 | [前往](#九云) |
-| [**可信云**](#可信云) | [直达官网](https://clash-jichang.com/go/kexinyun) | 无 | 8元 60GB/月（年付） | ✅ | 暂无 | [前往](#可信云) |
-| [**速界**](#速界) | [直达官网](https://clash-jichang.com/go/sujie) | 无 | 7.5元 50GB/月（年付） | ✅ | 暂无 | [前往](#速界) |
-| [**快狸**](#快狸) | [直达官网](https://clash-jichang.com/go/kuaili) | 无 | 10元 30GB/月（年付） | ✅ | 暂无 | [前往](#快狸) |
-| [**边缘节点**](#边缘节点) | [直达官网](https://clash-jichang.com/go/bianyuanjiedian) | 无 | 9元 45GB/月（年付） | ✅ | 暂无 | [前往](#边缘节点) |
-| [**灯塔机场**](#灯塔机场) | [直达官网](https://clash-jichang.com/go/dengta) | 无 | 16.6元 120GB/月（年付） | ✅ | 暂无 | [前往](#灯塔机场) |
-| [**光速云**](#光速云) | [直达官网](https://clash-jichang.com/go/guangshuyun) | 无 | 8.25元 59GB/月 | ✅ | [TG](https://t.me/LightspeedCloud) | [前往](#光速云) |
-| [**影子**](#影子) | [直达官网](https://clash-jichang.com/go/yingzi) | 无 | 18.8元 150GB/月 | ❌ | 暂无 | [前往](#影子) |
-| [**边界云**](#边界云机场) | [直达官网](https://clash-jichang.com/go/bianjiyun) | 无 | 12.33元 50GB/月（年付） | ✅ | [TG](https://t.me/lvpnchat) | [前往](#边界云机场) |
-| [**Nice加速**](#Nice加速) | [直达官网](https://clash-jichang.com/go/nice) | 无 | 10元 40G/月（年付） | ✅ | 暂无 | [前往](#Nice加速) |
-| [**灵猫网络**](#灵猫网络) | [直达官网](https://clash-jichang.com/go/lingmao) | 无 | 85元/年（45G/月） | ✅ | 暂无 | [前往](#灵猫网络) |
-| [**星岛梦**](#星岛梦) | [直达官网](https://clash-jichang.com/go/xingdaomeng) | 无 | 16元 100GB/月 | ✅ | [TG](https://t.me/XDM6666666) | [前往](#星岛梦) |
-| [**全球云**](#全球云) | [直达官网](https://clash-jichang.com/go/quanqiuyun) | 无 | 20元 120GB/月 | ✅ | [TG](https://t.me/quanqiuyun001) | [前往](#全球云) |
-| [**瞬云机场**](#瞬云机场) | [直达官网](https://clash-jichang.com/go/shunyun) | 无 | 8.25元 59GB/月 | ✅ | [TG](https://t.me/VPNfq1) | [前往](#瞬云机场) |
-| [**寰宇云**](#寰宇云机场) | [直达官网](https://clash-jichang.com/go/huanyuyun) | 无 | 89元/年 60GB/月 | ✅ | [TG](https://t.me/+Ssz3hVgH65o2Yjgx) | [前往](#寰宇云机场) |
-| [**Lumina**](#Lumina) | [直达官网](https://clash-jichang.com/go/lumina) | 无 | 10元 200GB/月 | ❌ | 暂无 | [前往](#Lumina) |
-| [**拼好连**](#拼好连) | [直达官网](https://clash-jichang.com/go/pinhaolian) | 无 | 9.9元 100GB/月 | ✅ | 暂无 | [前往](#拼好连) |
-| [**99吧**](#99吧) | [直达官网](https://clash-jichang.com/go/99bar) | 无 | 7.5元 66GB/月（年付） | ✅ | 暂无 | [前往](#99吧) |
-| [**锦云**](#锦云) | [直达官网](https://clash-jichang.com/go/jinyun) | 无 | 6元 50GB/月 | ❌ | [TG](https://t.me/jyun555) | [前往](#锦云) |
-| [**极速云机场**](#极速云机场) | [直达官网](https://clash-jichang.com/go/jisuyun) | 无 | 8.25元 800GB/月（年付） | ✅ | [TG](https://t.me/jisuyunchat8) | [前往](#极速云机场) |
-| [**山水云**](#山水云) | [直达官网](https://clash-jichang.com/go/shanshuiyun) | 无 | 14.99元 100GB/月 | ✅ | [TG](https://t.me/ssy5999) | [前往](#山水云) |
-| [**秒秒云**](#秒秒云) | [直达官网](https://clash-jichang.com/go/miaomiaoyun) | 无 | 14元 128GB/月 | ✅ | [TG](https://t.me/mmy7777) | [前往](#秒秒云) |
-| [**迅达VPN**](#迅达VPN) | [直达官网](https://clash-jichang.com/go/xundavpn) | 无 | 15元 150GB/月 | ❌ | 暂无 | [前往](#迅达VPN) |
-| [**Edge-X机场**](#Edge-X机场) | [直达官网](https://clash-jichang.com/go/edge-x) | 无 | 16.8元 100GB/月 | ✅ | 暂无 | [前往](#Edge-X机场) |
-| [**可达加速器**](#可达加速器) | [直达官网](https://clash-jichang.com/go/keda) | 无 | 10元 100GB/月 | ❌ | 暂无 | [前往](#可达加速器) |
+| [**可信云**](#可信云) | [直达官网](https://clash-jichang.org/go/kexinyun) | 无 | 8元 60GB/月（年付） | ✅ | 暂无 | [前往](#可信云) |
+| [**速界**](#速界) | [直达官网](https://clash-jichang.org/go/sujie) | 无 | 7.5元 50GB/月（年付） | ✅ | 暂无 | [前往](#速界) |
+| [**快狸**](#快狸) | [直达官网](https://clash-jichang.org/go/kuaili) | 无 | 10元 30GB/月（年付） | ✅ | 暂无 | [前往](#快狸) |
+| [**边缘节点**](#边缘节点) | [直达官网](https://clash-jichang.org/go/bianyuanjiedian) | 无 | 9元 45GB/月（年付） | ✅ | 暂无 | [前往](#边缘节点) |
+| [**灯塔机场**](#灯塔机场) | [直达官网](https://clash-jichang.org/go/dengta) | 无 | 16.6元 120GB/月（年付） | ✅ | 暂无 | [前往](#灯塔机场) |
+| [**光速云**](#光速云) | [直达官网](https://clash-jichang.org/go/guangshuyun) | 无 | 8.25元 59GB/月 | ✅ | [TG](https://t.me/LightspeedCloud) | [前往](#光速云) |
+| [**影子**](#影子) | [直达官网](https://clash-jichang.org/go/yingzi) | 无 | 18.8元 150GB/月 | ❌ | 暂无 | [前往](#影子) |
+| [**边界云**](#边界云机场) | [直达官网](https://clash-jichang.org/go/bianjiyun) | 无 | 12.33元 50GB/月（年付） | ✅ | [TG](https://t.me/lvpnchat) | [前往](#边界云机场) |
+| [**Nice加速**](#Nice加速) | [直达官网](https://clash-jichang.org/go/nice) | 无 | 10元 40G/月（年付） | ✅ | 暂无 | [前往](#Nice加速) |
+| [**灵猫网络**](#灵猫网络) | [直达官网](https://clash-jichang.org/go/lingmao) | 无 | 85元/年（45G/月） | ✅ | 暂无 | [前往](#灵猫网络) |
+| [**星岛梦**](#星岛梦) | [直达官网](https://clash-jichang.org/go/xingdaomeng) | 无 | 16元 100GB/月 | ✅ | [TG](https://t.me/XDM6666666) | [前往](#星岛梦) |
+| [**全球云**](#全球云) | [直达官网](https://clash-jichang.org/go/quanqiuyun) | 无 | 20元 120GB/月 | ✅ | [TG](https://t.me/quanqiuyun001) | [前往](#全球云) |
+| [**瞬云机场**](#瞬云机场) | [直达官网](https://clash-jichang.org/go/shunyun) | 无 | 8.25元 59GB/月 | ✅ | [TG](https://t.me/VPNfq1) | [前往](#瞬云机场) |
+| [**寰宇云**](#寰宇云机场) | [直达官网](https://clash-jichang.org/go/huanyuyun) | 无 | 89元/年 60GB/月 | ✅ | [TG](https://t.me/+Ssz3hVgH65o2Yjgx) | [前往](#寰宇云机场) |
+| [**Lumina**](#Lumina) | [直达官网](https://clash-jichang.org/go/lumina) | 无 | 10元 200GB/月 | ❌ | 暂无 | [前往](#Lumina) |
+| [**拼好连**](#拼好连) | [直达官网](https://clash-jichang.org/go/pinhaolian) | 无 | 9.9元 100GB/月 | ✅ | 暂无 | [前往](#拼好连) |
+| [**99吧**](#99吧) | [直达官网](https://clash-jichang.org/go/99bar) | 无 | 7.5元 66GB/月（年付） | ✅ | 暂无 | [前往](#99吧) |
+| [**锦云**](#锦云) | [直达官网](https://clash-jichang.org/go/jinyun) | 无 | 6元 50GB/月 | ❌ | [TG](https://t.me/jyun555) | [前往](#锦云) |
+| [**极速云机场**](#极速云机场) | [直达官网](https://clash-jichang.org/go/jisuyun) | 无 | 8.25元 800GB/月（年付） | ✅ | [TG](https://t.me/jisuyunchat8) | [前往](#极速云机场) |
+| [**山水云**](#山水云) | [直达官网](https://clash-jichang.org/go/shanshuiyun) | 无 | 14.99元 100GB/月 | ✅ | [TG](https://t.me/ssy5999) | [前往](#山水云) |
+| [**秒秒云**](#秒秒云) | [直达官网](https://clash-jichang.org/go/miaomiaoyun) | 无 | 14元 128GB/月 | ✅ | [TG](https://t.me/mmy7777) | [前往](#秒秒云) |
+| [**迅达VPN**](#迅达VPN) | [直达官网](https://clash-jichang.org/go/xundavpn) | 无 | 15元 150GB/月 | ❌ | 暂无 | [前往](#迅达VPN) |
+| [**Edge-X机场**](#Edge-X机场) | [直达官网](https://clash-jichang.org/go/edge-x) | 无 | 16.8元 100GB/月 | ✅ | 暂无 | [前往](#Edge-X机场) |
+| [**可达加速器**](#可达加速器) | [直达官网](https://clash-jichang.org/go/keda) | 无 | 10元 100GB/月 | ❌ | 暂无 | [前往](#可达加速器) |
 | [**奈云**](#奈云) | [直达官网](https://airportgo.org/go.php) | 无 | 10.6元 168GB/月 | ✅ | [TG](https://t.me/v2naiun) | [前往](#奈云) |
 | [**隐云**](#隐云) | [直达官网](https://airportgo.org/go.php) | 无 | 25元 150GB/月 | ❌ | 暂无 | [前往](#隐云) |
-| [**山海机场**](#山海机场) | [直达官网](https://clash-jichang.com/go/shanhai) | 无 | 6元 45GB/月 | ✅ | [TG](https://t.me/shanhai_me) | [前往](#山海机场) |
-| [**LiZione**](#LiZione) | [直达官网](https://clash-jichang.com/go/lizione) | 无 | 10元 100GB/月 | ❌ | [TG](https://t.me/LiZione_Chat) | [前往](#LiZione) |
-| [**哆啦A梦**](#哆啦A梦) | [直达官网](https://clash-jichang.com/go/duolaameng) | 无 | 10元 100GB/月 | ✅ | 暂无 | [前往](#哆啦A梦) |
-| [**大哥云**](#大哥云) | [直达官网](https://clash-jichang.com/go/dageyun) | 有 | 19.9元 100GB/月 | ❌ | [TG](https://t.me/dageyun) | [前往](#大哥云) |
-| [**龙猫云**](#龙猫云) | [直达官网](https://clash-jichang.com/go/longmaoyun) | 无 | 15元 150GB/月 | ❌ | [TG](https://t.me/totoro_clouds) | [前往](#龙猫云) |
-| [**飞鸟机场**](#飞鸟机场) | [直达官网](https://clash-jichang.com/go/feiniaojichang) | 无 | 15元 100GB/月 | ✅ | [TG](https://t.me/feiniaocloud) | [前往](#飞鸟机场) |
-| [**青云梯**](#青云梯) | [直达官网](https://clash-jichang.com/go/qingyunti) | 无 | 8元 60GB/月 | ✅ | 暂无 | [前往](#青云梯) |
-| [**花云 (FlowerCloud)**](#花云机场) | [直达官网](https://clash-jichang.com/go/huayunjichang) | 无 | 128元/年 20GB/月 | ❌ | [TG](https://t.me/FlowerCloud_News) | [前往](#花云机场) |
+| [**山海机场**](#山海机场) | [直达官网](https://clash-jichang.org/go/shanhai) | 无 | 6元 45GB/月 | ✅ | [TG](https://t.me/shanhai_me) | [前往](#山海机场) |
+| [**LiZione**](#LiZione) | [直达官网](https://clash-jichang.org/go/lizione) | 无 | 10元 100GB/月 | ❌ | [TG](https://t.me/LiZione_Chat) | [前往](#LiZione) |
+| [**哆啦A梦**](#哆啦A梦) | [直达官网](https://clash-jichang.org/go/duolaameng) | 无 | 10元 100GB/月 | ✅ | 暂无 | [前往](#哆啦A梦) |
+| [**大哥云**](#大哥云) | [直达官网](https://clash-jichang.org/go/dageyun) | 有 | 19.9元 100GB/月 | ❌ | [TG](https://t.me/dageyun) | [前往](#大哥云) |
+| [**龙猫云**](#龙猫云) | [直达官网](https://clash-jichang.org/go/longmaoyun) | 无 | 15元 150GB/月 | ❌ | [TG](https://t.me/totoro_clouds) | [前往](#龙猫云) |
+| [**飞鸟机场**](#飞鸟机场) | [直达官网](https://clash-jichang.org/go/feiniaojichang) | 无 | 15元 100GB/月 | ✅ | [TG](https://t.me/feiniaocloud) | [前往](#飞鸟机场) |
+| [**青云梯**](#青云梯) | [直达官网](https://clash-jichang.org/go/qingyunti) | 无 | 8元 60GB/月 | ✅ | 暂无 | [前往](#青云梯) |
+| [**花云 (FlowerCloud)**](#花云机场) | [直达官网](https://clash-jichang.org/go/huayunjichang) | 无 | 128元/年 20GB/月 | ❌ | [TG](https://t.me/FlowerCloud_News) | [前往](#花云机场) |
 
 ---
 
@@ -163,7 +165,7 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 ### 1. 极连云 {#极连云}
 
-👉 **[直达官网](https://clash-jichang.com/go/jilianyun)**
+👉 **[直达官网](https://clash-jichang.org/go/jilianyun)**
 
 最便宜的订阅有 **8元 60G/月**。
 
@@ -173,18 +175,18 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 轻量体验(年付) | ¥96/年 | 60GB/月 | 适合轻度用户，晚高峰不限速 | [购买链接](https://clash-jichang.com/go/jilianyun) |
-| 基础套餐 | ¥15.50/月 | 100GB/月 | 全IPLC专线，原生IP | [购买链接](https://clash-jichang.com/go/jilianyun) |
-| 进阶套餐 | ¥30.50/月 | 200GB/月 | 优化带宽调度，AI服务解锁 | [购买链接](https://clash-jichang.com/go/jilianyun) |
-| 旗舰套餐 | ¥65.50/月 | 500GB/月 | 高速专线，低延迟体验 | [购买链接](https://clash-jichang.com/go/jilianyun) |
-| 尊享套餐 | ¥120.50/月 | 1000GB/月 | 顶级旗舰，最高2.5Gbps | [购买链接](https://clash-jichang.com/go/jilianyun) |
-| 不限时套餐 | ¥399.00 | 600GB | 一次性流量，永久有效 | [购买链接](https://clash-jichang.com/go/jilianyun) |
+| 轻量体验(年付) | ¥96/年 | 60GB/月 | 适合轻度用户，晚高峰不限速 | [购买链接](https://clash-jichang.org/go/jilianyun) |
+| 基础套餐 | ¥15.50/月 | 100GB/月 | 全IPLC专线，原生IP | [购买链接](https://clash-jichang.org/go/jilianyun) |
+| 进阶套餐 | ¥30.50/月 | 200GB/月 | 优化带宽调度，AI服务解锁 | [购买链接](https://clash-jichang.org/go/jilianyun) |
+| 旗舰套餐 | ¥65.50/月 | 500GB/月 | 高速专线，低延迟体验 | [购买链接](https://clash-jichang.org/go/jilianyun) |
+| 尊享套餐 | ¥120.50/月 | 1000GB/月 | 顶级旗舰，最高2.5Gbps | [购买链接](https://clash-jichang.org/go/jilianyun) |
+| 不限时套餐 | ¥399.00 | 600GB | 一次性流量，永久有效 | [购买链接](https://clash-jichang.org/go/jilianyun) |
 
 ---
 
 ### 2. 光年梯 {#光年梯}
 
-👉 **[直达官网](https://clash-jichang.com/go/guangnianti)**
+👉 **[直达官网](https://clash-jichang.org/go/guangnianti)**
 
 最便宜的订阅有 **7.5元 50G/月**（年付）。
 
@@ -195,12 +197,12 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 月费 | 流量 | 特性 | 适用人群 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 入门版(年付) | ¥90.00/年（折合¥7.5/月） | 50GB/月 | 全IPLC专线，SS协议，不限速，不限客户端 | 极致省钱用户 | [购买链接](https://clash-jichang.com/go/guangnianti) |
-| 入门版 | ¥18.00/月 | 110GB/月 | 全IPLC专线，SS协议，不限速，不限客户端 | 轻度/入门 | [购买链接](https://clash-jichang.com/go/guangnianti) |
-| 晋级版 | ¥34.00/月 | 220GB/月 | 全节点 x1 · 高峰满速 | 进阶使用 | [购买链接](https://clash-jichang.com/go/guangnianti) |
-| 专业版 | ¥68.00/月 | 450GB/月 | 全节点 x1 · 高峰满速 | 主力使用 | [购买链接](https://clash-jichang.com/go/guangnianti) |
-| 至尊版 | ¥130.00/月 | 900GB/月 | 全节点 x1 · 高峰满速 | 重度用户 | [购买链接](https://clash-jichang.com/go/guangnianti) |
-| 独享私人专线 | ¥680.00/月 | 500GB/月 | 独立带宽，独立公网IP，全程独享 | 企业/极致 | [购买链接](https://clash-jichang.com/go/guangnianti) |
+| 入门版(年付) | ¥90.00/年（折合¥7.5/月） | 50GB/月 | 全IPLC专线，SS协议，不限速，不限客户端 | 极致省钱用户 | [购买链接](https://clash-jichang.org/go/guangnianti) |
+| 入门版 | ¥18.00/月 | 110GB/月 | 全IPLC专线，SS协议，不限速，不限客户端 | 轻度/入门 | [购买链接](https://clash-jichang.org/go/guangnianti) |
+| 晋级版 | ¥34.00/月 | 220GB/月 | 全节点 x1 · 高峰满速 | 进阶使用 | [购买链接](https://clash-jichang.org/go/guangnianti) |
+| 专业版 | ¥68.00/月 | 450GB/月 | 全节点 x1 · 高峰满速 | 主力使用 | [购买链接](https://clash-jichang.org/go/guangnianti) |
+| 至尊版 | ¥130.00/月 | 900GB/月 | 全节点 x1 · 高峰满速 | 重度用户 | [购买链接](https://clash-jichang.org/go/guangnianti) |
+| 独享私人专线 | ¥680.00/月 | 500GB/月 | 独立带宽，独立公网IP，全程独享 | 企业/极致 | [购买链接](https://clash-jichang.org/go/guangnianti) |
 
 ---
 
@@ -239,7 +241,7 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 ### 4. 云图机场 {#云图}
 
-👉 **[直达官网](https://clash-jichang.com/go/yuntu)**
+👉 **[直达官网](https://clash-jichang.org/go/yuntu)**
 
 最便宜的订阅有 **岚图 ¥20.00/月付（150G流量）**。
 
@@ -255,13 +257,13 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 | 50g不限时流量 | 50G | ¥78.00 | 一次性 | 限时套餐，5台设备，1倍率 |
 | 100g不限时流量 | 100G | ¥119.00 | 一次性 | 限时套餐，5台设备，1倍率 |
 
-👉 [立即注册云图机场](https://clash-jichang.com/go/yuntu)
+👉 [立即注册云图机场](https://clash-jichang.org/go/yuntu)
 
 ---
 
 ### 5. 鲲鹏加速 {#鲲鹏加速}
 
-👉 **[直达官网](https://clash-jichang.com/go/kunpeng)**
+👉 **[直达官网](https://clash-jichang.org/go/kunpeng)**
 
 最便宜的常规订阅有 **12元 99G/月**（另有 **1元 1G 扶摇尝鲜** 试用体验包）。
 
@@ -271,11 +273,11 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 基础流量 | 设备限制 | 线路/服务特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **扶摇尝鲜** | ¥1.00/一次性 | 1GB 体验 | 1台设备 | 1.0倍率，低成本测速体验，解锁AI与流媒体 | [购买链接](https://clash-jichang.com/go/kunpeng) |
-| **逍遥畅游** | ¥12.00/月 | 99GB/月 | 5台设备 | 闭眼入首选，全网热销，重置包¥10/次 | [购买链接](https://clash-jichang.com/go/kunpeng) |
-| **吞吐山海** | ¥22.00/月 | 199GB/月 | 8台设备 | 重度追剧/4K尊享，晚高峰专属备用节点保障 | [购买链接](https://clash-jichang.com/go/kunpeng) |
+| **扶摇尝鲜** | ¥1.00/一次性 | 1GB 体验 | 1台设备 | 1.0倍率，低成本测速体验，解锁AI与流媒体 | [购买链接](https://clash-jichang.org/go/kunpeng) |
+| **逍遥畅游** | ¥12.00/月 | 99GB/月 | 5台设备 | 闭眼入首选，全网热销，重置包¥10/次 | [购买链接](https://clash-jichang.org/go/kunpeng) |
+| **吞吐山海** | ¥22.00/月 | 199GB/月 | 8台设备 | 重度追剧/4K尊享，晚高峰专属备用节点保障 | [购买链接](https://clash-jichang.org/go/kunpeng) |
 
-👉 [立即注册鲲鹏加速](https://clash-jichang.com/go/kunpeng)
+👉 [立即注册鲲鹏加速](https://clash-jichang.org/go/kunpeng)
 
 ---
 
@@ -337,7 +339,7 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 ### 8. 可信云 {#可信云}
 
-👉 **[直达官网](https://clash-jichang.com/go/kexinyun)**
+👉 **[直达官网](https://clash-jichang.org/go/kexinyun)**
 
 最便宜的订阅有 **8元 60G/月**（年付折算）。
 
@@ -352,15 +354,15 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 可信云年费小礼包 | ¥96.00/年 | 60GB/月 | 折合¥8/月，IEPL专线不限速不限设备 | [购买链接](https://clash-jichang.com/go/kexinyun) |
-| 可信云月付小包 | ¥15.00/月 | 60GB/月 | 适合月付试用，覆盖60+顶级专线节点 | [购买链接](https://clash-jichang.com/go/kexinyun) |
-| 基础版 (Basic) | ¥25.00/月 | 150GB/月 | 60+顶级专线节点，季付及以上有折扣优惠 | [购买链接](https://clash-jichang.com/go/kexinyun) |
+| 可信云年费小礼包 | ¥96.00/年 | 60GB/月 | 折合¥8/月，IEPL专线不限速不限设备 | [购买链接](https://clash-jichang.org/go/kexinyun) |
+| 可信云月付小包 | ¥15.00/月 | 60GB/月 | 适合月付试用，覆盖60+顶级专线节点 | [购买链接](https://clash-jichang.org/go/kexinyun) |
+| 基础版 (Basic) | ¥25.00/月 | 150GB/月 | 60+顶级专线节点，季付及以上有折扣优惠 | [购买链接](https://clash-jichang.org/go/kexinyun) |
 
 ---
 
 ### 9. 速界 {#速界}
 
-👉 **[直达官网](https://clash-jichang.com/go/sujie)**
+👉 **[直达官网](https://clash-jichang.org/go/sujie)**
 
 最便宜的订阅有 **7.5元 50G/月**（年付折算）。
 
@@ -375,15 +377,15 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 年付体验包 | ¥90.00/年 | 50GB/月 | 折合¥7.5/月，自研客户端一键使用 | [购买链接](https://clash-jichang.com/go/sujie) |
-| 极速版 | ¥25.00/月 | 120GB/月 | 重置9折，提供季付/年付等多周期优惠 | [购买链接](https://clash-jichang.com/go/sujie) |
-| 超速版 | ¥50.00/月 | 250GB/月 | 适合重度大流量及多设备并发用户 | [购买链接](https://clash-jichang.com/go/sujie) |
+| 年付体验包 | ¥90.00/年 | 50GB/月 | 折合¥7.5/月，自研客户端一键使用 | [购买链接](https://clash-jichang.org/go/sujie) |
+| 极速版 | ¥25.00/月 | 120GB/月 | 重置9折，提供季付/年付等多周期优惠 | [购买链接](https://clash-jichang.org/go/sujie) |
+| 超速版 | ¥50.00/月 | 250GB/月 | 适合重度大流量及多设备并发用户 | [购买链接](https://clash-jichang.org/go/sujie) |
 
 ---
 
 ### 10. 快狸 {#快狸}
 
-👉 **[直达官网](https://clash-jichang.com/go/kuaili)**
+👉 **[直达官网](https://clash-jichang.org/go/kuaili)**
 
 最便宜的订阅有 **10元 30GB/月**（年付折算）。
 
@@ -398,15 +400,15 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 森狸年付小套餐 | ¥120.00/年 | 30GB/月 | 折合¥10/月，稳定基础线路，自研客户端 | [购买链接](https://clash-jichang.com/go/kuaili) |
-| 月狸月付小套餐 | ¥15.00/月 | 50GB/月 | 不限制设备数，重置15元，仅支持月付 | [购买链接](https://clash-jichang.com/go/kuaili) |
-| 小狸基础版 | ¥22.00/月 | 100GB/月 | 多端在线无压力，多周期订购可享更高优惠 | [购买链接](https://clash-jichang.com/go/kuaili) |
+| 森狸年付小套餐 | ¥120.00/年 | 30GB/月 | 折合¥10/月，稳定基础线路，自研客户端 | [购买链接](https://clash-jichang.org/go/kuaili) |
+| 月狸月付小套餐 | ¥15.00/月 | 50GB/月 | 不限制设备数，重置15元，仅支持月付 | [购买链接](https://clash-jichang.org/go/kuaili) |
+| 小狸基础版 | ¥22.00/月 | 100GB/月 | 多端在线无压力，多周期订购可享更高优惠 | [购买链接](https://clash-jichang.org/go/kuaili) |
 
 ---
 
 ### 11. 边缘节点 {#边缘节点}
 
-👉 **[直达官网](https://clash-jichang.com/go/bianyuanjiedian)**
+👉 **[直达官网](https://clash-jichang.org/go/bianyuanjiedian)**
 
 最便宜的订阅有 **9元 45GB/月**（年付折算）。
 
@@ -421,15 +423,15 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 限时年付 | ¥108.00/年 | 45GB/月 | 折合¥9/月，自研客户端，两年付可享9折 | [购买链接](https://clash-jichang.com/go/bianyuanjiedian) |
-| 极界·标准套餐 | ¥25.00/月 | 120GB/月 | 月付/季付/半年/年付多周期灵活订阅，重置9折 | [购买链接](https://clash-jichang.com/go/bianyuanjiedian) |
-| 极界·进阶套餐 | ¥50.00/月 | 250GB/月 | 适合重度流量和有大文件下载需求的用户 | [购买链接](https://clash-jichang.com/go/bianyuanjiedian) |
+| 限时年付 | ¥108.00/年 | 45GB/月 | 折合¥9/月，自研客户端，两年付可享9折 | [购买链接](https://clash-jichang.org/go/bianyuanjiedian) |
+| 极界·标准套餐 | ¥25.00/月 | 120GB/月 | 月付/季付/半年/年付多周期灵活订阅，重置9折 | [购买链接](https://clash-jichang.org/go/bianyuanjiedian) |
+| 极界·进阶套餐 | ¥50.00/月 | 250GB/月 | 适合重度流量和有大文件下载需求的用户 | [购买链接](https://clash-jichang.org/go/bianyuanjiedian) |
 
 ---
 
 ### 11. 灯塔机场 {#灯塔机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/dengta)**
+👉 **[直达官网](https://clash-jichang.org/go/dengta)**
 
 最便宜的订阅有 **16.6元 120GB/月**（年付折算）。
 
@@ -444,16 +446,16 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 轻量套餐 | ¥30.00/月（¥200/年） | 120GB/月 | 折合¥16.6/月，3台设备，限速150Mbps，无退款保障 | [购买链接](https://clash-jichang.com/go/dengta) |
-| VIP套餐 | ¥68.00/月（¥498/年） | 300GB/月 | 3台设备，限速200Mbps，24小时退款保障 | [购买链接](https://clash-jichang.com/go/dengta) |
-| SVIP套餐 | ¥138.00/月（¥798/年） | 800GB/月 | 6台设备，限速300Mbps，24小时退款保障，可定制专用节点 | [购买链接](https://clash-jichang.com/go/dengta) |
-| 无限流量套餐 | 1年有效期 (仅剩12份) | 1.0TB (超出限速5Mbps) | 3台设备，限速200Mbps，1年有效期限量版，无退款保障 | [购买链接](https://clash-jichang.com/go/dengta) |
+| 轻量套餐 | ¥30.00/月（¥200/年） | 120GB/月 | 折合¥16.6/月，3台设备，限速150Mbps，无退款保障 | [购买链接](https://clash-jichang.org/go/dengta) |
+| VIP套餐 | ¥68.00/月（¥498/年） | 300GB/月 | 3台设备，限速200Mbps，24小时退款保障 | [购买链接](https://clash-jichang.org/go/dengta) |
+| SVIP套餐 | ¥138.00/月（¥798/年） | 800GB/月 | 6台设备，限速300Mbps，24小时退款保障，可定制专用节点 | [购买链接](https://clash-jichang.org/go/dengta) |
+| 无限流量套餐 | 1年有效期 (仅剩12份) | 1.0TB (超出限速5Mbps) | 3台设备，限速200Mbps，1年有效期限量版，无退款保障 | [购买链接](https://clash-jichang.org/go/dengta) |
 
 ---
 
 ### 11. 光速云 {#光速云}
 
-👉 **[直达官网](https://clash-jichang.com/go/guangshuyun)**
+👉 **[直达官网](https://clash-jichang.org/go/guangshuyun)**
 
 最便宜的订阅有 **8.25元 59G/月**（年付折算）。
 
@@ -463,18 +465,18 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 轻量版(年付) | ¥99/年 | 59GB/月 | 超长续订首选，折合¥8.25/月 | [购买链接](https://clash-jichang.com/go/guangshuyun) |
-| 极速版 | ¥17/月 | 110GB/月 | 入门体验，性价比高 | [购买链接](https://clash-jichang.com/go/guangshuyun) |
-| 流光版 | ¥34/月 | 220GB/月 | 主流推荐，适合日常使用 | [购买链接](https://clash-jichang.com/go/guangshuyun) |
-| 量子版 | ¥68/月 | 450GB/月 | 中重度用户，大流量 | [购买链接](https://clash-jichang.com/go/guangshuyun) |
-| 无界版 | ¥130/月 | 900GB/月 | 自由使用，极致体验 | [购买链接](https://clash-jichang.com/go/guangshuyun) |
-| 不限时流量包 | ¥680 | 1000GB | 一次性购买，永不过期 | [购买链接](https://clash-jichang.com/go/guangshuyun) |
+| 轻量版(年付) | ¥99/年 | 59GB/月 | 超长续订首选，折合¥8.25/月 | [购买链接](https://clash-jichang.org/go/guangshuyun) |
+| 极速版 | ¥17/月 | 110GB/月 | 入门体验，性价比高 | [购买链接](https://clash-jichang.org/go/guangshuyun) |
+| 流光版 | ¥34/月 | 220GB/月 | 主流推荐，适合日常使用 | [购买链接](https://clash-jichang.org/go/guangshuyun) |
+| 量子版 | ¥68/月 | 450GB/月 | 中重度用户，大流量 | [购买链接](https://clash-jichang.org/go/guangshuyun) |
+| 无界版 | ¥130/月 | 900GB/月 | 自由使用，极致体验 | [购买链接](https://clash-jichang.org/go/guangshuyun) |
+| 不限时流量包 | ¥680 | 1000GB | 一次性购买，永不过期 | [购买链接](https://clash-jichang.org/go/guangshuyun) |
 
 ---
 
 ### 12. 影子 {#影子}
 
-👉 **[直达官网](https://clash-jichang.com/go/yingzi)**
+👉 **[直达官网](https://clash-jichang.org/go/yingzi)**
 
 最便宜的订阅有 **18.80元 150GB/月**。
 
@@ -488,15 +490,15 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 基础套餐·月付 | ¥18.80/月 | 150GB/月 | 全高速专线IEPL跨境，流媒体/AI解锁 | [购买链接](https://clash-jichang.com/go/yingzi) |
-| 标准套餐·月付 | ¥38.80/月 | 350GB/月 | 全高速专线IEPL跨境，日常影音办公首选 | [购买链接](https://clash-jichang.com/go/yingzi) |
-| 高级套餐·月付 | ¥84.80/月 | 850GB/月 | 全高速专线IEPL跨境，大流量/多设备推荐 | [购买链接](https://clash-jichang.com/go/yingzi) |
+| 基础套餐·月付 | ¥18.80/月 | 150GB/月 | 全高速专线IEPL跨境，流媒体/AI解锁 | [购买链接](https://clash-jichang.org/go/yingzi) |
+| 标准套餐·月付 | ¥38.80/月 | 350GB/月 | 全高速专线IEPL跨境，日常影音办公首选 | [购买链接](https://clash-jichang.org/go/yingzi) |
+| 高级套餐·月付 | ¥84.80/月 | 850GB/月 | 全高速专线IEPL跨境，大流量/多设备推荐 | [购买链接](https://clash-jichang.org/go/yingzi) |
 
 ---
 
 ### 13. 边界云机场 {#边界云机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/bianjiyun)**
+👉 **[直达官网](https://clash-jichang.org/go/bianjiyun)**
 
 最便宜的订阅有 **12.33元 50GB/月**（年付折算）。
 
@@ -514,20 +516,20 @@ A: Windows、macOS、iOS、Android 及路由器等主流设备均可支持。
 
 | 套餐名称 | 类型 | 价格 | 流量 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| Mini | 月付 | ¥15.00/月 | 50GB/月 | [购买链接](https://clash-jichang.com/go/bianjiyun) |
-| Lite | 年付 | ¥148.00/年（¥12.33/月） | 50GB/月 | [购买链接](https://clash-jichang.com/go/bianjiyun) |
-| Pro Semi-Annual | 半年付 | ¥148.00/半年（¥24.67/月） | 100GB/月 | [购买链接](https://clash-jichang.com/go/bianjiyun) |
-| Pro | 年付 | ¥298.00/年（¥24.83/月） | 100GB/月 | [购买链接](https://clash-jichang.com/go/bianjiyun) |
+| Mini | 月付 | ¥15.00/月 | 50GB/月 | [购买链接](https://clash-jichang.org/go/bianjiyun) |
+| Lite | 年付 | ¥148.00/年（¥12.33/月） | 50GB/月 | [购买链接](https://clash-jichang.org/go/bianjiyun) |
+| Pro Semi-Annual | 半年付 | ¥148.00/半年（¥24.67/月） | 100GB/月 | [购买链接](https://clash-jichang.org/go/bianjiyun) |
+| Pro | 年付 | ¥298.00/年（¥24.83/月） | 100GB/月 | [购买链接](https://clash-jichang.org/go/bianjiyun) |
 
 > 💡 **推荐入手**：Lite 年付套餐 50GB/¥148（折合¥12.33/月），IEPL 优化线路，附带 Netflix/Hulu 解锁，性价比出众。
 
-👉 [立即注册边界云机场](https://clash-jichang.com/go/bianjiyun) | 💬 TG群组：[@lvpnchat](https://t.me/lvpnchat)
+👉 [立即注册边界云机场](https://clash-jichang.org/go/bianjiyun) | 💬 TG群组：[@lvpnchat](https://t.me/lvpnchat)
 
 ---
 
 ### 14. Nice加速 {#Nice加速}
 
-👉 **[直达官网](https://clash-jichang.com/go/nice)**
+👉 **[直达官网](https://clash-jichang.org/go/nice)**
 
 最便宜的订阅有 **10元 40G/月**（年付）。
 
@@ -543,22 +545,22 @@ Nice加速是站长长期自用的一款机场，机场运营超过2年，平时
 
 | 套餐名称 | 价格 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- |
-| 体验套餐 | ¥10/月（年付） | 40G/月流量，含15+专线体验节点 | [购买链接](https://clash-jichang.com/go/nice) |
-| 经典套餐 | ¥20/月 | 含30+专线节点，AI解锁节点，适合轻量使用 | [购买链接](https://clash-jichang.com/go/nice) |
-| 海外套餐 | ¥300/年 | 含45+专线节点，10+家宽节点 | [购买链接](https://clash-jichang.com/go/nice) |
-| 高级套餐 | ¥450/年 | 含45+专线节点，10+家宽节点，最热门的套餐 | [购买链接](https://clash-jichang.com/go/nice) |
-| 专业套餐 | ¥700/年 | 含45+专线节点，10+家宽节点 | [购买链接](https://clash-jichang.com/go/nice) |
-| 永久流量 | ¥300/永久起 | 含45+专线节点，10+家宽节点 | [购买链接](https://clash-jichang.com/go/nice) |
+| 体验套餐 | ¥10/月（年付） | 40G/月流量，含15+专线体验节点 | [购买链接](https://clash-jichang.org/go/nice) |
+| 经典套餐 | ¥20/月 | 含30+专线节点，AI解锁节点，适合轻量使用 | [购买链接](https://clash-jichang.org/go/nice) |
+| 海外套餐 | ¥300/年 | 含45+专线节点，10+家宽节点 | [购买链接](https://clash-jichang.org/go/nice) |
+| 高级套餐 | ¥450/年 | 含45+专线节点，10+家宽节点，最热门的套餐 | [购买链接](https://clash-jichang.org/go/nice) |
+| 专业套餐 | ¥700/年 | 含45+专线节点，10+家宽节点 | [购买链接](https://clash-jichang.org/go/nice) |
+| 永久流量 | ¥300/永久起 | 含45+专线节点，10+家宽节点 | [购买链接](https://clash-jichang.org/go/nice) |
 
 > 💡 **推荐入手**：高级套餐（¥450/年）或海外套餐（¥300/年），均含 45+ 专线节点 and 10+ 家宽节点，体验更佳。
 
-👉 [立即注册Nice加速](https://clash-jichang.com/go/nice)
+👉 [立即注册Nice加速](https://clash-jichang.org/go/nice)
 
 ---
 
 ### 15. 灵猫网络 {#灵猫网络}
 
-👉 **[直达官网](https://clash-jichang.com/go/lingmao)**
+👉 **[直达官网](https://clash-jichang.org/go/lingmao)**
 
 最便宜的订阅有 **85元 45G/月（年付）**。
 
@@ -568,13 +570,13 @@ Nice加速是站长长期自用的一款机场，机场运营超过2年，平时
 
 | 套餐名称 | 价格 | 流量/月 | 核心特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| **灵猫·年付小包 ⭐** | ¥85.00/年 | 45GB | 全IPLC专线，不限速，1Gbps带宽 | [购买链接](https://clash-jichang.com/go/lingmao) |
+| **灵猫·年付小包 ⭐** | ¥85.00/年 | 45GB | 全IPLC专线，不限速，1Gbps带宽 | [购买链接](https://clash-jichang.org/go/lingmao) |
 
 ---
 
 ### 16. 星岛梦 {#星岛梦}
 
-👉 **[直达官网](https://clash-jichang.com/go/xingdaomeng)**
+👉 **[直达官网](https://clash-jichang.org/go/xingdaomeng)**
 
 最便宜的订阅有 **16元 100G/月**。
 
@@ -584,17 +586,17 @@ Nice加速是站长长期自用的一款机场，机场运营超过2年，平时
 
 | 套餐名称 | 价格 | 流量 | 特点 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 星岛梦·极速版 | ¥16.00/月 | 100GB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.com/go/xingdaomeng) |
-| 星岛梦·进阶版 | ¥32.00/月 | 200GB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.com/go/xingdaomeng) |
-| 星岛梦·闪光版 | ¥80.00/月 | 500GB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.com/go/xingdaomeng) |
-| 星岛梦·旗舰版 | ¥160.00/月 | 1.0TB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.com/go/xingdaomeng) |
-| 星岛梦·永久不限时 | ¥680.00/一次性 | 1.0TB | 无限时长，用完为止 | [购买链接](https://clash-jichang.com/go/xingdaomeng) |
+| 星岛梦·极速版 | ¥16.00/月 | 100GB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.org/go/xingdaomeng) |
+| 星岛梦·进阶版 | ¥32.00/月 | 200GB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.org/go/xingdaomeng) |
+| 星岛梦·闪光版 | ¥80.00/月 | 500GB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.org/go/xingdaomeng) |
+| 星岛梦·旗舰版 | ¥160.00/月 | 1.0TB/月 | 全IPLC专线，晚高峰不降速 | [购买链接](https://clash-jichang.org/go/xingdaomeng) |
+| 星岛梦·永久不限时 | ¥680.00/一次性 | 1.0TB | 无限时长，用完为止 | [购买链接](https://clash-jichang.org/go/xingdaomeng) |
 
 ---
 
 ### 17. 全球云 {#全球云}
 
-👉 **[直达官网](https://clash-jichang.com/go/quanqiuyun)**
+👉 **[直达官网](https://clash-jichang.org/go/quanqiuyun)**
 
 最便宜的订阅有 **20元 120G/月**。
 
@@ -605,17 +607,17 @@ Nice加速是站长长期自用的一款机场，机场运营超过2年，平时
 
 | 套餐名称 | 价格 | 流量 | 购买链接 |
 | :--- | :--- | :--- | :--- |
-| BGP 入门方案 | 20元/月 | 120GB | [立即购买](https://clash-jichang.com/go/quanqiuyun) |
-| BGP 进阶方案 | 40元/月 | 300GB | [立即购买](https://clash-jichang.com/go/quanqiuyun) |
-| BGP 高端方案 | 100元/月 | 700GB | [立即购买](https://clash-jichang.com/go/quanqiuyun) |
-| BGP 商业方案 | 180元/月 | 1.5TB | [立即购买](https://clash-jichang.com/go/quanqiuyun) |
-| 独享私人专线 | 600元/月 | 500GB | [立即购买](https://clash-jichang.com/go/quanqiuyun) |
+| BGP 入门方案 | 20元/月 | 120GB | [立即购买](https://clash-jichang.org/go/quanqiuyun) |
+| BGP 进阶方案 | 40元/月 | 300GB | [立即购买](https://clash-jichang.org/go/quanqiuyun) |
+| BGP 高端方案 | 100元/月 | 700GB | [立即购买](https://clash-jichang.org/go/quanqiuyun) |
+| BGP 商业方案 | 180元/月 | 1.5TB | [立即购买](https://clash-jichang.org/go/quanqiuyun) |
+| 独享私人专线 | 600元/月 | 500GB | [立即购买](https://clash-jichang.org/go/quanqiuyun) |
 
 ---
 
 ### 18. 瞬云机场 {#瞬云机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/shunyun)**
+👉 **[直达官网](https://clash-jichang.org/go/shunyun)**
 
 最便宜的订阅有 **8.25元 59G/月**（年付）。
 
@@ -637,13 +639,13 @@ Nice加速是站长长期自用的一款机场，机场运营超过2年，平时
 | 纵横 | 300G/月 | ¥36.00/月 | 适合大多数流媒体爱好者。仅限个人使用，不限速，ANYCAST高速节点 |
 | 凌霄 | 600G/月 | ¥68.00/月 | 大流量及重度办公/下载需求首选。仅限个人使用，不限速，ANYCAST高速节点 |
 
-👉 [立即注册瞬云机场](https://clash-jichang.com/go/shunyun)
+👉 [立即注册瞬云机场](https://clash-jichang.org/go/shunyun)
 
 ---
 
 ### 19. 寰宇云机场 {#寰宇云机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/huanyuyun)**
+👉 **[直达官网](https://clash-jichang.org/go/huanyuyun)**
 
 最便宜的订阅有 **89元/年 60G/月**（折合约¥7.4/月）。
 
@@ -668,13 +670,13 @@ Nice加速是站长长期自用的一款机场，机场运营超过2年，平时
 | 巨量不限时 | 2000G | ¥268.00/一次性 | 按量计费，购买即永久有效 |
 | 海量不限时 | 4000G | ¥398.00/一次性 | 超大流量包，购买即永久有效 |
 
-👉 [立即注册寰宇云机场](https://clash-jichang.com/go/huanyuyun)
+👉 [立即注册寰宇云机场](https://clash-jichang.org/go/huanyuyun)
 
 ---
 
 ### 20. Lumina {#Lumina}
 
-👉 **[直达官网](https://clash-jichang.com/go/lumina)**
+👉 **[直达官网](https://clash-jichang.org/go/lumina)**
 
 最便宜的订阅有 **10.00元 200GB/月**。
 
@@ -689,15 +691,15 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| Nano | ¥10.00/月 | 200GB/月 | xTom优质直连，Hysteria2协议，不限设备 | [购买链接](https://clash-jichang.com/go/lumina) |
-| Basic | ¥15.00/月 | 200GB/月 | GoMAMI HK中转，AnyTLS协议，23条节点 | [购买链接](https://clash-jichang.com/go/lumina) |
-| Premium | ¥30.00/月 | 500GB/月 | 进阶中转套餐，三网优化，34条节点 | [购买链接](https://clash-jichang.com/go/lumina) |
+| Nano | ¥10.00/月 | 200GB/月 | xTom优质直连，Hysteria2协议，不限设备 | [购买链接](https://clash-jichang.org/go/lumina) |
+| Basic | ¥15.00/月 | 200GB/月 | GoMAMI HK中转，AnyTLS协议，23条节点 | [购买链接](https://clash-jichang.org/go/lumina) |
+| Premium | ¥30.00/月 | 500GB/月 | 进阶中转套餐，三网优化，34条节点 | [购买链接](https://clash-jichang.org/go/lumina) |
 
 ---
 
 ### 21. 拼好连（原Runway Cloud） {#拼好连}
 
-👉 **[直达官网](https://clash-jichang.com/go/pinhaolian)**
+👉 **[直达官网](https://clash-jichang.org/go/pinhaolian)**
 
 最便宜的订阅有 **9.90元 100GB/月**。
 
@@ -711,15 +713,15 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 特惠拼 | ¥9.90/月 | 100GB/月 | 限速200Mbps，不限连接数，一年省¥20.80 | [购买链接](https://clash-jichang.com/go/pinhaolian) |
-| 万人好评拼 | ¥19.90/月 | 200GB/月 | 限速400Mbps，BGP高速线路，一年省¥38.80 | [购买链接](https://clash-jichang.com/go/pinhaolian) |
-| 至尊金牌拼 | ¥50.00/月 | 600GB/月 | 不限速，BGP+IEPL专线，一年省¥100.00 | [购买链接](https://clash-jichang.com/go/pinhaolian) |
+| 特惠拼 | ¥9.90/月 | 100GB/月 | 限速200Mbps，不限连接数，一年省¥20.80 | [购买链接](https://clash-jichang.org/go/pinhaolian) |
+| 万人好评拼 | ¥19.90/月 | 200GB/月 | 限速400Mbps，BGP高速线路，一年省¥38.80 | [购买链接](https://clash-jichang.org/go/pinhaolian) |
+| 至尊金牌拼 | ¥50.00/月 | 600GB/月 | 不限速，BGP+IEPL专线，一年省¥100.00 | [购买链接](https://clash-jichang.org/go/pinhaolian) |
 
 ---
 
 ### 22. 99吧 {#99吧}
 
-👉 **[直达官网](https://clash-jichang.com/go/99bar)**
+👉 **[直达官网](https://clash-jichang.org/go/99bar)**
 
 最便宜的订阅有 **7.5元 66GB/月**（年付折算）。
 
@@ -734,15 +736,15 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 🔥九九@全年特惠套餐 | ¥99.99/年 | 66GB/月 | 9折优惠码 `2026-99`，折合 ¥7.5/月，年付特惠 | [购买链接](https://clash-jichang.com/go/99bar) |
-| 💥九九@特惠月套餐 | ¥9.90/月 | 70GB/月 | 特惠包月，70GB流量，99台设备 | [购买链接](https://clash-jichang.com/go/99bar) |
-| 🏆九九@星耀VIP | ¥12.99/月 | 99GB/月 | VIP多周期计费，极速999Mbps | [购买链接](https://clash-jichang.com/go/99bar) |
+| 🔥九九@全年特惠套餐 | ¥99.99/年 | 66GB/月 | 9折优惠码 `2026-99`，折合 ¥7.5/月，年付特惠 | [购买链接](https://clash-jichang.org/go/99bar) |
+| 💥九九@特惠月套餐 | ¥9.90/月 | 70GB/月 | 特惠包月，70GB流量，99台设备 | [购买链接](https://clash-jichang.org/go/99bar) |
+| 🏆九九@星耀VIP | ¥12.99/月 | 99GB/月 | VIP多周期计费，极速999Mbps | [购买链接](https://clash-jichang.org/go/99bar) |
 
 ---
 
 ### 23. 锦云机场 {#锦云}
 
-👉 **[直达官网](https://clash-jichang.com/go/jinyun)**
+👉 **[直达官网](https://clash-jichang.org/go/jinyun)**
 
 最便宜的订阅有 **6元 50GB/月**。
 
@@ -761,13 +763,13 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 | 季付 64g特惠 | ¥18.00/季 | 64GB/月 | 6台 | 折合¥6.00/月，性价比高 |
 | 年付 128g特惠 | ¥99.00/年 | 128GB/月 | 10台 | 折合¥8.25/月，大流量 |
 
-👉 [立即注册锦云机场](https://clash-jichang.com/go/jinyun) | 💬 TG群组：[@jyun555](https://t.me/jyun555)
+👉 [立即注册锦云机场](https://clash-jichang.org/go/jinyun) | 💬 TG群组：[@jyun555](https://t.me/jyun555)
 
 ---
 
 ### 24. 极速云机场 {#极速云机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/jisuyun)**
+👉 **[直达官网](https://clash-jichang.org/go/jisuyun)**
 
 最便宜的订阅有 **8.25元 800G/月**（年付折算）。
 
@@ -796,13 +798,13 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 
 > 💡 **8折优惠码**：`jisu666`，TG群：[@jisuyunchat8](https://t.me/jisuyunchat8)
 
-👉 [立即注册极速云机场](https://clash-jichang.com/go/jisuyun)
+👉 [立即注册极速云机场](https://clash-jichang.org/go/jisuyun)
 
 ---
 
 ### 25. 山水云 {#山水云}
 
-👉 **[直达官网](https://clash-jichang.com/go/shanshuiyun)**
+👉 **[直达官网](https://clash-jichang.org/go/shanshuiyun)**
 
 最便宜的订阅有 **14.99元 100GB/月**（月付琴套餐）。
 
@@ -833,13 +835,13 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 
 > 💡 **TG群组**：[@ssy5999](https://t.me/ssy5999)
 
-👉 [立即注册山水云](https://clash-jichang.com/go/shanshuiyun)
+👉 [立即注册山水云](https://clash-jichang.org/go/shanshuiyun)
 
 ---
 
 ### 26. 秒秒云 {#秒秒云}
 
-👉 **[直达官网](https://clash-jichang.com/go/miaomiaoyun)**
+👉 **[直达官网](https://clash-jichang.org/go/miaomiaoyun)**
 
 最便宜的订阅有 **14元 128GB/月**（月付探花套餐）。
 
@@ -869,13 +871,13 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 
 > 💡 **TG群组**：[@mmy7777](https://t.me/mmy7777)
 
-👉 [立即注册秒秒云](https://clash-jichang.com/go/miaomiaoyun)
+👉 [立即注册秒秒云](https://clash-jichang.org/go/miaomiaoyun)
 
 ---
 
 ### 27. 迅达VPN {#迅达VPN}
 
-👉 **[直达官网](https://clash-jichang.com/go/xundavpn)**
+👉 **[直达官网](https://clash-jichang.org/go/xundavpn)**
 
 最便宜的订阅有 **15元 150GB/月**。
 
@@ -899,13 +901,13 @@ Lumina（Lumina Airport）是一家提供直连大带宽与高速中转的多协
 | 迷你包【流量包】 | 300GB（一次性） | ¥66 | 5台 |
 | 全家桶【流量包】 | 1200GB（一次性） | ¥299 | 20台 |
 
-👉 [立即注册迅达VPN](https://clash-jichang.com/go/xundavpn)
+👉 [立即注册迅达VPN](https://clash-jichang.org/go/xundavpn)
 
 ---
 
 ### 28. Edge-X机场 {#Edge-X机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/edge-x)**
+👉 **[直达官网](https://clash-jichang.org/go/edge-x)**
 
 最便宜的订阅有 **16.8元 100GB/月**。
 
@@ -925,9 +927,9 @@ Edge-X 是一家专注于高品质 IEPL 内网专线的机场服务商，采用�
 
 | 套餐名称 | 类型 | 价格 | 流量 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| 标准版 - 循环 - 100GB | 周期订阅（推荐） | ¥16.80/月 | 100GB/月 | [购买链接](https://clash-jichang.com/go/edge-x) |
-| 标准版 - 循环 - 200GB | 周期订阅 | ¥22.80/月 | 200GB/月 | [购买链接](https://clash-jichang.com/go/edge-x) |
-| 团队版 - 循环 - 600GB | 周期订阅 | ¥56.80/月 | 600GB/月 | [购买链接](https://clash-jichang.com/go/edge-x) |
+| 标准版 - 循环 - 100GB | 周期订阅（推荐） | ¥16.80/月 | 100GB/月 | [购买链接](https://clash-jichang.org/go/edge-x) |
+| 标准版 - 循环 - 200GB | 周期订阅 | ¥22.80/月 | 200GB/月 | [购买链接](https://clash-jichang.org/go/edge-x) |
+| 团队版 - 循环 - 600GB | 周期订阅 | ¥56.80/月 | 600GB/月 | [购买链接](https://clash-jichang.org/go/edge-x) |
 
 > 💡 **推荐入手**：标准版 100GB/¥16.80，性价比高，IEPL 专线稳定，适合日常个人使用。
 
@@ -935,7 +937,7 @@ Edge-X 是一家专注于高品质 IEPL 内网专线的机场服务商，采用�
 
 ### 29. 可达加速器 {#可达加速器}
 
-👉 **[直达官网](https://clash-jichang.com/go/keda)**
+👉 **[直达官网](https://clash-jichang.org/go/keda)**
 
 最便宜的订阅有 **10元 100GB/月**（Basic 月付）。
 
@@ -956,7 +958,7 @@ Edge-X 是一家专注于高品质 IEPL 内网专线的机场服务商，采用�
 | Standard | ¥18/月 | 200GB/月 | 日常中度使用推荐 |
 | Premium | ¥25/月 | 300GB/月 | 重度用户首选，大流量高速体验 |
 
-👉 [立即注册可达加速器](https://clash-jichang.com/go/keda)
+👉 [立即注册可达加速器](https://clash-jichang.org/go/keda)
 
 ---
 
@@ -986,7 +988,7 @@ Edge-X 是一家专注于高品质 IEPL 内网专线的机场服务商，采用�
 
 ### 32. 山海机场 {#山海机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/shanhai)**
+👉 **[直达官网](https://clash-jichang.org/go/shanhai)**
 
 最便宜的订阅有 **3元 128G/月**（三网直连版）。
 
@@ -997,14 +999,14 @@ Edge-X 是一家专注于高品质 IEPL 内网专线的机场服务商，采用�
 
 | 套餐名称 | 流量/月 | 价格 | 购买链接 |
 | :--- | :--- | :--- | :--- |
-| 三网直连 | 128G/月 | ¥3 | [购买链接](https://clash-jichang.com/go/shanhai) |
-| 限时迷你 | 128G/月 | ¥6 | [购买链接](https://clash-jichang.com/go/shanhai) |
-| 限时入门 | 256G/月 | ¥10 | [购买链接](https://clash-jichang.com/go/shanhai) |
-| 限时基础 | 512G/月 | ¥18 | [购买链接](https://clash-jichang.com/go/shanhai) |
-| 限时进阶 | 1024G/月 | ¥34 | [购买链接](https://clash-jichang.com/go/shanhai) |
-| 限时高级 | 2048G/月 | ¥66 | [购买链接](https://clash-jichang.com/go/shanhai) |
-| 限时豪华 | 4096G/月 | ¥130 | [购买链接](https://clash-jichang.com/go/shanhai) |
-| 限时至尊 | 8192G/月 | ¥258 | [购买链接](https://clash-jichang.com/go/shanhai) |
+| 三网直连 | 128G/月 | ¥3 | [购买链接](https://clash-jichang.org/go/shanhai) |
+| 限时迷你 | 128G/月 | ¥6 | [购买链接](https://clash-jichang.org/go/shanhai) |
+| 限时入门 | 256G/月 | ¥10 | [购买链接](https://clash-jichang.org/go/shanhai) |
+| 限时基础 | 512G/月 | ¥18 | [购买链接](https://clash-jichang.org/go/shanhai) |
+| 限时进阶 | 1024G/月 | ¥34 | [购买链接](https://clash-jichang.org/go/shanhai) |
+| 限时高级 | 2048G/月 | ¥66 | [购买链接](https://clash-jichang.org/go/shanhai) |
+| 限时豪华 | 4096G/月 | ¥130 | [购买链接](https://clash-jichang.org/go/shanhai) |
+| 限时至尊 | 8192G/月 | ¥258 | [购买链接](https://clash-jichang.org/go/shanhai) |
 
 > 💡 **推荐入手**：限时基础套餐 512G/¥18 或限时进阶 1024G/¥34，流量充足，性价比极高。
 
@@ -1012,7 +1014,7 @@ Edge-X 是一家专注于高品质 IEPL 内网专线的机场服务商，采用�
 
 ### 33. LiZione {#LiZione}
 
-👉 **[直达官网](https://clash-jichang.com/go/lizione)**
+👉 **[直达官网](https://clash-jichang.org/go/lizione)**
 
 最便宜的订阅有 **10元 100G/月**。
 
@@ -1023,16 +1025,16 @@ LiZione 致力于提供极高性价比的中转与专线服务。全节点支持
 
 | 套餐名称 | 流量/月 | 价格 | 购买链接 |
 | :--- | :--- | :--- | :--- |
-| ●青铜 | 100G/月 | ¥10.00 | [购买链接](https://clash-jichang.com/go/lizione) |
-| ●白银 | 200G/月 | ¥20.00 | [购买链接](https://clash-jichang.com/go/lizione) |
-| ●黄金 | 300G/月 | ¥30.00 | [购买链接](https://clash-jichang.com/go/lizione) |
-| ●钻石 | 500G/月 | ¥50.00 | [购买链接](https://clash-jichang.com/go/lizione) |
+| ●青铜 | 100G/月 | ¥10.00 | [购买链接](https://clash-jichang.org/go/lizione) |
+| ●白银 | 200G/月 | ¥20.00 | [购买链接](https://clash-jichang.org/go/lizione) |
+| ●黄金 | 300G/月 | ¥30.00 | [购买链接](https://clash-jichang.org/go/lizione) |
+| ●钻石 | 500G/月 | ¥50.00 | [购买链接](https://clash-jichang.org/go/lizione) |
 
 ---
 
 ### 34. 哆啦A梦 {#哆啦A梦}
 
-👉 **[直达官网](https://clash-jichang.com/go/duolaameng)**
+👉 **[直达官网](https://clash-jichang.org/go/duolaameng)**
 
 最便宜的订阅有 **10元 100G/月**。
 
@@ -1048,13 +1050,13 @@ LiZione 致力于提供极高性价比的中转与专线服务。全节点支持
 | 旗舰套餐 | 800G/月 | ¥50.00/月 | 大流量首选，极速体验 |
 | 不限时包 | 500G | ¥99.00/一次性 | 流量永久有效，不限时间 |
 
-👉 [立即注册哆啦A梦机场](https://clash-jichang.com/go/duolaameng)
+👉 [立即注册哆啦A梦机场](https://clash-jichang.org/go/duolaameng)
 
 ---
 
 ### 35. 大哥云 {#大哥云}
 
-👉 **[直达官网](https://clash-jichang.com/go/dageyun)**
+👉 **[直达官网](https://clash-jichang.org/go/dageyun)**
 
 最便宜的订阅有 **19.9元 100G/月**，且提供免费试用。
 
@@ -1065,19 +1067,19 @@ LiZione 致力于提供极高性价比的中转与专线服务。全节点支持
 
 | 套餐名称 | 价格 | 流量 | 时长 | 购买 |
 | :--- | :--- | :--- | :--- | :--- |
-| 单月套餐 A | ¥19.90 | 100G/月 | 按自然月 | [立即购买](https://clash-jichang.com/go/dageyun) |
-| 单月套餐 B | ¥29.90 | 150G/月 | 按自然月 | [立即购买](https://clash-jichang.com/go/dageyun) |
-| 季付套餐 A | ¥69.00 | 200G/月 | 90 天 | [立即购买](https://clash-jichang.com/go/dageyun) |
-| VIP1 年付 | ¥88.00 | 15G/月 | 365 天 | [立即购买](https://clash-jichang.com/go/dageyun) |
-| 年付套餐 A | ¥199.00 | 300G/月 | 365 天 | [立即购买](https://clash-jichang.com/go/dageyun) |
-| 年付套餐 B | ¥299.00 | 500G/月 | 365 天 | [立即购买](https://clash-jichang.com/go/dageyun) |
-| 年付(1000GB) | ¥699.00 | 1000G/月 | 365 天 | [立即购买](https://clash-jichang.com/go/dageyun) |
+| 单月套餐 A | ¥19.90 | 100G/月 | 按自然月 | [立即购买](https://clash-jichang.org/go/dageyun) |
+| 单月套餐 B | ¥29.90 | 150G/月 | 按自然月 | [立即购买](https://clash-jichang.org/go/dageyun) |
+| 季付套餐 A | ¥69.00 | 200G/月 | 90 天 | [立即购买](https://clash-jichang.org/go/dageyun) |
+| VIP1 年付 | ¥88.00 | 15G/月 | 365 天 | [立即购买](https://clash-jichang.org/go/dageyun) |
+| 年付套餐 A | ¥199.00 | 300G/月 | 365 天 | [立即购买](https://clash-jichang.org/go/dageyun) |
+| 年付套餐 B | ¥299.00 | 500G/月 | 365 天 | [立即购买](https://clash-jichang.org/go/dageyun) |
+| 年付(1000GB) | ¥699.00 | 1000G/月 | 365 天 | [立即购买](https://clash-jichang.org/go/dageyun) |
 
 ---
 
 ### 36. 龙猫云 {#龙猫云}
 
-👉 **[直达官网](https://clash-jichang.com/go/longmaoyun)**
+👉 **[直达官网](https://clash-jichang.org/go/longmaoyun)**
 
 最便宜的订阅有 **15元 150G/月**。
 
@@ -1088,14 +1090,14 @@ LiZione 致力于提供极高性价比的中转与专线服务。全节点支持
 
 | 套餐名称 | 价格 | 流量 | 购买链接 |
 | :--- | :--- | :--- | :--- |
-| 萌宠套餐 | ¥15/月 | 150GB | [购买链接](https://clash-jichang.com/go/longmaoyun) |
-| 巨猫套餐 | ¥35/月 | 400GB | [购买链接](https://clash-jichang.com/go/longmaoyun) |
+| 萌宠套餐 | ¥15/月 | 150GB | [购买链接](https://clash-jichang.org/go/longmaoyun) |
+| 巨猫套餐 | ¥35/月 | 400GB | [购买链接](https://clash-jichang.org/go/longmaoyun) |
 
 ---
 
 ### 37. 飞鸟机场 {#飞鸟机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/feiniaojichang)**
+👉 **[直达官网](https://clash-jichang.org/go/feiniaojichang)**
 
 最便宜的订阅有 **15元 100G/月**。
 
@@ -1106,16 +1108,16 @@ LiZione 致力于提供极高性价比的中转与专线服务。全节点支持
 
 | 套餐类型 | 流量/月 | 月付 | 季付 | 半年付 | 年付 | 购买 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 青铜套餐 | 100G | ¥15 | ¥41 | ¥77 | ¥144 | [立即购买](https://clash-jichang.com/go/feiniaojichang) |
-| 白银套餐 | 200G | ¥30 | ¥81 | ¥153 | ¥288 | [立即购买](https://clash-jichang.com/go/feiniaojichang) |
-| 黄金套餐 | 500G | ¥75 | ¥203 | ¥383 | ¥720 | [立即购买](https://clash-jichang.com/go/feiniaojichang) |
-| 钻石套餐 | 1000G | ¥150 | ¥405 | ¥765 | ¥1440 | [立即购买](https://clash-jichang.com/go/feiniaojichang) |
+| 青铜套餐 | 100G | ¥15 | ¥41 | ¥77 | ¥144 | [立即购买](https://clash-jichang.org/go/feiniaojichang) |
+| 白银套餐 | 200G | ¥30 | ¥81 | ¥153 | ¥288 | [立即购买](https://clash-jichang.org/go/feiniaojichang) |
+| 黄金套餐 | 500G | ¥75 | ¥203 | ¥383 | ¥720 | [立即购买](https://clash-jichang.org/go/feiniaojichang) |
+| 钻石套餐 | 1000G | ¥150 | ¥405 | ¥765 | ¥1440 | [立即购买](https://clash-jichang.org/go/feiniaojichang) |
 
 ---
 
 ### 38. 青云梯 {#青云梯}
 
-👉 **[直达官网](https://clash-jichang.com/go/qingyunti)**
+👉 **[直达官网](https://clash-jichang.org/go/qingyunti)**
 
 最便宜的订阅有 **8元 60G/月**（年付折算）。
 
@@ -1133,13 +1135,13 @@ LiZione 致力于提供极高性价比的中转与专线服务。全节点支持
 
 ✨ 长期订阅优惠：季付9折 | 半年付85折 | 年付8折 | 两年付70折 | 三年付仅需60折！
 
-👉 [立即注册青云梯](https://clash-jichang.com/go/qingyunti)
+👉 [立即注册青云梯](https://clash-jichang.org/go/qingyunti)
 
 ---
 
 ### 39. 花云机场 (FlowerCloud) {#花云机场}
 
-👉 **[直达官网](https://clash-jichang.com/go/huayunjichang)**
+👉 **[直达官网](https://clash-jichang.org/go/huayunjichang)**
 
 最便宜的订阅为 **128元/年 20G/月**。
 
@@ -1155,7 +1157,7 @@ FlowerCloud 成立于 2020 年，是业内公认的老牌高质量机场之一�
 | Plus | 400G/月 | 58元/月 | 月付 | 中重度流媒体 |
 | Max | 1000G/月 | 113元/月 | 月付 | 重度/多设备 |
 
-👉 [立即注册花云机场](https://clash-jichang.com/go/huayunjichang)
+👉 [立即注册花云机场](https://clash-jichang.org/go/huayunjichang)
 
 
 

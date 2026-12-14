@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { hopeTheme } from "vuepress-theme-hope";
 
 export default hopeTheme({
-    hostname: "https://clash-jichang.com",
+    hostname: "https://clash-jichang.org",
 
     // 顶部品牌名称；保留站点 title 作为 SEO 页面标题后缀。
     navbarTitle: "道一博客",
@@ -43,7 +43,7 @@ export default hopeTheme({
 
     footer: '<a href="/airport/">机场推荐</a> · <a href="/airport/compare">机场对比</a> · <a href="/airport/best-value">性价比机场</a> · <a href="/airport/coupons">优惠码</a> · <a href="/airport/brands">机场库</a> · <a href="/airport/paolu">跑路预警</a> · <a href="/ai/">AI指南</a> · <a href="/proxy/">知识库</a> · <a href="/faq/">常见问题</a><br/><a href="/about">关于与评测方法</a> · <a href="/disclosure">推广披露</a> · <a href="/privacy">隐私政策</a> · <a href="/terms">使用条款</a> · <a href="/links">友链</a><br/>本站部分链接为推广链接，详见推广披露',
     displayFooter: true,
-    copyright: "© 2026 clash-jichang.com",
+    copyright: "© 2026 clash-jichang.org",
 
     // 顶部导航：机场、梯子/VPN、AI、知识库、账号五条主路径（仅调整显示名与分组，不改链接）。
     navbar: [
@@ -276,7 +276,7 @@ export default hopeTheme({
         sitemap: {
             changefreq: "weekly",
             lastmod: true,
-            hostname: "https://clash-jichang.com",
+            hostname: "https://clash-jichang.org",
         },
         seo: {
             customHead: (head, page, app) => {
@@ -309,12 +309,12 @@ export default hopeTheme({
                 upsertMeta({ name: 'twitter:description' }, pageDescription);
                 upsertMeta({ name: 'twitter:card' }, 'summary_large_image');
                 if (!head.some(item => item[0] === 'meta' && item[1].property === 'og:image')) {
-                    head.push(['meta', { property: 'og:image', content: 'https://clash-jichang.com/globe.png' }]);
+                    head.push(['meta', { property: 'og:image', content: 'https://clash-jichang.org/globe.png' }]);
                     head.push(['meta', { property: 'og:image:width', content: '320' }]);
                     head.push(['meta', { property: 'og:image:height', content: '320' }]);
                 }
                 if (!head.some(item => item[0] === 'meta' && item[1].name === 'twitter:image')) {
-                    head.push(['meta', { name: 'twitter:image', content: 'https://clash-jichang.com/globe.png' }]);
+                    head.push(['meta', { name: 'twitter:image', content: 'https://clash-jichang.org/globe.png' }]);
                 }
 
                 // 自动注入 Canonical 规范链接（重复门页统一指向主落地页，消除关键词自相残杀）与 BreadcrumbList 面包屑 JSON-LD
@@ -326,7 +326,7 @@ export default hopeTheme({
                     '/proxy/vpn-guide': '/proxy/vpn-tuijian-2026',
                 };
                 const canonicalTarget = CANONICAL_OVERRIDES[normalizedPath] || page.path.replace(/\.html$/, '');
-                const pageUrl = `https://clash-jichang.com${canonicalTarget}`;
+                const pageUrl = `https://clash-jichang.org${canonicalTarget}`;
                 const canonical = head.find(item => item[0] === 'link' && item[1].rel === 'canonical');
                 if (canonical) canonical[1].href = pageUrl;
                 else head.push(['link', { rel: 'canonical', href: pageUrl }]);
@@ -342,9 +342,9 @@ export default hopeTheme({
                     tools: '工具',
                 };
                 const segments = page.path.replace(/\.html$/, '').split('/').filter(Boolean);
-                const crumbs = [{ name: '首页', url: 'https://clash-jichang.com/' }];
+                const crumbs = [{ name: '首页', url: 'https://clash-jichang.org/' }];
                 if (segments.length > 1 && SECTION_NAMES[segments[0]]) {
-                    crumbs.push({ name: SECTION_NAMES[segments[0]], url: `https://clash-jichang.com/${segments[0]}/` });
+                    crumbs.push({ name: SECTION_NAMES[segments[0]], url: `https://clash-jichang.org/${segments[0]}/` });
                 }
                 if (segments.length > 0) {
                     crumbs.push({ name: page.title || '正文', url: pageUrl });
@@ -374,7 +374,7 @@ export default hopeTheme({
                             '@context': 'https://schema.org',
                             '@type': 'ItemList',
                             name: pageTitle,
-                            itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.name + '机场', url: 'https://clash-jichang.com' + a.path })),
+                            itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.name + '机场', url: 'https://clash-jichang.org' + a.path })),
                         }),
                     ]);
                 }
@@ -413,13 +413,13 @@ export default hopeTheme({
                                     name: pageTitle,
                                     description: pageDescription,
                                     url: pageUrl,
-                                    isPartOf: { '@id': 'https://clash-jichang.com/#website' },
+                                    isPartOf: { '@id': 'https://clash-jichang.org/#website' },
                                     mainEntity: {
                                         '@type': 'ItemList',
                                         itemListElement: [
-                                            { '@type': 'ListItem', position: 1, name: '稳定机场推荐', url: 'https://clash-jichang.com/airport/best-airport-2026' },
-                                            { '@type': 'ListItem', position: 2, name: '便宜机场推荐', url: 'https://clash-jichang.com/airport/cheap-airport' },
-                                            { '@type': 'ListItem', position: 3, name: 'IPLC/IEPL专线机场', url: 'https://clash-jichang.com/airport/iepl-iplc' },
+                                            { '@type': 'ListItem', position: 1, name: '稳定机场推荐', url: 'https://clash-jichang.org/airport/best-airport-2026' },
+                                            { '@type': 'ListItem', position: 2, name: '便宜机场推荐', url: 'https://clash-jichang.org/airport/cheap-airport' },
+                                            { '@type': 'ListItem', position: 3, name: 'IPLC/IEPL专线机场', url: 'https://clash-jichang.org/airport/iepl-iplc' },
                                         ],
                                     },
                                 },
@@ -475,8 +475,8 @@ export default hopeTheme({
                                 '@type': 'Thing',
                                 name: 'AI工具、ChatGPT、Claude、Gemini与AI中转站',
                             },
-                            author: { '@id': 'https://clash-jichang.com/#organization' },
-                            publisher: { '@id': 'https://clash-jichang.com/#organization' },
+                            author: { '@id': 'https://clash-jichang.org/#organization' },
+                            publisher: { '@id': 'https://clash-jichang.org/#organization' },
                         }),
                     ]);
                 }

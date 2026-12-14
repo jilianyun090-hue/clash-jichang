@@ -86,7 +86,7 @@ Edge-X 宣称采用 IEPL/IPLC 企业级专线：
 
 ## 注册教程
 
-1. 点击 👉 [Edge-X 官方注册通道](https://clash-jichang.com/go/edge-x)
+1. 点击 👉 [Edge-X 官方注册通道](https://clash-jichang.org/go/edge-x)
 2. 邮箱注册，选择套餐，支付宝付款
 3. 获取订阅链接，导入 Clash Verge Rev / Shadowrocket 即可使用
 
@@ -94,7 +94,7 @@ Edge-X 宣称采用 IEPL/IPLC 企业级专线：
 
 ---
 
-👉 [立即注册 Edge-X 机场](https://clash-jichang.com/go/edge-x)
+👉 [立即注册 Edge-X 机场](https://clash-jichang.org/go/edge-x)
 
 ---
 

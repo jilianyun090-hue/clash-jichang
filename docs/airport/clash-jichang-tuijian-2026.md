@@ -51,7 +51,7 @@ Clash 是目前最流行的代理客户端之一，具有以下优势：
 - 晚高峰稳定，支持 UDP 转发
 - 完美解锁 Netflix、Disney+、ChatGPT
 
-👉 [极连云详细评测](/airport/jilianyun) | [直达官网注册](https://clash-jichang.com/go/jilianyun)
+👉 [极连云详细评测](/airport/jilianyun) | [直达官网注册](https://clash-jichang.org/go/jilianyun)
 
 ---
 
@@ -72,7 +72,7 @@ Clash 是目前最流行的代理客户端之一，具有以下优势：
 - 支持规则分流和策略组
 - 最高 1Gbps 带宽，晚高峰不降速
 
-👉 [边界云详细评测](/airport/bianjiyun) | [直达官网注册](https://clash-jichang.com/go/bianjiyun)
+👉 [边界云详细评测](/airport/bianjiyun) | [直达官网注册](https://clash-jichang.org/go/bianjiyun)
 
 ---
 
@@ -92,7 +92,7 @@ Clash 是目前最流行的代理客户端之一，具有以下优势：
 - AI专用节点，ChatGPT/Claude无滑块验证
 - Clash规则自动分流，优化使用体验
 
-👉 [Nice加速详细评测](/airport/nice) | [直达官网注册](https://clash-jichang.com/go/nice)
+👉 [Nice加速详细评测](/airport/nice) | [直达官网注册](https://clash-jichang.org/go/nice)
 
 ---
 
@@ -122,7 +122,7 @@ Clash 是目前最流行的代理客户端之一，具有以下优势：
 | **流量倍率** | 全节点 1.0 倍率，无暗扣 |
 | **优惠码** | `yt88`（8折） |
 
-👉 [云图机场详细评测](/airport/yuntu) | [直达官网注册](https://clash-jichang.com/go/yuntu)
+👉 [云图机场详细评测](/airport/yuntu) | [直达官网注册](https://clash-jichang.org/go/yuntu)
 
 ---
 
@@ -135,7 +135,7 @@ Clash 是目前最流行的代理客户端之一，具有以下优势：
 - **线路类型**：BGP 中转优化
 - **适合人群**：学生党、轻度翻墙用户
 
-👉 [山海机场详细评测](/airport/shanhai) | [直达官网注册](https://clash-jichang.com/go/shanhai)
+👉 [山海机场详细评测](/airport/shanhai) | [直达官网注册](https://clash-jichang.org/go/shanhai)
 
 ### 锦云机场 - 高性价比专线Clash机场
 
@@ -143,7 +143,7 @@ Clash 是目前最流行的代理客户端之一，具有以下优势：
 - **设备支持**：季付支持6台设备
 - **线路类型**：专线中转
 
-👉 [锦云机场详细评测](/airport/jinyun) | [直达官网注册](https://clash-jichang.com/go/jinyun)
+👉 [锦云机场详细评测](/airport/jinyun) | [直达官网注册](https://clash-jichang.org/go/jinyun)
 
 ### 光年梯 - 老牌便宜IPLC机场
 
@@ -151,7 +151,7 @@ Clash 是目前最流行的代理客户端之一，具有以下优势：
 - **线路类型**：IPLC 物理专线
 - **设备限制**：不限客户端
 
-👉 [光年梯详细评测](/airport/guangnianti) | [直达官网注册](https://clash-jichang.com/go/guangnianti)
+👉 [光年梯详细评测](/airport/guangnianti) | [直达官网注册](https://clash-jichang.org/go/guangnianti)
 
 ---
 

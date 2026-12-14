@@ -14,7 +14,7 @@ head:
 ### 1.1 访问 Bing Webmaster Tools
 1. 打开 https://www.bing.com/webmasters
 2. 用Microsoft账户登录（如果没有，需要注册）
-3. 选择你的网站 clash-jichang.com
+3. 选择你的网站 clash-jichang.org
 
 ### 1.2 生成 API 密钥
 1. 点击左侧菜单 → **设置** → **API访问**
@@ -27,7 +27,7 @@ head:
 
 ### 1.3 复制 API 密钥
 - **API密钥**：长字符串，妥善保管
-- **站点URL**：https://clash-jichang.com
+- **站点URL**：https://clash-jichang.org
 - **用户ID**：你的Bing账户ID
 
 ---
@@ -37,7 +37,7 @@ head:
 | 项目 | 说明 | 示例 |
 | :--- | :--- | :--- |
 | **API Key** | 32位的访问密钥 | `a1b2c3d4e5f6g7h8...` |
-| **Site URL** | 要监控的网站 | `https://clash-jichang.com` |
+| **Site URL** | 要监控的网站 | `https://clash-jichang.org` |
 | **User ID** | Bing账户ID | 在API页面可见 |
 
 ---

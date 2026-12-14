@@ -37,7 +37,7 @@ date: 2026-05-13
 
 > ⚠️ **入口提示**：当前未收录 龙猫云 独立直达注册页，下方跳转至备用导航页，下单前请自行核对服务商最新官网域名。
 
-👉 **[查看 龙猫云 入口与备选导航](https://clash-jichang.com/go/longmaoyun)**
+👉 **[查看 龙猫云 入口与备选导航](https://clash-jichang.org/go/longmaoyun)**
 
 ## 同价位横向对比与购前核查
 

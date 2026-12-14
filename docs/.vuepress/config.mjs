@@ -17,7 +17,7 @@ export default defineUserConfig({
         // 脚本从 cloud.umami.is 直接加载（翻墙用户本身开代理可正常访问）
         // data-host-url 指向同域代理，让 /api/send 上报走代理，绕过部分地区屏蔽
         // data-exclude-search: 排除搜索引擎爬虫（Bing, Google, Baidu 等）
-        ["script", { defer: true, "data-website-id": "8f79ee64-6e73-47d2-b7f6-25cbe82aae0f", "data-host-url": "https://clash-jichang.com/umami", "data-exclude-search": "true", src: "https://cloud.umami.is/script.js" }],
+        ["script", { defer: true, "data-website-id": "8f79ee64-6e73-47d2-b7f6-25cbe82aae0f", "data-host-url": "https://clash-jichang.org/umami", "data-exclude-search": "true", src: "https://cloud.umami.is/script.js" }],
         // Bing site verification
         ["meta", { name: "msvalidate.01", content: "35CCAB205AEAD2FDC8BEB03EB1519F89" }],
         // Google site verification
@@ -36,29 +36,29 @@ export default defineUserConfig({
                 "@graph": [
                     {
                         "@type": "WebSite",
-                        "@id": "https://clash-jichang.com/#website",
-                        "url": "https://clash-jichang.com/",
+                        "@id": "https://clash-jichang.org/#website",
+                        "url": "https://clash-jichang.org/",
                         "name": "道一博客",
-                        "alternateName": "clash-jichang.com",
+                        "alternateName": "clash-jichang.org",
                         "description": "道一博客整理机场推荐、机场观察、价格与线路对比、小火箭与Clash客户端配置、海外网站导航及AI使用指南；明确区分服务商公开信息与本站验证范围。",
                         "inLanguage": "zh-CN",
                         "publisher": {
-                            "@id": "https://clash-jichang.com/#organization"
+                            "@id": "https://clash-jichang.org/#organization"
                         }
                     },
                     {
                         "@type": "Organization",
-                        "@id": "https://clash-jichang.com/#organization",
+                        "@id": "https://clash-jichang.org/#organization",
                         "name": "道一博客",
-                        "url": "https://clash-jichang.com/about",
+                        "url": "https://clash-jichang.org/about",
                         "logo": {
                             "@type": "ImageObject",
-                            "url": "https://clash-jichang.com/globe.png",
+                            "url": "https://clash-jichang.org/globe.png",
                             "width": 320,
                             "height": 320
                         },
                         "sameAs": [
-                            "https://t.me/JIAN6688"
+                            "https://t.me/JLYjichang"
                         ],
                         "areaServed": [
                             { "@type": "Country", "name": "China" },
