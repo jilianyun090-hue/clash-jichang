@@ -46,6 +46,7 @@ Telegram 搜索机器人是一类专Telegram 用户打造的**智能工具**。�
 | **极搜（⚠️已关停）** | [查看关停与防骗公告](./jisou-telegram-shutdown-2026) | 已于 2026 年 12 月宣布关闭业务并启动退款，谨防冒充新机器人骗局 | 已停运 |
 | **搜搜** | [@soso](https://t.me/soso?start=a_1453425105) | 专注文件搜索，适合查找文档、PDF、电子书 | ⭐⭐⭐⭐ |
 | **神马搜索** | [@smss](https://t.me/smss?start=spread_1453425105) | 支持多语言，检索速度快，覆盖面广 | ⭐⭐⭐⭐ |
+| **搜罗搜索** | [@souluo1bot](https://t.me/souluo1bot?start=sh_ermao) | 54万+中文群频与夸克/百度网盘直链检索，支持 `/check` 验假粉率防高仿群 | ⭐⭐⭐⭐⭐ |
 
 ## 如何使用 Telegram 搜索机器人？
 
